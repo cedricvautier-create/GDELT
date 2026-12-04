@@ -1,5 +1,331 @@
 [
     {
+        "id": "4241417",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique D\u00e9mocratique du Congo - Nord-Kivu: calendrier des r\u00e9unions Walikale (d\u00e9cembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241417",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T14:23:11+00:00",
+                "created": "2026-12-04T14:22:59+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241417"
+    },
+    {
+        "id": "4241416",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique D\u00e9mocratique du Congo - Nord-Kivu: calendrier des r\u00e9unions Beni & Lubero (d\u00e9cembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241416",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T14:20:34+00:00",
+                "created": "2026-12-04T14:19:40+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241416"
+    },
+    {
+        "id": "4241391",
+        "score": 1,
+        "fields": {
+            "title": "Republique d\u00e9mocratique du Congo: Enqu\u00eate nutritionnelle anthropom\u00e9trique et de mortalite selon la m\u00e9thodologie SMART, \u00e0 l\u2019aide des outils SMART+, Dans la zone de sant\u00e9 de Kongolo territoire de Kongolo province du Tanganyika (Septembre 2026)",
+            "body": "R\u00c9SUM\u00c9 EX\u00c9CUTIF  \nL\u2019enqu\u00eate nutritionnelle anthropom\u00e9trique et de mortalit\u00e9 a \u00e9t\u00e9 men\u00e9e par le Programme National de Nutrition (PRONANUT), avec l\u2019appui technique de REACH, dans la zone de sant\u00e9 de Kongolo, territoire de Kongolo, province du Tanganyika, aupr\u00e8s d\u2019une population majoritairement autochtone. La collecte des donn\u00e9es s\u2019est d\u00e9roul\u00e9e du 7 au 13 septembre 2026, pendant la p\u00e9riode de soudure. L\u2019enqu\u00eate a utilis\u00e9 une m\u00e9thodologie d\u2019\u00e9chantillonnage en grappes \u00e0 deux degr\u00e9s. Au premier degr\u00e9, les grappes ont \u00e9t\u00e9 s\u00e9lectionn\u00e9es \u00e0 l\u2019aide de la plateforme SMART+. Au second degr\u00e9, les m\u00e9nages ont \u00e9t\u00e9 s\u00e9lectionn\u00e9s sur le terrain \u00e0 l\u2019aide du g\u00e9n\u00e9rateur de nombres al\u00e9atoires int\u00e9gr\u00e9 \u00e0 l\u2019application SMART Collect.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/9965",
+                    "id": 9965,
+                    "name": "REACH Initiative",
+                    "shortname": "REACH",
+                    "longname": "REACH Initiative",
+                    "homepage": "http://www.reach-initiative.org/",
+                    "type": {
+                        "id": 270,
+                        "name": "Academic and Research Institution"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241391",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T12:16:04+00:00",
+                "created": "2026-12-04T12:03:10+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241391"
+    },
+    {
+        "id": "4241390",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR Chad | Mapping of Displaced and Migrant Populations in Chad by Province (Nov. 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241390",
+            "date": {
+                "original": "2026-12-02T00:00:00+00:00",
+                "changed": "2026-12-04T12:18:50+00:00",
+                "created": "2026-12-04T12:03:09+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241390"
+    },
+    {
+        "id": "4241373",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR Chad | Forcibly Displaced Persons (Nov. 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241373",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T12:06:15+00:00",
+                "created": "2026-12-04T11:05:31+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241373"
+    },
+    {
+        "id": "4241372",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR Tchad | Population des personnes en d\u00e9placement forc\u00e9 au Tchad (Nov. 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241372",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T12:46:32+00:00",
+                "created": "2026-12-04T11:05:22+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241372"
+    },
+    {
+        "id": "4241343",
+        "score": 1,
+        "fields": {
+            "title": "Central African Republic: Situation Report No. 96, as of 1 December 2026",
+            "body": "**HIGHLIGHTS**\n\n- More than 300 Sudanese refugees arrived in Birao, fleeing fighting in Nyala.\n- In Z\u00e9mio, 31 health facilities and 14 schools received infection prevention and control (IPC) kits.\n\n**GENERAL CONTEXT**\n\nHaut-Mbomou Prefecture \u2013 South-East\n\n- During the night of 24\u201325 November, armed elements conducted a search operation inside the maternity ward of the secondary hospital in Z\u00e9mio. According to multiple testimonies, patients, caregivers and health workers were subjected to body searches. Two women who had recently given birth were reportedly compelled to provide information about the fathers of their newborns, while one caregiver was detained and later released following questioning. These incidents raise concerns regarding respect for the civilian and protected status of health facilities. This may also affect access to healthcare by undermining community trust in health services.\n\nVakaga Prefecture \u2013 North-East\n\n- On 30 November, a food distribution operation for internally displaced persons in Am-Dafock was temporarily suspended after gunfire was heard in the town. The shooting occurred in the context of an altercation between armed elements. No casualties or material damage were reported. Although calm was quickly restored, ongoing distribution activities were halted as a precautionary measure and resumed on 2 December.\n\n**HUMANITARIAN NEEDS AND RESPONSE**\n\n**Health**\n\nHaut-Mbomou Prefecture \u2013 South-East\n\n- From 23 to 26 November, 31 health facilities and 14 schools in the Z\u00e9mio sub-prefecture received 2.5 metric tons of infection prevention and control (IPC) kits distributed by Caritas, in partnership with the United Nations Children's Fund (UNICEF), under a Central Emergency Response Fund (CERF)-funded project supporting Ebola preparedness and response efforts. Health facilities received hygiene and disinfection supplies, including jerrycans, buckets, soap, gloves, alcohol-based hand sanitizer and chlorine. Schools were provided with hygiene and cleaning materials, including buckets, soap, mops, brushes, rakes and shovels.\n\n**Multisectoral**\n\nOuham Prefecture \u2013 West\n\n- From 26 to 28 November, the World Food Programme (WFP) provided emergency assistance to 544 households affected by displacement in the villages of Mbala, Ngapele and Bogoro. The intervention combined cash transfers intended to cover one month of food needs with the distribution of food items, including rice, beans and salt. This activity marked the conclusion of a three-month emergency response launched following the preventive displacement of populations from Ngapele and Mbala to Bobazi and Bogoro on 24 August amid transhumance-related incidents. The final phase aimed to support affected households while helping to meet their immediate food needs.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241343",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T10:53:28+00:00",
+                "created": "2026-12-04T09:49:37+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241343"
+    },
+    {
+        "id": "4241341",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique centrafricaine : Rapport de situation N\u00b0 96 au 1er d\u00e9cembre 2026",
+            "body": "**FAITS SAILLANTS**\n\n- Plus de 300 Soudanais sont arriv\u00e9s \u00e0 Birao fuyant des affrontements \u00e0 Nyala\n- \u00c0 Z\u00e9mio, 31 formations sanitaires et 14 \u00e9coles ont re\u00e7u des kits de pr\u00e9vention et de contr\u00f4le des infections\n\n**CONTEXTE G\u00c9N\u00c9RAL**\n\nPr\u00e9fecture du Haut-Mbomou \u2013 Sud-Est\n\n- Dans la nuit du 24 au 25 novembre, des \u00e9l\u00e9ments arm\u00e9s ont men\u00e9, une op\u00e9ration de perquisition au sein de la maternit\u00e9 de l\u2019h\u00f4pital secondaire de Z\u00e9mio. Selon plusieurs t\u00e9moignages des patients, des accompagnants et des membres du personnel de sant\u00e9 ont \u00e9t\u00e9 soumis \u00e0 des fouilles corporelles. Deux femmes ayant r\u00e9cemment accouch\u00e9 ont \u00e9galement \u00e9t\u00e9 contraintes de fournir des informations sur l\u2019identit\u00e9 des p\u00e8res de leurs nouveau-n\u00e9s, tandis qu\u2019un accompagnant a \u00e9t\u00e9 interpell\u00e9 avant d\u2019\u00eatre rel\u00e2ch\u00e9 apr\u00e8s interrogatoire. Ces faits soul\u00e8vent des pr\u00e9occupations quant au respect du caract\u00e8re civil et prot\u00e9g\u00e9 des structures sanitaires. Cet incident pourrait avoir des r\u00e9percussions sur l\u2019acc\u00e8s aux soins en affectant la confiance des populations envers les services de sant\u00e9.\n\nPr\u00e9fecture de la Vakaga \u2013 Nord-Est\n\n- Le 30 novembre, une op\u00e9ration de distribution de vivres en faveur des personnes d\u00e9plac\u00e9es \u00e0 Am-Dafock a \u00e9t\u00e9 temporairement suspendue \u00e0 la suite de d\u00e9tonations d\u2019armes entendues dans la ville. Ces tirs sont survenus dans le contexte d\u2019une altercation entre des \u00e9l\u00e9ments arm\u00e9s. Aucun d\u00e9g\u00e2t mat\u00e9riel ni victime n\u2019a \u00e9t\u00e9 signal\u00e9. Bien que le calme ait \u00e9t\u00e9 rapidement r\u00e9tabli, les activit\u00e9s de distribution en cours ont \u00e9t\u00e9 interrompues par mesure de pr\u00e9caution, elle ont repris le 2 d\u00e9cembre.\n\n**BESOINS ET R\u00c9PONSE HUMANITAIRE**\n\n**Sant\u00e9**\n\nPr\u00e9fecture du Haut-Mbomou \u2013 Sud-Est\n\n- Du 23 au 26 novembre, 31 formations sanitaires et 14 \u00e9coles de la sous-pr\u00e9fecture de Z\u00e9mio ont b\u00e9n\u00e9fici\u00e9 de la distribution de 2,5 tonnes de kits de pr\u00e9vention et de contr\u00f4le des infections (PCI) par Caritas, en partenariat avec le Fonds des Nations Unies pour l\u2019enfance (UNICEF), dans le cadre d\u2019un projet financ\u00e9 par le Fonds central pour les interventions d\u2019urgence (CERF) en appui \u00e0 la r\u00e9ponse contre Ebola. Les formations sanitaires ont re\u00e7u des \u00e9quipements d\u2019hygi\u00e8ne et de d\u00e9sinfection, notamment des jerricans, des seaux, du savon, des gants, du gel hydroalcoolique et du chlore. Les \u00e9coles ont quant \u00e0 elles \u00e9t\u00e9 dot\u00e9es de mat\u00e9riel d\u2019hygi\u00e8ne et d\u2019entretien comprenant des seaux, du savon, des serpill\u00e8res, des brosses, des r\u00e2teaux et des pelles.\n\n**Multisectoriel**\n\nPr\u00e9fecture de l\u2019Ouham \u2013 Ouest\n\n- Du 26 au 28 novembre, le Programme alimentaire mondial (PAM) a apport\u00e9 une assistance d\u2019urgence \u00e0 544 m\u00e9nages affect\u00e9s par les d\u00e9placements dans les villages de Mbala, Ngapele et Bogoro. L\u2019intervention a combin\u00e9 des transferts mon\u00e9taires destin\u00e9s \u00e0 couvrir un mois de besoins alimentaires ainsi qu\u2019une distribution de vivres compos\u00e9e de riz, de haricots et de sel. Cette activit\u00e9 marque la cl\u00f4ture d\u2019un appui d\u2019urgence de trois mois mis en \u0153uvre \u00e0 la suite des d\u00e9placements pr\u00e9ventifs des populations de Ngapele et de Mbala vers Bobazi et Bogoro le 24 ao\u00fbt, \u00e0 la suite d\u2019incidents li\u00e9s \u00e0 la transhumance. Cette derni\u00e8re phase visait \u00e0 soutenir les m\u00e9nages affect\u00e9s tout en contribuant \u00e0 la couverture de leurs besoins alimentaires imm\u00e9diats.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241341",
+            "date": {
+                "original": "2026-12-04T00:00:00+00:00",
+                "changed": "2026-12-04T10:53:18+00:00",
+                "created": "2026-12-04T09:45:28+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241341"
+    },
+    {
         "id": "4241310",
         "score": 1,
         "fields": {
@@ -116,11 +442,51 @@
             "url": "https://reliefweb.int/node/4241245",
             "date": {
                 "original": "2026-12-03T00:00:00+00:00",
-                "changed": "2026-12-03T18:55:23+00:00",
+                "changed": "2026-12-04T10:50:59+00:00",
                 "created": "2026-12-03T18:53:43+00:00"
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4241245"
+    },
+    {
+        "id": "4241229",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR TCHAD | Comp\u00e9tences et profil professionnel des r\u00e9fugi\u00e9s et demandeurs d\u2019asile",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241229",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T11:03:33+00:00",
+                "created": "2026-12-03T17:03:31+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241229"
     },
     {
         "id": "4241227",
@@ -161,6 +527,300 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4241227"
+    },
+    {
+        "id": "4241221",
+        "score": 1,
+        "fields": {
+            "title": "CAR - Coordination Meeting Minutes, Bangui, 17 November 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/3594",
+                    "id": 3594,
+                    "name": "Logistics Cluster",
+                    "shortname": "Logistics Cluster",
+                    "homepage": "https://www.logcluster.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                },
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1741",
+                    "id": 1741,
+                    "name": "World Food Programme",
+                    "shortname": "WFP",
+                    "longname": "United Nations World Food Programme",
+                    "spanish_name": "Programa Mundial de Alimentos",
+                    "homepage": "https://www.wfp.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241221",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T11:24:03+00:00",
+                "created": "2026-12-03T16:40:15+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241221"
+    },
+    {
+        "id": "4241210",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR TCHAD | Qui Fait Quoi O\u00f9? 3W, (25 Novembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241210",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T11:02:40+00:00",
+                "created": "2026-12-03T16:04:01+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241210"
+    },
+    {
+        "id": "4241208",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR TCHAD | Aper\u00e7u du contexte national et d\u00e9placement forc\u00e9 (Novembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241208",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T11:02:13+00:00",
+                "created": "2026-12-03T16:03:51+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241208"
+    },
+    {
+        "id": "4241207",
+        "score": 1,
+        "fields": {
+            "title": "Project 21: Preserving the Protection Environment in the Sahel and Lake Chad Regions \u2013 2026 Update (October 2026)",
+            "body": "**2026 Decision Picture: Persistent Pressures Require Preventive Actions**\n\nSignals presented to Sahel Special Envoys and Senior Officials in 2025 have not receded. Insufficient assistance is increasingly associated with displacement, while structural barriers to healthcare remain persistently high, at almost 2 in 3 respondents. In Coastal Countries, reported Non-State Armed Groups\u2019 presence increasingly fuels forcibly displaced persons\u2019 feeling of insecurity. Yet, 8 in 10 respondents still want to contribute to assistance design, and communities continue to provide a strong foundation for locallygrounded, sustainable programming and durable solutions. **The window for preventive and community-grounded action remains open. For how long?**",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241207",
+            "date": {
+                "original": "2026-10-20T00:00:00+00:00",
+                "changed": "2026-12-04T11:01:20+00:00",
+                "created": "2026-12-03T16:03:40+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241207"
+    },
+    {
+        "id": "4241205",
+        "score": 1,
+        "fields": {
+            "title": "Project 21: Providing Life-Saving Assistance While Protecting the Foundations for Durable Solutions (October 2026)",
+            "body": "**Protection Risks Are Rising, Solutions Could Remain Within Reach With Appropriate Support**\n\nThe Lake Chad Basin remains a major centre of forced displacement in West and Central Africa. Excluding the Democratic Republic of the Congo and the Republic of the Congo, approximately one in three forcibly displaced people in the region is hosted in the Lake Chad Basin. Behind this regional magnitude, Project 21 findings point to a protection environment that has continued to deteriorate: reported protection risks increased by 23 percentage points between 2024 and 2026, maintaining the Lake Chad Basin among the most critical protection contexts covered by the regional monitoring system. The deterioration directly affects people\u2019s everyday life. In 2026, communities continued to report the highest perceived risk of child abduction across surveyed regions, while reports of protection risks faced by women and girls travelling to or working in agricultural fields increased by 5 percentage points since 2024. These findings show that essential activities such as farming, collecting resources and moving within communities remain associated with serious exposure to protection risks. Yet, the Lake Chad Basin is not defined by vulnerability alone. Community structures remain widely trusted, their willingness to participate in the response remains high, and surveyed displaced people continue to report comparatively strong feelings of integration within host communities. These assets constitute practical foundations for accountable protection responses and progress towards durable solutions. Those foundations cannot be taken for granted. Reported land-access difficulties increased by 12 percentage points between 2024 and 2026, while financial constraints are increasingly affecting families\u2019 ability to keep children in school. Without targeted action, rising socioeconomic and land pressures could progressively weaken social cohesion, protection outcomes and prospects for sustainable solutions.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/49",
+                "id": 49,
+                "name": "Cameroon",
+                "shortname": "Cameroon",
+                "iso3": "cmr",
+                "location": {
+                    "lat": 4.81,
+                    "lon": 12.21
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241205",
+            "date": {
+                "original": "2026-10-15T00:00:00+00:00",
+                "changed": "2026-12-04T10:58:53+00:00",
+                "created": "2026-12-03T16:03:22+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241205"
+    },
+    {
+        "id": "4241185",
+        "score": 1,
+        "fields": {
+            "title": "UNHCR TCHAD | ZONES D'INTERVENTION",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241185",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T10:54:31+00:00",
+                "created": "2026-12-03T15:03:09+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241185"
+    },
+    {
+        "id": "4241174",
+        "score": 1,
+        "fields": {
+            "title": "Reuniting families in the Democratic Republic of the Congo",
+            "body": "Between the middle of August and the start of September 2026, teams from the International Committee of the Red Cross (ICRC) and the Red Cross Society of the Democratic Republic of the Congo helped to reunite 49 unaccompanied children and vulnerable adults \u2013 aged between 9 and 20 \u2013 with their loved ones across various towns and villages in Tanganyika, Haut-Katanga, Haut-Lomami, Kasa\u00ef-Oriental and North Kivu provinces.\n\nSome had not seen their families for years. Albert Mbuyi, who manages the Restoring Family Links (RFL) programme in Kinshasa, described the tracing process, including the challenges faced by the RFL teams and what being reunited with their loved ones means to families who have experienced the pain of separation.\n\n**What challenges did the teams on the ground face when searching for the families of these children, in order to reunite them with their loved ones?**\n\nAs we gather most of our information from the children themselves, it is not always possible to obtain sufficiently accurate or reliable details; an incomplete name or inaccurate information regarding the location of a village can hold up the search.\n\nOn top of that, security problems in active conflict zones and the frequently poor road conditions can also make it difficult to access to certain locations to search for family members or find children already registered as unaccompanied or separated from their families.\n\n**How did these children become separated from their families?**\n\nMost of the children have been separated from their families as a result of the armed conflicts in the Kivu region provinces; as large numbers of displaced people fled to the former Katanga and Kasa\u00ef regions, many children became separated from their parents.\n\nHowever, longer-standing problems, such as violence linked to armed groups in the former Katanga region and tensions between the Twa and the Bantu communities, have also led to the long-term separation of children from their families. These children have already been registered for tracing purposes, but we have not yet succeeded in locating their relatives. Nevertheless, we continue to work to reunite them with their families, even after a long period of separation.\n\n**Why do some families remain separated even after a conflict has ended or subsided?**\n\nAlthough we register many RFL cases during ongoing armed conflicts, separated family members still need our help after those conflicts have ended. They have the right to know the fate of their missing loved ones, even after the fighting has ceased. Indeed, it is often only after active hostilities have ended that we are able to access certain areas to search for missing family members or reunite families. That is why, after the end of a conflict, we continue to provide our services to children and other vulnerable people separated from their loved ones.\n\n**What is the impact of separation on children and what kind of support is available?**\n\nWhile separated from their families, some of the children were forced to beg or undertake physically demanding work, and were unable to attend school. Moreover, some youngsters unfortunately did not receive care adapted to their needs. Because of the profound emotional impact of these experiences, some of the children continue to feel deep sadness, and memories of certain events can trigger changes in their behaviour. When we identify children facing these difficulties, we work with our colleagues from the mental health and psychosocial support programme to refer them to specialized services where they can receive appropriate support.\n\n**Given the ongoing conflict in the eastern part of the Democratic Republic of the Congo, including in Ituri, North Kivu and South Kivu provinces, what are the main challenges that your teams face today?**\n\nAccess is a major problem. As violent clashes continue in the country, there are certain zones into which we cannot send our teams or those of the Red Cross Society of the Democratic Republic of the Congo, in order to avoid exposing them to danger.\n\nIn Ituri province, the ongoing Ebola virus outbreak \u2013 the 17th in the country to date \u2013 has led to public health restrictions. Certain areas need to first be declared Ebola-free before we can send in our teams. This further impedes our efforts to help separated family members restore and maintain contact.\n\n**Are there tracing requests still pending?**\n\nYes, there are. Owing to the above-mentioned problems, some tracing requests have been put on hold. In other cases, where families have not yet been successfully reunited, the search goes on.\n\nAs long as the armed conflicts continue, new tracing requests will continue to arrive. Every year, we receive more than 400 such requests, on average. If the situation stabilizes, it will become easier for us to access certain areas and reach out to some families.\n\n**How do you and your team feel after you have successfully reunited separated family members?**\n\nIt is very rewarding work. Some of these children were quite desperate; they thought their future looked bleak. Being able to reunite them with their families gives us a sense of achievement.\n\nIt is, however, the parents who feel the most joy and overwhelming relief. Some of them had felt trapped in limbo for a long time and their elation at the news that their child was alive and would be coming home was difficult to put into words. They are profoundly grateful to the ICRC and the Red Cross Society of the Democratic Republic of the Congo for bringing their children home.\n\n## Family reunification in the Democratic Republic of the Congo: facts and figures\n\nSince the start of 2026, the ICRC and the Red Cross Society of the Democratic Republic of the Congo have:\n\n- reunited **376** children and vulnerable adults with their families\n- received **1,068** new tracing requests relating to missing loved ones\n- facilitated **3,290** telephone calls, collected **17,833** and delivered **13,248** Red Cross messages (brief personal messages exchanged between separated family members)\n- registered **611** unaccompanied children, or those separated from their families, still waiting to be reunited with their loved ones.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1048",
+                    "id": 1048,
+                    "name": "International Committee of the Red Cross",
+                    "shortname": "ICRC",
+                    "longname": "International Committee of the Red Cross",
+                    "spanish_name": "Comit\u00e9 Internacional de la Cruz Roja",
+                    "homepage": "https://www.icrc.org/",
+                    "type": {
+                        "id": 276,
+                        "name": "Red Cross/Red Crescent Movement"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4241174",
+            "date": {
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-04T12:01:30+00:00",
+                "created": "2026-12-03T14:12:46+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4241174"
     },
     {
         "id": "4241128",
@@ -206,7 +866,8 @@
         "id": "4241124",
         "score": 1,
         "fields": {
-            "title": "Bulletin Mensuel des FEEDBACKS COMMUNAUTAIRES _CELLULE TECHNIQUE AAP_ RDC CONGO",
+            "title": "BULLETIN MENSUEL DES FEEDBACKS COMMUNAUTAIRES Riposte \u00e0 la Maladie \u00e0 Virus Ebola (MVE) Provinces de l'Ituri et du Nord-Kivu - R\u00e9publique d\u00e9mocratique du Congo (RDC) NUM\u00c9RO 03 - P\u00e9riode du 5 octobre au 15 novembre 2026",
+            "body": "PRINCIPALE INTERROGATION DE LA P\u00c9RIODE D'ANALYSE  \n\u00ab Les maux de t\u00eate, les douleurs abdominales et les vomissements existaient bien avant. Pourquoi les associe-t-on aujourd'hui \u00e0 Ebola ? \u00bb",
             "primary_country": {
                 "href": "https://api.reliefweb.int/v2/countries/75",
                 "id": 75,
@@ -237,7 +898,7 @@
             "url": "https://reliefweb.int/node/4241124",
             "date": {
                 "original": "2026-12-03T00:00:00+00:00",
-                "changed": "2026-12-03T10:25:15+00:00",
+                "changed": "2026-12-04T10:38:21+00:00",
                 "created": "2026-12-03T09:26:16+00:00"
             }
         },
@@ -1076,678 +1737,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4240806"
-    },
-    {
-        "id": "4240785",
-        "score": 1,
-        "fields": {
-            "title": "Afrique de l\u2019Ouest et centrale : Derniers \u00e9v\u00e9nements en bref (du 23 au 30 novembre 2026)",
-            "body": "**R\u00e9publique d\u00e9mocratique du Congo**  \n*Les affrontements d\u00e9placent au moins 50 000 personnes et perturbent la r\u00e9ponse \u00e0 Ebola en Ituri*\n\nLes affrontements du 19 au 26 novembre auraient provoqu\u00e9 le d\u00e9placement d'au moins 50 000 personnes dans le territoire de Djugu, dans le nord-est de la province de l'Ituri, sur fond d'informations faisant \u00e9tat de meurtres et de violences sexuelles. Les partenaires humanitaires signalent que pr\u00e8s de 19 000 personnes d\u00e9plac\u00e9es (3 167 m\u00e9nages) se sont h\u00e9berg\u00e9es dans des communaut\u00e9s d'accueil ou dans des b\u00e2timents publics dans les zones de sant\u00e9 de Nizi et Bambu, o\u00f9 la surpopulation augmente le risque de propagation d'Ebola et d'autres maladies. L'ins\u00e9curit\u00e9 a perturb\u00e9 les op\u00e9rations humanitaires dans au moins huit zones de sant\u00e9 et entra\u00een\u00e9 la relocalisation des travailleurs humanitaires et des intervenants contre Ebola d'Akwe et Mongbwalu vers Bunia. Le 30 novembre, OCHA a rejoint une mission \u00e0 Nizi et Lita pour \u00e9valuer les perturbations dans la r\u00e9ponse \u00e0 Ebola et a appel\u00e9 les partenaires de r\u00e9ponse rapide \u00e0 se mobiliser. Au 20 novembre, les autorit\u00e9s nationales avaient signal\u00e9 pr\u00e8s de 11 800 cas confirm\u00e9s d\u2019Ebola et 5 800 d\u00e9c\u00e8s, l\u2019Ituri repr\u00e9sentant plus des deux tiers des cas confirm\u00e9s.\n\n**Niger**  \n*Plus de 8 800 d\u00e9plac\u00e9s enregistr\u00e9s \u00e0 Tillab\u00e9ri*\n\nAu cours de la semaine derni\u00e8re, les partenaires de protection ont enregistr\u00e9 plus de 8 800 personnes d\u00e9plac\u00e9es internes dans la commune de Kirtachi, d\u00e9partement de Kollo, dans l'ouest de la r\u00e9gion de Tillab\u00e9ri. Les besoins urgents comprennent le logement, la nourriture, l\u2019eau, l\u2019assainissement et l\u2019hygi\u00e8ne, les soins de sant\u00e9, la protection et l\u2019\u00e9ducation. L\u2019ins\u00e9curit\u00e9 et les attaques signal\u00e9es par des groupes arm\u00e9s continuent de provoquer des d\u00e9placements dans la r\u00e9gion.\n\n**Guin\u00e9e**  \n*La r\u00e9pression mini\u00e8re suscite des inqui\u00e9tudes humanitaires*\n\nLa r\u00e9pression men\u00e9e par la Guin\u00e9e contre l'exploitation informelle de l'or suscite des pr\u00e9occupations humanitaires croissantes alors que des milliers de mineurs et leurs familles continuent de quitter le pays pour les \u00c9tats voisins, notamment le Mali. Les autorit\u00e9s affirment que l'op\u00e9ration vise \u00e0 freiner l'exploitation mini\u00e8re ill\u00e9gale et la d\u00e9gradation de l'environnement, mais les restrictions ont perturb\u00e9 les moyens de subsistance des communaut\u00e9s d\u00e9pendantes de l'exploitation mini\u00e8re artisanale. Les agences humanitaires et les autorit\u00e9s locales se concentrent de plus en plus sur le soutien aux familles d\u00e9plac\u00e9es et aux rapatri\u00e9s confront\u00e9s \u00e0 l'ins\u00e9curit\u00e9 alimentaire et \u00e0 la perte de revenus.\n\n**Mali**  \n*Les fermetures d\u2019\u00e9coles touchent toujours plus de 733 000 enfants*\n\nDeux mois apr\u00e8s la rentr\u00e9e scolaire, 2 444 \u00e9coles restent ferm\u00e9es au Mali, affectant plus de 733 000 enfants et pr\u00e8s de 14 700 enseignants, selon les derni\u00e8res donn\u00e9es du secteur de l\u2019\u00e9ducation. Ces chiffres sont inchang\u00e9s depuis la fin de l\u2019ann\u00e9e scolaire pr\u00e9c\u00e9dente. L\u2019ins\u00e9curit\u00e9 et les d\u00e9placements de population continuent de perturber la scolarit\u00e9, en particulier dans les zones touch\u00e9es par les violences, o\u00f9 les enfants d\u00e9plac\u00e9s peinent \u00e0 reprendre les cours. La pauvret\u00e9 et l\u2019\u00e9loignement des \u00e9coles limitent la fr\u00e9quentation scolaire, tandis que le travail des enfants et les mariages pr\u00e9coces contribuent \u00e0 l\u2019abandon scolaire.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240785",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-02T11:09:13+00:00",
-                "created": "2026-12-01T16:58:00+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240785"
-    },
-    {
-        "id": "4240784",
-        "score": 1,
-        "fields": {
-            "title": "West and Central Africa: Latest Events at a glance (23\u201330 November 2026)",
-            "body": "**Democratic Republic of the Congo**  \n*Clashes displace at least 50,000 people and disrupt Ebola response in Ituri*\n\nClashes from 19 to 26 November reportedly displaced at least 50,000 people across Djugu Territory, in north-eastern Ituri Province, amid reports of killings and sexual violence. Humanitarian partners report that nearly 19,000 displaced people (3,167 households) are sheltering with host communities or in public buildings across the Nizi and Bambu health zones, where overcrowding heightens the risk of Ebola and other diseases spreading. Insecurity has disrupted humanitarian operations in at least eight health zones and prompted the relocation of aid workers and Ebola responders from Akwe and Mongbwalu to Bunia. On 30 November, OCHA joined a mission to Nizi and Lita to assess disruptions to the Ebola response and called on rapid response partners to mobilise. As of 20 November, national authorities had reported nearly 11,800 confirmed Ebola cases and 5,800 deaths, with Ituri accounting for more than two thirds of confirmed cases.\n\n**Niger**  \n*More than 8,800 displaced people recorded in Tillab\u00e9ri*\n\nOver the past week, protection partners recorded more than 8,800 internally displaced people in Kirtachi commune, Kollo Department, in western Tillab\u00e9ri Region. Urgent needs include shelter, food, water, sanitation and hygiene, health care, protection and education. Insecurity and reported attacks by armed groups continue to drive displacement across the region.\n\n**Guinea**  \n*Mining crackdown triggers humanitarian concerns*\n\nGuinea's crackdown on informal gold mining is generating growing humanitarian concerns as thousands of miners and their families continue to leave the country for neighboring states, particularly Mali. Authorities say the operation is aimed at curbing illegal mining and environmental degradation, but the restrictions have disrupted livelihoods for communities dependent on artisanal mining. Aid agencies and local authorities are increasingly focused on supporting displaced families and returnees facing food insecurity and loss of income.\n\n**Mali**  \n*School closures continue to affect more than 733,000 children*\n\nTwo months into the school year, 2,444 schools across Mali remain non-operational, affecting more than 733,000 children and nearly 14,700 teachers, according to the latest education figures. The number of school closures and the reported figures for affected children and teachers remain unchanged since the end of the previous school year. Insecurity and displacement continue to interrupt learning, particularly in conflict-affected areas, where displaced children face the challenge of resuming their education. Poverty and long distances to school further limit attendance, while child labour and early marriage contribute to school dropout.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240784",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-02T11:08:20+00:00",
-                "created": "2026-12-01T16:55:55+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240784"
-    },
-    {
-        "id": "4240738",
-        "score": 1,
-        "fields": {
-            "title": "Strengthening Education Through Community Leadership: The Role of School-Based Management Structures | Concern Worldwide [EN/FR]",
-            "body": "Community structures are a cornerstone of Concern's approach across sectors, including education. Concern's programmes recognise that improving education outcomes involves more than what happens in the classroom. Parents, caregivers, teachers, community leaders and children themselves all play an important role in ensuring that children can access safe, inclusive and quality education.\n\n*Les structures communautaires constituent un pilier fondamental de l\u2019approche de Concern dans l\u2019ensemble de ses secteurs d\u2019intervention, y compris l\u2019\u00e9ducation. Les programmes de Concern reposent sur le constat que l\u2019am\u00e9lioration des r\u00e9sultats scolaires ne se joue pas uniquement dans la salle de classe. Les parents, les responsables l\u00e9gaux, les enseignants, les leaders communautaires et les enfants eux-m\u00eames ont tous un r\u00f4le essentiel \u00e0 jouer pour garantir l\u2019acc\u00e8s \u00e0 une \u00e9ducation s\u00fbre, inclusive et de qualit\u00e9.*\n\nOne way this community participation is formalised is through school-based management structures. Found in many education systems around the world, these structures create a bridge between schools, communities and education authorities, enabling those closest to children's challenges to participate in decision-making and school improvement efforts.\n\n*L\u2019une des principales modalit\u00e9s de la participation communautaire est la mise en place de structures de gouvernance scolaire. Pr\u00e9sentes dans de nombreux syst\u00e8mes \u00e9ducatifs \u00e0 travers le monde, ces structures renforcent les liens entre les \u00e9coles, les communaut\u00e9s et les autorit\u00e9s \u00e9ducatives. Elles permettent aux personnes les mieux plac\u00e9es pour comprendre les d\u00e9fis auxquels les enfants sont confront\u00e9s de contribuer \u00e0 la prise de d\u00e9cision et \u00e0 l\u2019am\u00e9lioration de l\u2019environnement scolaire.*\n\nMembers of Association des m\u00e8res des \u00e9l\u00e8ves (Mothers Association of pupils) with their children. Photo Eugene Ikua Concern Worldwide\n\nDepending on the context, school-based management structures may take different forms, including School Management Committees, Parent-Teacher Associations, Community Education Committees, Mothers' Groups or Fathers' Groups. While their composition and responsibilities vary, they share a common purpose: strengthening collaboration between schools, communities and education authorities, while enabling community members to play an active role in decisions that support children's learning, wellbeing and access to education.\n\nSchool-based management structures operate within broader education systems and often work alongside ministries of education, school leaders and local authorities. They help ensure that community voices are reflected in school decision-making and strengthen links between schools and the communities they serve. Their responsibilities may include contributing to school development planning, monitoring student and teacher attendance, supporting safer learning environments, mobilising community resources and advocating for the inclusion of marginalised children.\n\n*Selon le contexte, ces structures de gouvernance scolaire peuvent prendre diff\u00e9rentes formes, notamment des comit\u00e9s de gestion scolaire, des associations de parents et d\u2019enseignants, des comit\u00e9s communautaires d\u2019\u00e9ducation, des groupes de m\u00e8res ou des groupes de p\u00e8res. Si leur composition et leurs responsabilit\u00e9s varient, elles poursuivent toutes un objectif commun : renforcer la collaboration entre les \u00e9coles, les communaut\u00e9s et les autorit\u00e9s \u00e9ducatives, tout en permettant aux membres de la communaut\u00e9 de jouer un r\u00f4le actif dans les d\u00e9cisions qui favorisent l\u2019apprentissage, le bien-\u00eatre et l\u2019acc\u00e8s \u00e0 l\u2019\u00e9ducation des enfants.*\n\n*Ces structures de gouvernance scolaire s\u2019inscrivent dans des syst\u00e8mes \u00e9ducatifs plus larges et travaillent souvent en collaboration avec les minist\u00e8res de l\u2019\u00c9ducation, les directions d\u2019\u00e9cole et les autorit\u00e9s locales. Elles contribuent \u00e0 faire entendre la voix des communaut\u00e9s dans la prise de d\u00e9cision au sein des \u00e9coles et \u00e0 renforcer les liens entre les \u00e9tablissements scolaires et les communaut\u00e9s qu\u2019ils servent. Leurs responsabilit\u00e9s peuvent inclure la contribution \u00e0 \u00e9laboration des plans de d\u00e9veloppement scolaire, le suivi de l\u2019assiduit\u00e9 des \u00e9l\u00e8ves et des enseignants, la promotion d\u2019environnements d\u2019apprentissage plus s\u00fbrs, la mobilisation de ressources communautaires ainsi que le plaidoyer en faveur de l\u2019inclusion des enfants marginalis\u00e9s.*\n\nWhen communities play an active role in decision-making, schools are often better equipped to respond to local challenges and maintain improvements beyond the lifespan of a project.\n\nConcern supports the establishment and strengthening of these structures because effective community participation can contribute to stronger school governance, increased accountability and more sustainable education outcomes. When communities play an active role in decision-making, schools are often better equipped to respond to local challenges and maintain improvements beyond the lifespan of a project.\n\nDrawing on lessons from Concern's education programmes, the *School-Based Management Structures Guidance* explains the value of functional school-based management structures, outlines their key roles and responsibilities, and shares four practical examples from different country contexts.\n\n*Concern soutient la cr\u00e9ation et le renforcement de ces structures, une participation active des communaut\u00e9s pouvant favoriser une gouvernance scolaire plus efficace, renforcer la redevabilit\u00e9 et contribuer \u00e0 des r\u00e9sultats \u00e9ducatifs durables. Lorsque les communaut\u00e9s jouent un r\u00f4le actif dans la prise de d\u00e9cision, les \u00e9coles sont souvent mieux \u00e0 m\u00eame de r\u00e9pondre aux d\u00e9fis locaux et de p\u00e9renniser les am\u00e9liorations au-del\u00e0 de la dur\u00e9e d\u2019un projet.*\n\n*Fond\u00e9 sur l\u2019exp\u00e9rience acquise dans le cadre des programmes d\u2019\u00e9ducation de Concern, le guide Structures de gouvernance scolaire souligne l\u2019importance de structures de gouvernance scolaire fonctionnelles, d\u00e9crit leurs principaux r\u00f4les et responsabilit\u00e9s, et illustre leur contribution \u00e0 travers quatre exemples pratiques provenant de diff\u00e9rents contextes pays.*\n\nRahima Hamida Hassan (12) with her mother Achita Ibrahim Hassan (45) at Karo primary school. Achita is the head of Association des m\u00e9res des \u00e9l\u00e8ves (Mothers Association of pupils). Photo Eugene Ikua Concern Worldwide\n\n## From Guidance to Action: How Mothers Groups are Supporting Schools in Sila, Chad /De l\u2019orientation \u00e0 l\u2019action : comment les groupes de m\u00e8res soutiennent les \u00e9coles dans le Sila, au Tchad\n\nConcern\u2019s education programme HOPE, funded by a private donor, has been supporting schools in Sila, Chad since 2022. The programme uses a holistic approach that combines the three pillars of Concern\u2019s education strategy: Access, Quality and Wellbeing, addressing barriers to quality learning and child wellbeing at the level of children, schools, communities and education systems.\n\nSchools supported by the HOPE programme have established Mothers Groups alongside Parents\u2019 Associations. The Mothers Groups have a specific focus on improving girls\u2019 attendance, participation, which were identified as consistently lower among girls than boys. One of the key responsibilities of Mothers Groups is ensuring that specific barriers affecting girls are not overlooked within broader school management discussions but rather addressed openly and with practical steps.\n\n*Depuis 2022, le programme d\u2019\u00e9ducation HOPE de Concern, financ\u00e9 par un donateur priv\u00e9, soutient les \u00e9coles de la province du Sila, au Tchad. Le programme adopte une approche holistique fond\u00e9e sur les trois piliers de la strat\u00e9gie \u00e9ducative de Concern : l\u2019acc\u00e8s, la qualit\u00e9 et le bien-\u00eatre. Il s\u2019attaque aux obstacles qui entravent l\u2019apprentissage de qualit\u00e9 et le bien-\u00eatre des enfants en intervenant \u00e0 plusieurs niveaux : aupr\u00e8s des enfants, des \u00e9coles, des communaut\u00e9s et du syst\u00e8me \u00e9ducatif dans son ensemble.*\n\n*Dans les \u00e9coles soutenues par le programme HOPE, des groupes de m\u00e8res ont \u00e9t\u00e9 mis en place aux c\u00f4t\u00e9s des associations de parents d\u2019\u00e9l\u00e8ves. Ces groupes accordent une attention particuli\u00e8re \u00e0 l\u2019am\u00e9lioration de l\u2019assiduit\u00e9 et de la participation des filles, qui restaient syst\u00e9matiquement inf\u00e9rieures \u00e0 celles des gar\u00e7ons. L\u2019une de leurs principales responsabilit\u00e9s est de veiller \u00e0 ce que les obstacles sp\u00e9cifiques auxquels les filles sont confront\u00e9es ne soient pas \u00e9clips\u00e9s par les discussions plus g\u00e9n\u00e9rales sur la vie de l\u2019\u00e9cole, mais soient clairement identifi\u00e9s et pris en compte \u00e0 travers des actions concr\u00e8tes.*\n\nRahima Hamida Hassan (12) with her mother Achita Ibrahim Hassan (45) at Karo primary school. Achita is the head of Association des m\u00e8res des \u00e9l\u00e8ves (Mothers Association of pupils). Photo Eugene Ikua Concern Worlwide\n\nMothers Groups in Chad have also been leading the girls\u2019 clubs in school, which provide safe spaces for girls to discuss their experiences with Mothers Groups and identify barriers to attending and participating meaningfully in school. This direct connection between girls and women in the community helps turn issues that might otherwise remain hidden into challenges that schools and education programmes can address.\n\nOne such issue was menstrual hygiene management. Through discussions in the girl\u2019s clubs, it emerged as an important barrier to accessing education. To address this challenge, the programme distributed menstrual hygiene kits and provided training to members of Mothers Groups and girls\u2019 clubs on producing reusable sanitary pads from locally available materials. The response combined practical support with community dialogue: girls gained access to a locally appropriate option for menstrual hygiene management, while Mothers Groups became better equipped to recognise and address a barrier that had previously limited girl\u2019s engagement in school.\n\nThis approach contributed to significant improvements in girls\u2019 participation in education. Between the 2023/24 and 2024/25 academic years, girls\u2019 enrolment increased by 46%. By the end of the 2025/26 academic year, the gap between girls\u2019 and boys\u2019 attendance had narrowed considerably, with attendance rates reaching 64% for girls and 66% for boys.\n\n*Au Tchad, les groupes de m\u00e8res jouent \u00e9galement un r\u00f4le cl\u00e9 dans l\u2019animation des clubs de filles au sein des \u00e9coles. Ces espaces offrent aux filles un cadre s\u00fbr o\u00f9 elles peuvent partager leurs exp\u00e9riences et identifier, avec l\u2019appui des groupes de m\u00e8res, les difficult\u00e9s qui entravent leur fr\u00e9quentation scolaire et leur pleine participation \u00e0 la vie de l\u2019\u00e9cole.*\n\n*Ce lien direct entre les filles et les femmes de la communaut\u00e9 permet de faire \u00e9merger des probl\u00e9matiques qui pourraient autrement rester invisibles et de les porter \u00e0 l\u2019attention des \u00e9coles et des programmes \u00e9ducatifs afin qu\u2019elles puissent \u00eatre prises en compte et trait\u00e9es.*\n\n*Les discussions men\u00e9es au sein des clubs de filles ont mis en lumi\u00e8re un obstacle important \u00e0 la scolarisation des filles : la gestion de l\u2019hygi\u00e8ne menstruelle. Pour y r\u00e9pondre, le programme a distribu\u00e9 des kits d\u2019hygi\u00e8ne menstruelle et form\u00e9 les membres des groupes de m\u00e8res et des clubs de filles \u00e0 la fabrication de serviettes hygi\u00e9niques r\u00e9utilisables \u00e0 partir de mat\u00e9riaux disponibles localement. Cette initiative a combin\u00e9 soutien concret et dialogue communautaire. Les \u00e9l\u00e8ves ont ainsi pu acc\u00e9der \u00e0 une solution adapt\u00e9e \u00e0 leur contexte, tandis que les groupes de m\u00e8res ont renforc\u00e9 leur capacit\u00e9 \u00e0 identifier et \u00e0 lever un obstacle qui contribuait auparavant \u00e0 l\u2019absent\u00e9isme des filles.*\n\n*Cette approche a contribu\u00e9 \u00e0 des progr\u00e8s significatifs dans la participation des filles \u00e0 l\u2019\u00e9ducation. Entre les ann\u00e9es scolaires 2023-2024 et 2024-2025, le nombre de filles inscrites \u00e0 l\u2019\u00e9cole a augment\u00e9 de 46 %. \u00c0 la fin de l\u2019ann\u00e9e scolaire 2025-2026, l\u2019\u00e9cart d\u2019assiduit\u00e9 entre les filles et les gar\u00e7ons s\u2019\u00e9tait consid\u00e9rablement r\u00e9duit, les taux d\u2019assiduit\u00e9 atteignant 64 % pour les filles contre 66 % pour les gar\u00e7ons.*\n\n## Strengthening Education Through Community Leadership/ Renforcer l\u2019\u00e9ducation gr\u00e2ce au leadership communautaire\n\nThe experience of Mothers Groups in Sila highlights the value of school-based management structures in addressing barriers that affect children\u2019s participation in education. More broadly, it illustrates that effective school-based management structures do more than support school administration. They create opportunities for communities to participate in decision-making, strengthen accountability and ensure that education services respond to local needs. When communities are equipped to listen, plan and act, they can meaningfully shape solutions, ensuring schools provide inclusive, sustainable and high-quality learning opportunities for all children. Because these structures are closely connected to children\u2019s daily lives, they can bring overlooked challenges into school decision-making and shape responses that are practical, trusted and rooted in local knowledge and skills.\n\n*L\u2019exp\u00e9rience des groupes de m\u00e8res dans le Sila illustre l\u2019importance des structures de gouvernance scolaire pour lever les obstacles qui limitent l\u2019acc\u00e8s et la participation des enfants \u00e0 l\u2019\u00e9ducation. Plus largement, elle montre que ces structures ne se limitent pas \u00e0 soutenir le fonctionnement des \u00e9coles. Elles renforcent le r\u00f4le des communaut\u00e9s dans les d\u00e9cisions li\u00e9es \u00e0 l\u2019\u00e9ducation, favorisent une plus grande redevabilit\u00e9 et contribuent \u00e0 ce que les services \u00e9ducatifs r\u00e9pondent davantage aux besoins locaux. Lorsque les communaut\u00e9s disposent des moyens n\u00e9cessaires pour s\u2019exprimer, planifier et agir, elles peuvent contribuer activement \u00e0 l\u2019\u00e9laboration de solutions et favoriser un acc\u00e8s durable \u00e0 une \u00e9ducation inclusive et de qualit\u00e9 pour tous les enfants. Parce qu\u2019elles sont \u00e9troitement ancr\u00e9es dans les r\u00e9alit\u00e9s quotidiennes des enfants, ces structures permettent \u00e9galement de faire \u00e9merger des difficult\u00e9s qui pourraient autrement passer inaper\u00e7ues et d\u2019y apporter des r\u00e9ponses concr\u00e8tes, fond\u00e9es sur les savoirs et les capacit\u00e9s locales.*",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/359",
-                    "id": 359,
-                    "name": "Concern Worldwide",
-                    "shortname": "Concern",
-                    "longname": "Concern",
-                    "homepage": "https://www.concern.net/",
-                    "type": {
-                        "id": 274,
-                        "name": "Non-governmental Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240738",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-02T10:10:02+00:00",
-                "created": "2026-12-01T14:03:06+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240738"
-    },
-    {
-        "id": "4240702",
-        "score": 1,
-        "fields": {
-            "title": "Audit de S\u00fbret\u00e9: City of Adr\u00e9 and temporary reception site (P\u00e9riode d\u2019\u00e9valuation : novembre 2026)",
-            "body": "**Dans le cadre des projets** :\n\n\u00ab R\u00e9ponse multisectorielle aux besoins des personnes affect\u00e9es par le d\u00e9placement \u00e0 Adr\u00e9 bas\u00e9e sur une approche territoriale participative et reposant sur des donn\u00e9es probantes\\_AGORA \u00bb Financ\u00e9 par AFD et CDCS \"Action Int\u00e9gr\u00e9e Multisectorielle pour les populations affect\u00e9es par le d\u00e9placement \u00e0 l\u2019Est du Tchad\u00ab financ\u00e9 par ECHO\n\n**Lieu** : Sous-pr\u00e9fecture d'Adr\u00e9, province du Ouadda\u00ef, R\u00e9publique du Tchad\n\n10 Quartiers de la ville d'Adr\u00e9 et Site temporaire d\u2019Adr\u00e9\n\n**P\u00e9riode d\u2019\u00e9valuation** : novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/823",
-                    "id": 823,
-                    "name": "Agency for Technical Cooperation and Development",
-                    "shortname": "ACTED",
-                    "longname": "Agency for Technical Cooperation and Development",
-                    "homepage": "https://www.acted.org/en",
-                    "type": {
-                        "id": 274,
-                        "name": "Non-governmental Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240702",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-01T12:06:47+00:00",
-                "created": "2026-12-01T12:03:40+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240702"
-    },
-    {
-        "id": "4240700",
-        "score": 1,
-        "fields": {
-            "title": "CAR Dashboard VolRep - Ann\u00e9e 2026 - 09 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240700",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-01T13:51:36+00:00",
-                "created": "2026-12-01T12:03:21+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240700"
-    },
-    {
-        "id": "4240699",
-        "score": 1,
-        "fields": {
-            "title": "CAR Dashboard VolRep - Ann\u00e9e 2017 - 09 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240699",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-01T13:49:57+00:00",
-                "created": "2026-12-01T12:03:10+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240699"
-    },
-    {
-        "id": "4240670",
-        "score": 1,
-        "fields": {
-            "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties [EN/PT]",
-            "body": "**Kinshasa (ICRC) \u2013 Fighting in many parts of South Kivu (eastern Democratic Republic of the Congo) has resumed since the end of October 2026. The clashes are prompting an influx of casualties to overfilled health facilities, as vulnerable people once again flee in search of safety.**\n\nMedical personnel are reaching their limits, with hospitals that the International Committee of the Red Cross (ICRC) is supporting in Bukavu, Uvira and Fizi receiving more surgical patients than they can treat. Bukavu Provincial General Referral Hospital has a surgical capacity of 75 beds, but the facility admitted 107 new patients with weapon wounds between 1 October and 29 November 2026. Meanwhile, Fizi General Referral Hospital (with 50 surgical beds) received 166 casualties and Uvira General Referral Hospital (30 surgical beds) received 124.\n\n\u201cMedical personnel are already working 12 to 16 hours a day,\u201d says Moussa Badji, the ICRC\u2019s medical coordinator in the DRC. \u201cIf casualty numbers continue to increase, the already overstretched teams will be unable to cope.\u201d\n\nThe ICRC-supported hospitals have installed tents in response to the situation. The ICRC stands ready to call on further emergency personnel if necessary.\n\n## Types of injury make treatment complicated\n\nNot only are large numbers of patients arriving over a short period, but their wounds are becoming more complex owing to the increased use of explosive weapons.\n\n\u201cIn South Kivu, people injured by explosions accounted for 28% of casualties between January and November 2026, as against 15% in 2025. This means long, complex, expensive operations. Some patients have to undergo two or three operations to treat bone injuries, burns or penetrating wounds caused by fragments from explosive weapons. That kind of treatment takes its toll on both patients and staff,\u201d says Badji.\n\nThe rise in numbers injured by explosions goes hand in hand with increased use of artillery and airborne weapons \u2013 including drones.\n\nExplosive weapons are affecting large areas and leaving behind explosive remnants of war. When used in populated areas, explosive weapons expose people to two kinds of risk: immediate injury and long-term risk resulting from unexploded munitions, which can continue to claim victims long after the fighting is over.\n\n## Casualties struggle to obtain treatment\n\nBetween 1 October and 29 November 2026, the three ICRC-supported hospitals received a total of 446 alerts concerning the evacuation of people injured by weapons. And that is just a fraction of the number of people who needed evacuating. The ICRC and the Red Cross Society of the Democratic Republic of the Congo (Croix-Rouge de la R\u00e9publique d\u00e9mocratique du Congo, CRRDC) have only been able to evacuate about 15% of casualties, which reflects the serious lack of access to appropriate care.\n\nThe fighting itself, the need for security guarantees to move casualties and personnel, plus bad roads made worse by the rainy season are all making evacuations more difficult. Casualties are having to make do with whatever care is available locally, as moving them could cause their condition to deteriorate still further.\n\nFurthermore, the hostilities have led to a shortage of qualified staff and suitable equipment in some primary health-care facilities, affecting the quality of pre-referral care and the continuity of care.\n\nThe ICRC reminds all parties to conflicts of their primary responsibility for meeting the essential needs of the populations under their control. International humanitarian law (IHL) requires that the sick and injured receive appropriate medical care as rapidly as possible. The ICRC once again appeals to all sides to support the work of medical facilities and to take all possible measures to facilitate the evacuation of the wounded.\n\nThe ICRC, as a neutral intermediary, stands ready to continue facilitating the delivery of medical aid across the front lines.\n\n## Displaced families especially vulnerable\n\nIn addition to difficulties obtaining medical care, people fleeing fighting in Kalehe, Walungu, Uvira and Fizi Territories lack food and water, with epidemics such as cholera affecting certain areas.\n\n\u201cWhen I got back from the fields, everyone had run away because of the explosions \u2013 including my children. If followed them into the park, but we couldn\u2019t take anything with us. We had nothing to eat, and we were drinking water from the river. It was an impossible situation, and we had to flee again, this time towards Miti,\u201d says Nsimire Cideka, who fled the fighting in Bunyakiri, Kalehe Territory in mid-November 2026, with her six children.\n\nEach time they move, families lose some of the few possessions they had managed to save, making them even more vulnerable and causing their living conditions to deteriorate still further.\n\n\u201cWe spent two months wandering from village to village before we found refuge in Fizi. Feeding our children has meant a great deal of sacrifice. We\u2019re entirely dependent on the generosity of host families,\u201d says Jean-Marie Ndonda, father of six children, who had to leave Rugezi in the High Plateaus area of Fizi Territory.\n\nLack of access because of the fighting is also restricting the work of many humanitarian organizations and making it harder for people to obtain the support they so desperately need.\n\n\u201cDespite the deteriorating situation, no humanitarian assistance has reached the Fizi High Plateaus since we delivered emergency medical supplies to health facilities in Minembwe, Point Z\u00e9ro, Mikenge and Kipupu in May. That was possible thanks to a humanitarian pause obtained from the parties to the conflict,\u201d explains Eliane Chahwane, head of the ICRC\u2019s Bukavu subdelegation.\n\nThe ICRC calls on the parties to authorize and facilitate the rapid and unimpeded passage of humanitarian assistance for people in need. Displaced persons should also be granted particular attention, taking all possible measures to ensure that they have adequate accommodation, health care and food.\n\n### The ICRC\u2019s operations in South Kivu, January to 29 November 2026\n\n**Health**\n\n- **2,062 people with weapon wounds** received treatment at three ICRC-supported hospitals:\n- **540** at Bukavu Provincial General Referral Hospital, a bed occupancy rate of **125%**\n- **544** at Uvira General Referral Hospital, a bed occupancy rate of **142%**\n- **978** at Fizi General Referral Hospital, a bed occupancy rate of **121%**\n- **5 tents** were installed to temporarily increase patient capacity at the hospitals the ICRC is supporting\n- **10 primary and secondary health facilities** received regular support\n- **25 health facilities** received donations of stabilization sets, to provide free treatment for people with weapon wounds\n- **74,750 curative consultations** took place in ICRC-supported health centres and hospitals\n- **13,079 antenatal consultations** took place in ICRC-supported health centres and hospitals\n- **8,519 vaccination consultations** took place in ICRC-supported health centres and hospitals\n- **200** community members, health-care workers and arms bearers (state and non-state) received first-aid training as first responders to strengthen the chain of care\n\n**Food security**\n\n- **74,304 displaced persons and returnees** received food or cash\n- **53,874 displaced persons and returnees** received seed and agricultural implements so they could resume farming\n- **53,790 displaced persons and returnees** received essential household items\n- **648 people** identified as being highly vulnerable as a direct result of the conflicts received either a cash transfer to cover their immediate needs or individual financial support for revenue-generating activities\n\n**Protecting family links**\n\n- **106 free phone calls** were facilitated, enabling separated family members to re-establish contact\n- **61 family reunifications** took place, involving children who had been separated from their families by the conflict or other violence\n\n**76 children separated from their families** were registered and **165 tracing requests** were opened regarding people who had lost touch with their families.\n\n**About the ICRC:**\n\nSince 1863, the International Committee of the Red Cross (ICRC) has worked to relieve suffering and preserve human dignity during war and armed violence. Alongside our Red Cross and Red Crescent partners, we deliver life-saving aid across front lines and strive to reconnect families and locate missing people.\n\nEngaging with authorities and armed forces on all sides, often confidentially, we advocate for humane treatment of detainees and urge compliance with international humanitarian law to protect civilians from harm, including online.e.\n\n**For further information or interview requests, please contact:**\n\nPascal Museza, ICRC Bukavu, tel: +243 81 715 17 82, email: **pmuseza@icrc.org**\n\nFrancine Kongolo, ICRC Kinshasa, tel: +243 81 992 23 28, email: **fkongolo@icrc.org**\n\nEl\u00e9onore Asomani, ICRC Dakar, tel: +221 78 186 46 87, email: **easomani@icrc.org**\n\nMateo Jaramillo, ICRC Nairobi, tel: +254 716 897 265, email: **mjaramillo@icrc.org**",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1048",
-                    "id": 1048,
-                    "name": "International Committee of the Red Cross",
-                    "shortname": "ICRC",
-                    "longname": "International Committee of the Red Cross",
-                    "spanish_name": "Comit\u00e9 Internacional de la Cruz Roja",
-                    "homepage": "https://www.icrc.org/",
-                    "type": {
-                        "id": 276,
-                        "name": "Red Cross/Red Crescent Movement"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240670",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-03T07:39:58+00:00",
-                "created": "2026-12-01T09:54:36+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240670"
-    },
-    {
-        "id": "4240650",
-        "score": 1,
-        "fields": {
-            "title": "West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240650",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-01T13:43:52+00:00",
-                "created": "2026-12-01T09:27:35+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240650"
-    },
-    {
-        "id": "4240641",
-        "score": 1,
-        "fields": {
-            "title": "RD Congo : Au Sud-Kivu, les affrontements fragilisent les populations et entravent l\u2019acc\u00e8s aux soins pour les bless\u00e9s",
-            "body": "**Kinshasa (CICR)** \u2013 Plusieurs territoires du Sud-Kivu, \u00e0 l\u2019est de la R\u00e9publique d\u00e9mocratique du Congo (RDC), connaissent une recrudescence des hostilit\u00e9s depuis fin octobre 2026. Des populations vuln\u00e9rables se d\u00e9placent de nouveau pour se mettre \u00e0 l\u2019abri des affrontements qui provoquent un afflux de bless\u00e9s vers des structures de sant\u00e9 au bord de la saturation.\n\n\u00c0 Bukavu, \u00e0 Uvira et \u00e0 Fizi, les h\u00f4pitaux soutenus par le Comit\u00e9 International de la Croix-Rouge (CICR) ont surpass\u00e9 leur capacit\u00e9 maximale d\u2019accueil chirurgical, poussant \u00e0 bout les \u00e9quipes m\u00e9dicales. L\u2019H\u00f4pital provincial g\u00e9n\u00e9ral de r\u00e9f\u00e9rence de Bukavu a accueilli 107 nouveaux bless\u00e9s par armes entre le 1er octobre et le 29 novembre 2026 pour une capacit\u00e9 chirurgicale de 75 lits. Durant la m\u00eame p\u00e9riode, 166 bless\u00e9s ont \u00e9t\u00e9 re\u00e7us \u00e0 l\u2019H\u00f4pital g\u00e9n\u00e9ral de r\u00e9f\u00e9rence de Fizi pour une capacit\u00e9 chirurgicale de 50 lits et 124 bless\u00e9s \u00e0 l\u2019H\u00f4pital g\u00e9n\u00e9ral de r\u00e9f\u00e9rence d\u2019Uvira pour une capacit\u00e9 chirurgicale de 30 lits.\n\n\u00ab Les \u00e9quipes m\u00e9dicales travaillent d\u00e9j\u00e0 12 \u00e0 16 heures par jour. Si la courbe des bless\u00e9s re\u00e7us continue de monter, les \u00e9quipes d\u00e9j\u00e0 satur\u00e9es vont \u00eatre \u00e0 bout de souffle \u00bb, affirme Moussa Badji, coordinateur m\u00e9dical du CICR en RDC.  \n Pour faire face \u00e0 cette situation, les h\u00f4pitaux soutenus par le CICR ont install\u00e9 des tentes suppl\u00e9mentaires au sein de leurs \u00e9tablissements. Le CICR se tient pr\u00eat \u00e0 faire appel \u00e0 d\u2019autres \u00e9quipes d\u2019urgence, si n\u00e9cessaire.\n\n## La nature des blessures complique les soins\n\nAu-del\u00e0 de l\u2019afflux de patients, les \u00e9quipes m\u00e9dicales doivent \u00e9galement prendre en charge des blessures de plus en plus complexes, li\u00e9es \u00e0 l\u2019utilisation accrue d\u2019armes explosives.\n\n\u00ab La proportion des bless\u00e9s par explosion au Sud-Kivu est pass\u00e9 de 15% en 2025 \u00e0 28% entre janvier et novembre 2026. Cela engendre des interventions chirurgicales longues, complexes et couteuses, certains patients devant subir deux \u00e0 trois op\u00e9rations pour des traumatismes osseux, des br\u00fblures ou des perforations li\u00e9es \u00e0 des \u00e9clats de projectiles explosifs. Ces prises en charge \u00e9prouvantes mettent \u00e0 rude \u00e9preuve tant les patients que les \u00e9quipes m\u00e9dicales \u00bb, explique Moussa Badji.  \n La hausse de bless\u00e9s par explosion va de pair avec le constat d\u2019une utilisation accrue de vecteurs a\u00e9riens dont des drones, et d\u2019artillerie dans la conduite des hostilit\u00e9s.\n\nLes armes explosives utilis\u00e9es affectent de vastes zones et laissent derri\u00e8re elles des restes explosifs de guerre. Lorsqu\u2019elles sont utilis\u00e9es dans les zones peupl\u00e9es, les armes explosives exposent les populations \u00e0 un double risque : les blessures directes et les risques persistants li\u00e9s aux munitions non explos\u00e9es, qui peuvent continuer \u00e0 faire des victimes longtemps apr\u00e8s la fin des hostilit\u00e9s.\n\n## Des difficult\u00e9s d\u2019acc\u00e8s aux soins pour les bless\u00e9s\n\nEntre le 1er octobre et le 29 novembre 2026, les trois h\u00f4pitaux appuy\u00e9s par le CICR ont re\u00e7u un total de 446 alertes d\u2019\u00e9vacuations de bless\u00e9s par arme, ne repr\u00e9sentant qu\u2019une frange des besoins d\u2019\u00e9vacuation r\u00e9els. Les \u00e9quipes du CICR et de la Croix-Rouge de la RDC (CRRDC) n\u2019en ont pu \u00e9vacuer qu\u2019environ 15%, illustrant un d\u00e9ficit d\u2019acc\u00e8s criant \u00e0 des soins appropri\u00e9s pour ces bless\u00e9s.\n\nLes affrontements, le besoin de garanties s\u00e9curitaires pour les \u00e9quipes et les bless\u00e9s, ou encore le mauvais \u00e9tat des routes aggrav\u00e9 par les pluies, complexifient les \u00e9vacuations. Les bless\u00e9s doivent se contenter des soins limit\u00e9s disponibles dans les structures o\u00f9 ils sont, au risque de voir leur \u00e9tat de sant\u00e9 se d\u00e9t\u00e9riorer davantage.\n\nPar ailleurs, l\u2019insuffisance de personnel qualifi\u00e9 et de mat\u00e9riel adapt\u00e9 dans certaines structures de sant\u00e9 de premi\u00e8re ligne due aux cons\u00e9quences des hostilit\u00e9s, affecte la qualit\u00e9 des soins pr\u00e9-r\u00e9f\u00e9rentiels et complique la continuit\u00e9 des soins.  \n Le CICR rappelle \u00e0 toutes les parties aux conflits leur obligation premi\u00e8re de satisfaire les besoins essentiels de la population sous leur contr\u00f4le. Au regard du droit international humanitaire (DIH), les bless\u00e9s et les malades doivent recevoir les soins m\u00e9dicaux adapt\u00e9s dans les plus brefs d\u00e9lais. Le CICR r\u00e9it\u00e8re son appel \u00e0 tous les acteurs de soutenir le travail des structures sanitaires et prendre toutes les mesures possibles pour faciliter l\u2019\u00e9vacuation des bless\u00e9s.\n\nLe CICR, en tant qu\u2019interm\u00e9diaire neutre, se tient pr\u00eat \u00e0 continuer \u00e0 faciliter entre autres l\u2019acheminement d\u2019une assistance m\u00e9dicale \u00e0 travers les lignes de front.\n\n## Des familles d\u00e9plac\u00e9es en situation de vuln\u00e9rabilit\u00e9 accrue\n\nAu-del\u00e0 de l\u2019acc\u00e8s difficile aux soins de sant\u00e9, dans de nombreuses zones touch\u00e9es par les conflits arm\u00e9s dans les territoires de Kalehe, Walungu, Uvira et Fizi, les populations fuyant les affrontements font face \u00e0 des difficult\u00e9s d\u2019acc\u00e8s \u00e0 la nourriture et \u00e0 l\u2019eau potable, alors que des \u00e9pid\u00e9mies comme le chol\u00e9ra s\u00e9vissent dans certaines zones.  \n \u00ab Lorsque je suis rentr\u00e9e du champ, tout le monde avait fui \u00e0 cause des d\u00e9tonations, y compris mes enfants. Je les ai suivis dans le parc, nous n\u2019avons rien pu emporter. On n\u2019y avait rien \u00e0 manger et on buvait l\u2019eau de la rivi\u00e8re. La situation \u00e9tait intenable, nous avons d\u00fb fuir une nouvelle fois vers Miti \u00bb, t\u00e9moigne Nsimire Cideka qui a fui les hostilit\u00e9s \u00e0 la mi-novembre 2026 \u00e0 Bunyakiri, dans le territoire de Kalehe, avec ses six enfants.\n\n\u00c0 chaque d\u00e9placement, les familles d\u00e9plac\u00e9es perdent une partie des maigres biens qu\u2019elles avaient pu emporter, ce qui accentue davantage leur vuln\u00e9rabilit\u00e9 et fragilise leurs conditions de vie.\n\n\u00ab Nous avons pass\u00e9 deux mois \u00e0 errer de village en village avant de trouver refuge \u00e0 Fizi. Nourrir nos enfants rel\u00e8ve du sacrifice. Nous d\u00e9pendons totalement de la g\u00e9n\u00e9rosit\u00e9 des familles d\u2019accueil \u00bb, explique Jean-Marie Ndonda, p\u00e8re de 6 enfants, venu de Rugezi, dans les Haut Plateaux du territoire de Fizi.\n\nLe manque d\u2019acc\u00e8s d\u00fb aux affrontements limite \u00e9galement l\u2019action de nombreuses organisations humanitaires et rend plus difficile l\u2019acc\u00e8s des populations \u00e0 l\u2019assistance dont elles ont pourtant \u00e9norm\u00e9ment besoin.  \n \u00ab Dans les Hauts Plateaux de Fizi malgr\u00e9 la d\u00e9gradation inqui\u00e9tante de la situation, aucune assistance humanitaire n\u2019a \u00e9t\u00e9 achemin\u00e9e depuis notre appui m\u00e9dical d\u2019urgence en mai dernier aux structures de sant\u00e9 de Minembwe, Point Z\u00e9ro, Mikenge et Kipupu. Cet appui avait pu \u00eatre r\u00e9alis\u00e9 gr\u00e2ce \u00e0 une pause humanitaire obtenue des parties au conflit \u00bb, note Eliane Chahwane, cheffe de sous d\u00e9l\u00e9gation du CICR \u00e0 Bukavu.\n\nLe CICR appelle les parties \u00e0 autoriser et \u00e0 faciliter le passage rapide et sans entraves de l\u2019assistance humanitaire destin\u00e9e aux personnes dans le besoin. Une attention particuli\u00e8re doit \u00e9galement \u00eatre accord\u00e9e aux personnes d\u00e9plac\u00e9es, en prenant toutes les mesures possibles pour leur garantir des conditions ad\u00e9quates en mati\u00e8re de logement, de sant\u00e9 et d\u2019alimentation.\n\n### Action du CICR de janvier au 29 novembre 2026 au Sud-Kivu\n\n**Sant\u00e9 :**\n\n- 2062 bless\u00e9s par armes ont \u00e9t\u00e9 pris en charge dans trois h\u00f4pitaux soutenus par le CICR soit :\n    \n    \\- 540 bless\u00e9s \u00e0 l\u2019H\u00f4pital Provincial G\u00e9n\u00e9ral de R\u00e9f\u00e9rence de Bukavu, soit un taux d\u2019occupation de lits de 125%\n    \n    \\- 544 bless\u00e9s \u00e0 l\u2019H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence d\u2019Uvira, soit un taux d\u2019occupation de lits de 142%\n    \n    \\- 978 bless\u00e9s \u00e0 l\u2019H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence de Fizi, soit un taux d\u2019occupation de lits 121%\n- Cinq tentes ont \u00e9t\u00e9 install\u00e9es pour augmenter temporairement la capacit\u00e9 d\u2019accueil de patients dans les h\u00f4pitaux soutenus ;\n- 10 structures de sant\u00e9 primaires et secondaires ont \u00e9t\u00e9 soutenues de mani\u00e8re r\u00e9guli\u00e8re ;\n- 25 structures de sant\u00e9 ont b\u00e9n\u00e9fici\u00e9 des donations en sets de stabilisation pour les soins gratuits de bless\u00e9s par arme ;\n- 74 750 consultations curatives ont \u00e9t\u00e9 r\u00e9alis\u00e9es dans les centres de sant\u00e9 et h\u00f4pitaux soutenus par le CICR ;\n- 13 079 consultations pr\u00e9natales ont \u00e9t\u00e9 r\u00e9alis\u00e9es dans les centres de sant\u00e9 et h\u00f4pitaux soutenus par le CICR ;\n- 8 519 consultations pour vaccination ont \u00e9t\u00e9 r\u00e9alis\u00e9es dans les centres de sant\u00e9 et h\u00f4pitaux soutenus par le CICR ;\n- 200 membres des communaut\u00e9s, personnel de sant\u00e9 ainsi que des porteurs d\u2019armes \u00e9tatiques et non \u00e9tatiques ont b\u00e9n\u00e9fici\u00e9 d\u2019une formation de primo-intervenant en premiers secours pour renforcer la chaine de soins.\n\n**S\u00e9curit\u00e9 alimentaire :**\n\n- 74 304 personnes, membres de communaut\u00e9s d\u00e9plac\u00e9es et retourn\u00e9es ont re\u00e7u une assistance en rations des nourritures ou en esp\u00e8ce multi-usage ;\n- 53 874 personnes, membres de communaut\u00e9s d\u00e9plac\u00e9es et retourn\u00e9es ont re\u00e7u une assistance en semences agricoles et outils aratoires pour la relance de la production ;\n- 53 790 personnes, membres de communaut\u00e9s d\u00e9plac\u00e9es et retourn\u00e9es ont re\u00e7u une assistance en articles essentiels de m\u00e9nage ;\n- 648 personnes, identifi\u00e9es comme tr\u00e8s vuln\u00e9rables par cons\u00e9quence directe des conflits, ont re\u00e7u un transfert mon\u00e9taire pour couvrir leurs besoins imm\u00e9diats ou un appui financier individuel pour des activit\u00e9s g\u00e9n\u00e9ratrices de revenu.\n\n**Protection des liens familiaux :**\n\n- 106 appels t\u00e9l\u00e9phoniques gratuits ont \u00e9t\u00e9 facilit\u00e9s, et ont permis de r\u00e9tablir le contact entre des membres de familles s\u00e9par\u00e9es ;\n- 61 r\u00e9unifications familiales ont \u00e9t\u00e9 organis\u00e9es en faveur d\u2019enfants ayant \u00e9t\u00e9 s\u00e9par\u00e9s de leurs proches ;\n- 76 enfants s\u00e9par\u00e9s de leurs proches ont \u00e9t\u00e9 enregistr\u00e9s et 165 demandes de recherches ont \u00e9t\u00e9 ouvertes en faveur de personnes ayant perdu le contact avec leurs proches.\n\n## \u00c0 propos du CICR\n\nDepuis 1863, le Comit\u00e9 international de la Croix-Rouge (CICR) s\u2019efforce de soulager les souffrances et de pr\u00e9server la dignit\u00e9 humaine dans les situations de guerre et de violence arm\u00e9e. Avec nos partenaires de la Croix-Rouge et du Croissant-Rouge, nous apportons une aide vitale, \u0153uvrons pour r\u00e9unir les familles s\u00e9par\u00e9es et recherchons les personnes disparues.\n\nDans le cadre du dialogue que nous menons avec les autorit\u00e9s et les acteurs arm\u00e9s de tous bords, souvent de mani\u00e8re confidentielle, nous plaidons pour un traitement humain des d\u00e9tenus et insistons sur le respect du droit international humanitaire afin de prot\u00e9ger les civils, y compris en ligne.\n\n**Informations compl\u00e9mentaires :**  \n Pascal Museza, CICR Bukavu, tel. +243 (0) 81 715 17 82, email **pmuseza@icrc.org**  \n Francine Kongolo, CICR Kinshasa, tel. : +243 (0) 81 992 23 28, email : **fkongolo@icrc.org**  \n El\u00e9onore Asomani, CICR Dakar, tel. : +221 78 186 46 87, email : **easomani@icrc.org**  \n Mateo Jaramillo, CICR Nairobi, tel. : +254 716 897 265, email : **mjaramillo@icrc.org**\n\nPour visualiser les derni\u00e8res vid\u00e9os du CICR et les t\u00e9l\u00e9charger en qualit\u00e9 professionnelle, veuillez consulter le site : [**www.icrcvideonewsroom.org**](http://www.icrcvideonewsroom.org/)\n\nSuivez le CICR sur [**Facebook**](https://www.facebook.com/CICRenRDCongo), [**X**](https://x.com/CICR_RDC),[ **Instagram**](https://www.instagram.com/cicr.afrique), [**TikTok**](https://www.tiktok.com/@icrc) et [**YouTube**](https://www.youtube.com/@CICR_FR)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1242",
-                    "id": 1242,
-                    "name": "International Federation of Red Cross and Red Crescent Societies",
-                    "shortname": "IFRC",
-                    "longname": "International Federation of Red Cross and Red Crescent Societies",
-                    "spanish_name": "Federaci\u00f3n Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja",
-                    "homepage": "https://www.ifrc.org/",
-                    "type": {
-                        "id": 276,
-                        "name": "Red Cross/Red Crescent Movement"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240641",
-            "date": {
-                "original": "2026-12-01T00:00:00+00:00",
-                "changed": "2026-12-01T13:45:04+00:00",
-                "created": "2026-12-01T08:56:54+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240641"
-    },
-    {
-        "id": "4240603",
-        "score": 1,
-        "fields": {
-            "title": "Ituri : la MONUSCO dote le M\u00e9canisme de dialogue permanent d\u2019un b\u00e2timent pour la pr\u00e9vention des conflits",
-            "body": "Le M\u00e9canisme de Dialogue Permanent en Ituri dispose d\u00e9sormais d\u2019un espace d\u00e9di\u00e9 \u00e0 ses activit\u00e9s \u00e0 Bunia, dans la province de l'Ituri. Le 20 novembre 2026, la MONUSCO a remis aux autorit\u00e9s provinciales un b\u00e2timent destin\u00e9 \u00e0 abriter les locaux de cette structure, qui vise \u00e0 renforcer la pr\u00e9vention des conflits, le suivi des accords de paix et le rapprochement entre les communaut\u00e9s dans une province confront\u00e9e depuis plusieurs d\u00e9cennies \u00e0 des cycles de violence. Ledit m\u00e9canisme a officiellement \u00e9t\u00e9 lanc\u00e9 la veille, simultan\u00e9ment \u00e0 Kinshasa et \u00e0 Bunia.\n\nFinanc\u00e9e \u00e0 hauteur de plus de 49 000 dollars am\u00e9ricains par la MONUSCO, \u00e0 travers sa Section des affaires politiques, l\u2019infrastructure a \u00e9t\u00e9 construite en six mois. Elle comprend quatre locaux, dont une grande salle de r\u00e9union \u00e9quip\u00e9e d\u2019un syst\u00e8me de visioconf\u00e9rence et d\u2019une connexion Internet.\n\nCe b\u00e2timent servira de cadre de concertation entre les communaut\u00e9s, les autorit\u00e9s, la soci\u00e9t\u00e9 civile et les autres acteurs de paix. Il permettra notamment de coordonner les initiatives de m\u00e9diation, de documenter les conflits et d\u2019assurer le suivi des engagements pris dans le cadre des diff\u00e9rents processus de paix.\n\nPour Christian Vangazi, responsable du M\u00e9canisme de dialogue permanent en Ituri, l\u2019ambition est d\u2019agir en amont, pour pr\u00e9venir la survenance des violences.\n\n\u00ab *Nous voulons \u00eatre vraiment un m\u00e9canisme qui va anticiper les conflits. L\u2019une des missions est aussi celle d\u2019organiser des m\u00e9diations, des dialogues intracommunautaires ou intercommunautaires* \u00bb, explique-t-il.\n\n**Inscrire les efforts de paix dans la dur\u00e9e**\n\nFruit de trois ann\u00e9es de consultations inclusives soutenues par la MONUSCO, le m\u00e9canisme est n\u00e9 d\u2019une initiative des acteurs locaux avant d\u2019\u00eatre institutionnalis\u00e9 par un arr\u00eat\u00e9 minist\u00e9riel.\n\nDot\u00e9 d\u2019un secr\u00e9tariat permanent, d\u2019un comit\u00e9 technique de facilitation et d\u2019un Conseil consultatif et de contr\u00f4le, il contribuera au suivi des accords de paix, au renforcement des syst\u00e8mes d\u2019alerte pr\u00e9coce et \u00e0 une participation accrue des femmes et des jeunes aux processus de paix.\n\nLors de la c\u00e9r\u00e9monie de lancement, le 19 novembre, Vivian van de Perre, Repr\u00e9sentante sp\u00e9ciale adjointe du Secr\u00e9taire g\u00e9n\u00e9ral des Nations Unies en RDC en charge de la protection et des op\u00e9rations, a soulign\u00e9 l\u2019importance d\u2019investir durablement dans la pr\u00e9vention des violences.\n\n\u00ab *Le lancement aujourd\u2019hui n\u2019est pas une fin. C\u2019est le d\u00e9but d\u2019une responsabilit\u00e9 collective. La v\u00e9ritable mesure du succ\u00e8s du M\u00e9canisme de dialogue permanent en Ituri sera sa capacit\u00e9 \u00e0 pr\u00e9venir les tensions, \u00e0 rapprocher les communaut\u00e9s, \u00e0 accompagner la mise en \u0153uvre des engagements et surtout \u00e0 intervenir avant que la violence ne reprenne* \u00bb, a-t-elle d\u00e9clar\u00e9.\n\n**La paix, une responsabilit\u00e9 collective**\n\nIntervenant depuis Bunia, le gouverneur militaire de l\u2019Ituri, le g\u00e9n\u00e9ral-major Gaby Kasongo Mulumba, a insist\u00e9 sur la compl\u00e9mentarit\u00e9 entre les r\u00e9ponses s\u00e9curitaires et les efforts de dialogue.\n\n\u00ab *La paix en Ituri n\u2019est pas exclusivement l\u2019\u0153uvre des forces de d\u00e9fense et de s\u00e9curit\u00e9. Elle exige \u00e9galement une volont\u00e9 politique, une responsabilit\u00e9 collective et un engagement sinc\u00e8re de toutes les communaut\u00e9s* \u00bb, a-t-il d\u00e9clar\u00e9, soulignant que le m\u00e9canisme doit devenir un v\u00e9ritable instrument de rapprochement entre les communaut\u00e9s.\n\n\u00c0 Kinshasa, le vice-ministre des Affaires coutumi\u00e8res, Mwami Jean-Baptiste Ndeze, repr\u00e9sentant le ministre de l\u2019Int\u00e9rieur, de la S\u00e9curit\u00e9, de la D\u00e9centralisation et des Affaires coutumi\u00e8res, a insist\u00e9 sur la n\u00e9cessit\u00e9 de traduire les engagements en r\u00e9sultats tangibles pour les populations civiles.\n\n\u00ab *Le dialogue permanent ne doit pas \u00eatre un simple slogan, ni une succession de rencontres protocolaires. Il doit produire des r\u00e9sultats concrets, mesurables et perceptibles dans la vie quotidienne des populations. Chaque conflit \u00e9vit\u00e9, chaque diff\u00e9rend r\u00e9solu pacifiquement, chaque jeune d\u00e9tourn\u00e9 de la violence et chaque communaut\u00e9 r\u00e9concili\u00e9e constituera une victoire pour la R\u00e9publique.* \u00bb\n\nL\u2019enjeu est d\u00e9sormais de faire de ce nouvel espace un v\u00e9ritable outil de pr\u00e9vention et de r\u00e9solution des conflits, accessible aux communaut\u00e9s, et de traduire les engagements de paix en avanc\u00e9es concr\u00e8tes et durables pour les habitants de l\u2019Ituri.\n\n***-Didier Vignon Dossou-Gbakon***",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/4316",
-                    "id": 4316,
-                    "name": "UN Organization Stabilization Mission in the Democratic Republic of the Congo",
-                    "shortname": "MONUSCO",
-                    "longname": "United Nations Organization Stabilization Mission in the Democratic Republic of the Congo",
-                    "homepage": "https://monusco.unmissions.org/en",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240603",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T06:48:17+00:00",
-                "created": "2026-12-01T05:18:25+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240603"
-    },
-    {
-        "id": "4240602",
-        "score": 1,
-        "fields": {
-            "title": "Ituri: MONUSCO provides the Permanent dialogue mechanism with a building to strengthen conflict prevention",
-            "body": "The Permanent Dialogue Mechanism in Ituri now has a dedicated space for its activities in Bunia, in Ituri Province. On 20 November 2026, MONUSCO handed over a building to the provincial authorities to serve as the headquarters of this structure, which aims to strengthen conflict prevention, monitor peace agreements and foster rapprochement between communities in a province that has faced recurring cycles of violence for several decades. The mechanism was officially launched the previous day, simultaneously in Kinshasa and Bunia.\n\nFunded by MONUSCO to the tune of more than US$49,000 through its Political Affairs Section, the facility was built over a period of six months. It comprises four rooms, including a large meeting room equipped with a videoconferencing system and an Internet connection.\n\nThe building will serve as a platform for consultation and dialogue between communities, authorities, civil society and other peace stakeholders. In particular, it will help coordinate mediation initiatives, document conflicts and monitor commitments made under various peace processes.\n\nAccording to Christian Vangazi, Head of the Permanent Dialogue Mechanism in Ituri, the objective is to take proactive action to prevent violence before it occurs.\n\n\u201c*We want to be a mechanism that truly anticipates conflicts. One of our responsibilities is also to organize mediation initiatives, as well as intra-community and inter-community dialogues,*\u201d he explained.\n\n**Sustaining Peace Efforts Over the Long Term**\n\nThe mechanism is the result of three years of inclusive consultations supported by MONUSCO. It originated as an initiative by local stakeholders before being institutionalized through a ministerial decree.\n\nEquipped with a permanent secretariat, a technical facilitation committee, and an Advisory and Oversight Council, the mechanism will contribute to monitoring peace agreements, strengthening early warning systems, and increasing the participation of women and young people in peace processes.\n\nDuring the launch ceremony on 19 November, Vivian van de Perre, Deputy Special Representative of the United Nations Secretary-General in the Democratic Republic of the Congo, in charge of Protection and Operations, emphasized the importance of making long-term investments in violence prevention.\n\n\u201c*Today's launch is not an end in itself. It is the beginning of a collective responsibility. The true measure of the success of the Permanent Dialogue Mechanism in Ituri will be its ability to prevent tensions, bring communities closer together, support the implementation of commitments and, above all, intervene before violence erupts again,*\u201d she stated.\n\n**Peace: A Collective Responsibility**\n\nSpeaking from Bunia, the Military Governor of Ituri, Major General Gaby Kasongo Mulumba, emphasized the complementary roles of security measures and dialogue efforts.\n\n*\u201cPeace in Ituri is not solely the responsibility of the defence and security forces. It also requires political will, collective responsibility and the genuine commitment of all communities,*\u201d he said, stressing that the mechanism must become a genuine instrument for bringing communities closer together.\n\nIn Kinshasa, Deputy Minister for Customary Affairs Mwami Jean-Baptiste Ndeze, representing the Minister of the Interior, Security, Decentralization and Customary Affairs, stressed the need to translate commitments into tangible results for civilian populations.\n\n\u201c*Permanent dialogue must not be a mere slogan or a succession of ceremonial meetings. It must deliver concrete, measurable results that people can see and feel in their daily lives. Every conflict prevented, every dispute resolved peacefully, every young person steered away from violence and every community reconciled will represent a victory for the Republic*.\u201d\n\nThe challenge now is to turn this new facility into a genuine tool for conflict prevention and resolution, accessible to communities, and to translate peace commitments into concrete and lasting progress for the people of Ituri.\n\n***-Didier Vignon Dossou-Gbakon***",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/4316",
-                    "id": 4316,
-                    "name": "UN Organization Stabilization Mission in the Democratic Republic of the Congo",
-                    "shortname": "MONUSCO",
-                    "longname": "United Nations Organization Stabilization Mission in the Democratic Republic of the Congo",
-                    "homepage": "https://monusco.unmissions.org/en",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240602",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T06:49:52+00:00",
-                "created": "2026-12-01T05:17:22+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240602"
-    },
-    {
-        "id": "4240594",
-        "score": 1,
-        "fields": {
-            "title": "Southern Africa - Food Security Outlook: Conflict and El Ni\u00f1o to sustain severe food insecurity despite seasonal harvests, October 2026 - May 2027",
-            "body": "**Key Messages**\n\n- **From October 2026 to January 2027, Emergency (IPC Phase 4) outcomes are expected in conflict-affected areas of eastern DRC, while Crisis (IPC Phase 3) outcomes will be widespread across drought-prone and deficit-producing areas of southern Africa.** Crisis (IPC Phase 3) outcomes are expected across southern and central Malawi and Mozambique, southern Madagascar, and much of Zimbabwe as declining household food stocks, below-average purchasing power, and conflict-related disruptions constrain food access. Outcomes aligned with Crisis (IPC Phase 3) are expected in southern Angola, while Stressed (IPC Phase 2) outcomes are expected to persist in isolated areas of Lesotho and Zambia.\n- **From February to May 2027, seasonal harvests are expected to support improvements in food security outcomes across parts of DRC, Angola, Malawi, and Mozambique.** In DRC, improved food consumption beginning with the January green harvests is expected to support improvements from Emergency (IPC Phase 4) to Crisis (IPC Phase 3) in the eastern highlands and to Stressed (IPC Phase 2) in parts of Greater Kasai. However, many conflict-affected households will continue to face food consumption gaps. Seasonal harvests are also expected to support improvements to Stressed (IPC Phase 2) in southern Angola and parts of Malawi and Mozambique. Nevertheless, Crisis (IPC Phase 3) outcomes are expected to persist across much of Zimbabwe, southern Madagascar, and conflict-affected areas of eastern DRC and northern Mozambique, while Stressed (IPC Phase 2) outcomes are expected to expand across Zambia.\n- **Conflict remains the principal driver of the region's most severe acute food insecurity, particularly in eastern DRC and northern Mozambique.** Emergency (IPC Phase 4) outcomes are expected through January 2027 in the highlands of Fizi, Mwenga, Kalehe, and Masisi in eastern DRC, where intense fighting has severely disrupted agricultural activities, market functioning, and humanitarian access. Crisis (IPC Phase 3) outcomes are expected to persist in conflict- and flood-affected areas despite seasonal improvements following the January harvests. In Mozambique, persistent insecurity and displacement in Cabo Delgado and parts of northern Nampula are expected to sustain Crisis (IPC Phase 3) and Stressed! (IPC Phase 2!) outcomes through May, with humanitarian food assistance mitigating food consumption gaps in some areas of northern Mozambique.\n- **A very strong El Ni\u00f1o is expected to undermine the 2026/27 agricultural season across much of southern Africa, limiting production and livelihood recovery.** Below-average rainfall, a delayed onset of seasonal rains, prolonged dry spells, and above-average temperatures are expected across Zimbabwe, southern and central Mozambique, southern Malawi, and parts of Zambia, Angola, Madagascar, and Lesotho. These conditions, compounded by limited access to agricultural inputs and depleted productive assets in some areas, are expected to reduce area planted, agricultural labor opportunities, pasture availability, and livestock production.\n- **Elevated food prices and constrained purchasing power will continue to limit food access, despite relatively favorable aggregate regional food supplies**. Above-average regional cereal production in 2026, supported by strong harvests in Zambia and South Africa, has helped buffer regional supply pressures. However, elevated staple food and transport costs, coupled with below-average incomes and increasing market dependence, are limiting food access among poor households in Malawi, Mozambique, southern Angola, DRC, and Zimbabwe. Inflation and foreign exchange shortages further constrain household purchasing power in Malawi. By contrast, relatively favorable food availability and lower staple food prices in parts of Zambia and Lesotho are moderating acute food insecurity, although declining household incomes and food stocks continue to constrain food access among some poor households.\n- **Seasonal harvests will support uneven and often short-lived improvements in food security from early 2027.** January harvests in eastern DRC and harvests beginning between March and May in southern Angola, Malawi, and Mozambique are expected to partially alleviate food consumption gaps. However, below-average production in southern Madagascar and Zimbabwe will limit seasonal recovery, with Crisis (IPC Phase 3) outcomes expected to persist through May. In Zambia, Stressed (IPC Phase 2) outcomes are expected to expand from February as household food stocks decline. Despite anticipated regional production shortfalls in 2027, the full effects of El Ni\u00f1o are expected to emerge gradually, with the most severe food security impacts likely to materialize beyond May and peak during the 2027/28 lean season.\n\n**This regional report summarizes the analysis presented in FEWS NET\u2019s country-level Food Security Outlooks for October 2026- May 2027.**",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/529",
-                    "id": 529,
-                    "name": "Famine Early Warning System Network",
-                    "shortname": "FEWS NET",
-                    "longname": "Famine Early Warning System Network",
-                    "spanish_name": "Red de Sistemas de Alerta Temprana contra la Hambruna",
-                    "homepage": "https://fews.net/",
-                    "type": {
-                        "id": 271,
-                        "name": "Government"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240594",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T05:46:56+00:00",
-                "created": "2026-12-01T02:57:26+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240594"
-    },
-    {
-        "id": "4240552",
-        "score": 1,
-        "fields": {
-            "title": "Concept des Op\u00e9rations \u2013 Cluster Logistique: R\u00e9publique Centrafricaine (RCA), Novembre 2026",
-            "body": "Ce Concept des Op\u00e9rations est un document ouvert qui s\u2019adapte aux \u00e9volutions du contexte humanitaire, des besoins op\u00e9rationnels et des capacit\u00e9s logistiques disponibles en R\u00e9publique Centrafricaine (RCA). Les activit\u00e9s et services mentionn\u00e9s pourront \u00eatre ajust\u00e9s en fonction de l\u2019\u00e9volution de la situation dans le pays, des besoins exprim\u00e9s par la communaut\u00e9 humanitaire, des analyses et recommandations faites p\u00e9riodiquement ainsi que les ressources disponibles.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/3594",
-                    "id": 3594,
-                    "name": "Logistics Cluster",
-                    "shortname": "Logistics Cluster",
-                    "homepage": "https://www.logcluster.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                },
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1741",
-                    "id": 1741,
-                    "name": "World Food Programme",
-                    "shortname": "WFP",
-                    "longname": "United Nations World Food Programme",
-                    "spanish_name": "Programa Mundial de Alimentos",
-                    "homepage": "https://www.wfp.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240552",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T04:16:19+00:00",
-                "created": "2026-11-30T16:10:07+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240552"
-    },
-    {
-        "id": "4240548",
-        "score": 1,
-        "fields": {
-            "title": "Evaluer la faisabilit\u00e9 de l\u2019assistance en transfert mon\u00e9taire: Analyse des conditions de march\u00e9 et des pr\u00e9f\u00e9rences des communaut\u00e9s (Novembre 2026 | R\u00e9publique centrafricaine)",
-            "body": "**MESSAGES CL\u00c9S**\n\n\u2022 En R\u00e9publique centrafricaine, la pr\u00e9f\u00e9rence des m\u00e9nages pour les transferts mon\u00e9taires (TM) est r\u00e9elle, mais ne correspond pas toujours \u00e0 l\u2019aide effectivement re\u00e7ue ni \u00e0 leurs besoins. Cependant, cette pr\u00e9f\u00e9rence varie fortement d\u2019une zone \u00e0 l\u2019autre et doit donc \u00eatre analys\u00e9e localement tout en \u00e9tant confront\u00e9e aux conditions n\u00e9cessaires : fonctionnalit\u00e9 des march\u00e9s, \u00e9volution des prix, pr\u00e9sence de prestataires financiers et risques de protection.\n\n\u2022 L\u2019\u00e9valuation de la faisabilit\u00e9 des TM d\u00e9coule de ce besoin d\u2019alignement sur les pr\u00e9f\u00e9rences des communaut\u00e9s tout en s\u2019assurant de la pr\u00e9sence des bonnes conditions pour cette modalit\u00e9. Cette analyse permet de d\u00e9finir si une assistance en cash est recommand\u00e9e dans une sous-pr\u00e9fecture (SP) sp\u00e9cifique, ou si des mesures de mitigation sont n\u00e9cessaires.\n\n\u2022 La faisabilit\u00e9 des TM est le plus souvent conditionnelle en RCA, en raison de contraintes multiples. Elle est meilleure dans des zones commerciales et d\u2019\u00e9changes, et se d\u00e9grade dans les zones p\u00e9riph\u00e9riques et enclav\u00e9es. Dans le nord-ouest, ce sont surtout les risques li\u00e9s au cash qui la limitent, malgr\u00e9 des march\u00e9s fonctionnels. Cela ne veut pas dire que l\u2019assistance en TM est impossible, mais que des mesures de mitigation sont n\u00e9cessaires.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240548",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T05:36:30+00:00",
-                "created": "2026-11-30T16:03:17+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240548"
-    },
-    {
-        "id": "4240546",
-        "score": 1,
-        "fields": {
-            "title": "RDC | Bulletin du Cluster Sant\u00e9 \u2013 Octobre 2026",
-            "body": "En R\u00e9publique d\u00e9mocratique du Congo, les conflits arm\u00e9s, les d\u00e9placements de population et l\u2019\u00e9pid\u00e9mie de maladie \u00e0 virus Ebola (MVE) continuent de limiter l\u2019acc\u00e8s aux soins essentiels, notamment en Ituri, au Nord-Kivu et au Sud-Kivu. En 2026, 12,6 millions de personnes ont besoin d\u2019une assistance sanitaire et 5,4 millions sont cibl\u00e9es par la r\u00e9ponse du Cluster Sant\u00e9.\n\nDe janvier \u00e0 octobre 2026, le bulletin fait \u00e9tat de 96 attaques contre les soins de sant\u00e9 dans 34 zones de sant\u00e9 de 5 provinces. Ces incidents ont touch\u00e9 39 structures sanitaires ou centres de traitement Ebola, ainsi que 21 ambulances.\n\nSous la coordination des autorit\u00e9s sanitaires, les partenaires du Cluster Sant\u00e9 appuient la pr\u00e9vention et le contr\u00f4le des infections, la sensibilisation communautaire, les soins obst\u00e9tricaux et n\u00e9onatals d\u2019urgence et le soutien psychosocial. En Ituri, 27 structures sanitaires ont \u00e9t\u00e9 contractualis\u00e9es dans le cadre des efforts visant \u00e0 \u00e9largir la gratuit\u00e9 des soins essentiels. Le Cluster Sant\u00e9 poursuit son plaidoyer pour la continuit\u00e9 des services dans les zones difficiles d\u2019acc\u00e8s.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/15477",
-                    "id": 15477,
-                    "name": "Health Cluster",
-                    "shortname": "Health Cluster",
-                    "homepage": "https://healthcluster.who.int/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                },
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1275",
-                    "id": 1275,
-                    "name": "World Health Organization",
-                    "shortname": "WHO",
-                    "longname": "World Health Organization",
-                    "spanish_name": "Organizaci\u00f3n Mundial de la Salud",
-                    "homepage": "https://www.who.int/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240546",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-12-01T12:24:30+00:00",
-                "created": "2026-11-30T15:47:48+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240546"
-    },
-    {
-        "id": "4240501",
-        "score": 1,
-        "fields": {
-            "title": "CORE Emergency situation in Chad: Update on arrivals from Sudan (29 Nov. 2026)",
-            "body": "Since April 2023, the CNARR, UNHCR and IOM monitor and assist an influx of Sudanese refugees and Chadian returnees arriving in the provinces of Ouaddai, Sila, Wadi-Fira and Ennedi Est. Humanitarian agencies support the Chadian Government and local authorities to provide lifesaving assistance and protection services. The Government and UNHCR assisted 70,4% of refugees to relocate from spontaneous arrival sites to extended and newly established settlements where refugees and host communities benefit from the services delivered by humanitarian teams.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4240501",
-            "date": {
-                "original": "2026-11-30T00:00:00+00:00",
-                "changed": "2026-11-30T14:23:41+00:00",
-                "created": "2026-11-30T11:03:47+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4240501"
     }
 ]
