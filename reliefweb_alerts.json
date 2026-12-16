@@ -1,5 +1,169 @@
 [
     {
+        "id": "4243124",
+        "score": 1,
+        "fields": {
+            "title": "RD Congo : Chiffres humanitaires cl\u00e9s (au 30 novembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243124",
+            "date": {
+                "original": "2026-12-16T00:00:00+00:00",
+                "changed": "2026-12-16T23:05:47+00:00",
+                "created": "2026-12-16T23:05:33+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243124"
+    },
+    {
+        "id": "4243123",
+        "score": 1,
+        "fields": {
+            "title": "DR Congo: Humanitarian Key Figures (as of 30 November 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243123",
+            "date": {
+                "original": "2026-12-16T00:00:00+00:00",
+                "changed": "2026-12-16T23:04:03+00:00",
+                "created": "2026-12-16T23:03:46+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243123"
+    },
+    {
+        "id": "4243122",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo : Tableau de bord humanitaire (P\u00e9riode de rapportage : septembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243122",
+            "date": {
+                "original": "2026-12-16T00:00:00+00:00",
+                "changed": "2026-12-16T23:01:03+00:00",
+                "created": "2026-12-16T23:00:45+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243122"
+    },
+    {
+        "id": "4243121",
+        "score": 1,
+        "fields": {
+            "title": "Democratic Republic of the Congo: Humanitarian Dashboard (September 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243121",
+            "date": {
+                "original": "2026-12-16T00:00:00+00:00",
+                "changed": "2026-12-16T22:59:19+00:00",
+                "created": "2026-12-16T22:58:48+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243121"
+    },
+    {
         "id": "4243014",
         "score": 1,
         "fields": {
@@ -1602,182 +1766,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4242274"
-    },
-    {
-        "id": "4242257",
-        "score": 1,
-        "fields": {
-            "title": "UNFPA Democratic Republic of Congo Situation Report (July - September 2026)",
-            "body": "Eastern Democratic Republic of the Congo is facing a severe humanitarian emergency, driven by escalating violence, widespread displacement, and an expanding Ebola outbreak. Heightened fear, stigma, and disruptions caused by the epidemic have triggered an acute maternal healthcare crisis, resulting in a 20 per cent decline in hospital deliveries and a drop of more than 45 per cent in deliveries at primary healthcare centres.\n\nThe deteriorating security and protection environment has also contributed to a surge in gender-based violence, including conflict-related sexual violence, while further restricting survivors\u2019 access to clinical management of rape services. As a result, fewer survivors are accessing timely post-rape care within the critical 72-hour window, particularly in areas affected by Ebola.\n\nIn response, UNFPA has deployed more than 200 midwives and equipped six Ebola treatment centres with dedicated maternity units. Between July and September, UNFPA and its partners reached more than 42,000 people with sexual and reproductive health services across 259 supported health facilities, including providing childbirth assistance to 41,225 women. In addition, 3,083 inter-agency reproductive health kits were distributed, providing essential supplies to meet the sexual and reproductive health needs of approximately 15 million people. Nearly 318,000 people also received gender-based violence prevention, risk mitigation, and response services through community outreach activities and 26 women and girls\u2019 safe spaces.\n\nUNFPA requires a total of US$72 million to sustain its life-saving humanitarian response in the Democratic Republic of the Congo. As of 30 September, half of the required funding remained unmet. Urgent support from donors and financial partners is essential to close this funding gap and ensure the continuity of critical emergency maternal healthcare and protection services for women and girls.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1070",
-                    "id": 1070,
-                    "name": "United Nations Population Fund",
-                    "shortname": "UNFPA",
-                    "longname": "United Nations Population Fund",
-                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
-                    "homepage": "https://www.unfpa.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242257",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-11T02:24:26+00:00",
-                "created": "2026-12-10T17:03:09+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242257"
-    },
-    {
-        "id": "4242244",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique d\u00e9mocratique du Congo - Sud-Kivu : Les violences aggravent les d\u00e9placements et entravent l\u2019assistance humanitaire dans le territoire d\u2019Uvira - Flash Update #3 (10 d\u00e9cembre 2026)",
-            "body": "Ce rapport est produit par OCHA RDC en collaboration avec les partenaires humanitaires.\n\n**FAITS SAILLANTS**\n\n- Au moins 156 000 personnes nouvellement d\u00e9plac\u00e9es depuis le 20 novembre, avec des besoins humanitaires critiques dans les zones de sant\u00e9 de Ruzizi et de Lemera \u00e0 la suite de l\u2019intensification des affrontements ;\n- L\u2019ins\u00e9curit\u00e9 et les perturbations de la circulation sur la RN5 emp\u00eachent l\u2019acheminement de l\u2019assistance humanitaire aux populations d\u00e9plac\u00e9es qui en ont besoin dans les zones affect\u00e9es ;\n- De nouveaux cas de chol\u00e9ra \u00e0 Ndunda et Kimuka menacent les populations d\u00e9plac\u00e9es, dans un contexte de besoins accrus en eau, hygi\u00e8ne, assainissement et sant\u00e9 ;\n- Le pillage du Centre hospitalier de Mulenge et du poste de sant\u00e9 de Kihinga dans le territoire d\u2019Uvira compromet l\u2019acc\u00e8s aux soins de sant\u00e9 des populations affect\u00e9es.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242244",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-11T04:37:18+00:00",
-                "created": "2026-12-10T15:48:35+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242244"
-    },
-    {
-        "id": "4242243",
-        "score": 1,
-        "fields": {
-            "title": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
-            "body": "**HIGHLIGHTS**\n\n- Humanitarian mission ambushed on the Delemb\u00e9 axis in Vakaga Prefecture\n- One person killed and nearly 2,000 people affected by severe weather in Alindao\n- Nine women\u2019s groups from refugee and host communities receive support for income-generating activities\n\n**GENERAL CONTEXT**\n\nK\u00e9mo Prefecture \u2013 Center\n\n- In Gualabadja commune, Ndjoukou sub-prefecture, approximately 4,000 people from Bodouna, Democratic Republic of the Congo (DRC), are in urgent need of shelter, essential household items, water, hygiene and sanitation services, and access to basic services. The population crossed into the Central African Republic on 11 November following threats from armed groups. They are currently living in eight villages located at least 35 km from Ndjoukou. While some are being hosted by local families, others are living in the open. The risk of Ebola virus disease spreading requires particular attention to response coordination and the strengthening of public health prevention measures.\n\nVakaga Prefecture \u2013 North-East\n\n- On 4 December, assailants ambushed a team from a non-governmental organization (NGO) 33 km from Birao, on the Delemb\u00e9 axis. The team was conducting a joint mission with the Vakaga Health District in Ouandja commune. No injuries were reported. The attackers stole personal belongings from team members. The team subsequently returned to Birao with the support of a MINUSCA convoy travelling from Tiringoulou. Since January 2026, Vakaga has recorded the highest number of security incidents affecting humanitarian actors in the country, with 24 incidents reported. This ambush brings the number of attacks against humanitarian convoys in Vakaga to five in 2026, out of 28 incidents nationwide. Cross-border movements of armed groups remain a major driver of insecurity, continuing to hamper humanitarian access and undermine the safety of humanitarian operations.\n\n**HUMANITARIAN NEEDS AND RESPONSE**\n\n**Multisectoral**\n\nOuham-Fafa Prefecture \u2013 North-West\n\n- Between 3 and 4 December, two fires of unknown origin destroyed or damaged the homes of seven households in Gbazara Centre, in the town of Batangafo. The incidents affected both the host community neighbourhood and the internally displaced persons (IDP) site in the same locality. Of the seven affected households, two were displaced households, representing 14 people. Minor injuries were reported among individuals involved in rescue efforts and the protection of property. Priority needs include shelter assistance, essential household items and medical care for the injured.\n\n**Protection**\n\nMbomou Prefecture \u2013 South-East\n\n- From 2 to 4 December, the International Committee for Emergency Aid and Development (CIAUD) recorded 13 protection incidents in Bangassou and Rafa\u00ef, including nine cases of gender-based violence (GBV), two violations of the right to life and physical integrity, and two violations of the right to liberty and security. As part of prevention and awareness-raising activities, five community-wide awareness-raising sessions were conducted in Bangassou, Rafa\u00ef and Gambo. Topics covered included the rights of children with disabilities, the importance of recreational activities and psychosocial support, referral pathways and assistance services for survivors of GBV and sexual exploitation and abuse, as well as the right to protection from all forms of violence. In total, 160 people participated in the awareness sessions.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242243",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-11T03:44:43+00:00",
-                "created": "2026-12-10T15:45:45+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242243"
-    },
-    {
-        "id": "4242245",
-        "score": 1,
-        "fields": {
-            "title": "Compte Rendu : Reunion mensuelle du mois de novembre 2026",
-            "body": "La r\u00e9union conjointe a r\u00e9uni **99 participants repr\u00e9sentant environ 35 organisations**. Elle a port\u00e9 sur la situation nutritionnelle, le bilan du HNRP 2026, la pr\u00e9paration du HNRP 2027, l\u2019\u00e9valuation de la coordination du Cluster et le suivi des interventions.\n\n- **Surveillance nutritionnelle.** La compl\u00e9tude des rapports SNSAP atteint **95 %**, avec 13 provinces \u00e0 100 %. Le Sankuru (14 zones de sant\u00e9), le Nord-Ubangi (10) et la Tshuapa (8) concentrent le plus grand nombre de zones en urgence nutritionnelle. Les participants ont demand\u00e9 une r\u00e9ponse imm\u00e9diate, notamment au Sankuru et en Tshuapa.\n- **R\u00e9ponse humanitaire.** Le budget nutrition r\u00e9vis\u00e9 du HNRP 2026, estim\u00e9 \u00e0 environ **180 millions USD**, est financ\u00e9 \u00e0 **51 %**, et les r\u00e9alisations pour le traitement de la malnutrition aigu\u00eb s\u00e9v\u00e8re d\u00e9passent les cibles. Pour 2027, l\u2019analyse couvre **268 zones de sant\u00e9**, dont **197 \u00e0 s\u00e9v\u00e9rit\u00e9 nutritionnelle \u00e9lev\u00e9e**. Le budget pr\u00e9visionnel est de **211 \u00e0 212 millions USD** pour **2,4 millions de personnes cibl\u00e9es**.\n- **R\u00e9ponse nutritionnelle \u00e0 la MVE.** Le suivi couvre **67 centres de traitement Ebola**, dont **36 sont consid\u00e9r\u00e9s comme inactifs faute de donn\u00e9es**. Des zones touch\u00e9es en Tshopo et dans le Haut-Uele ne rapportent aucune activit\u00e9 de prise en charge nutritionnelle. Le Cluster a rappel\u00e9 l\u2019obligation du rapportage hebdomadaire.\n- **CCPM et vitamine A.** L\u2019\u00e9valuation de la coordination a cibl\u00e9 **72 organisations**, avec une \u00e9ch\u00e9ance fix\u00e9e au **1er d\u00e9cembre 2026**. La campagne de suppl\u00e9mentation en vitamine A pr\u00e9vue du **1er au 30 d\u00e9cembre** cible les enfants de **6 \u00e0 59 mois**. Les retards d\u2019acheminement, les ruptures signal\u00e9es en province et la gr\u00e8ve en cours risquent d\u2019en perturber la mise en \u0153uvre.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/4145",
-                    "id": 4145,
-                    "name": "Nutrition Cluster",
-                    "shortname": "Nutrition Cluster",
-                    "homepage": "http://nutritioncluster.net/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                },
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1979",
-                    "id": 1979,
-                    "name": "UN Children's Fund",
-                    "shortname": "UNICEF",
-                    "longname": "United Nations Children's Fund",
-                    "spanish_name": "Fondo de las Naciones Unidas para la Infancia",
-                    "homepage": "https://www.unicef.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242245",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-11T04:33:15+00:00",
-                "created": "2026-12-10T15:38:27+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242245"
     }
 ]
