@@ -1,5 +1,85 @@
 [
     {
+        "id": "4243284",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique D\u00e9mocratique du Congo - \u00c9pid\u00e9mie de maladie \u00e0 virus Ebola - Aper\u00e7u de la situation, semaine 50 - \u00e0 la date du 13 d\u00e9cembre 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243284",
+            "date": {
+                "original": "2026-12-17T00:00:00+00:00",
+                "changed": "2026-12-17T14:23:14+00:00",
+                "created": "2026-12-17T13:42:09+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243284"
+    },
+    {
+        "id": "4243263",
+        "score": 1,
+        "fields": {
+            "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 15 Dec 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/50373",
+                    "id": 50373,
+                    "name": "Africa Centres for Disease Control and Prevention",
+                    "shortname": "Africa CDC",
+                    "longname": "Africa Centres for Disease Control and Prevention",
+                    "homepage": "https://africacdc.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243263",
+            "date": {
+                "original": "2026-12-15T00:00:00+00:00",
+                "changed": "2026-12-17T13:22:46+00:00",
+                "created": "2026-12-17T12:19:45+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243263"
+    },
+    {
         "id": "4243225",
         "score": 1,
         "fields": {
@@ -1681,86 +1761,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4242532"
-    },
-    {
-        "id": "4242529",
-        "score": 1,
-        "fields": {
-            "title": "Gabon Floods - Imminent DREF Operation (MDRGA016)",
-            "body": "**Scenario analysis**\n\n**When and where is the hazard expected to happen?**\n\nSince the beginning of November, several parts of Gabon have experienced above-average rainfall. The highest positive rainfall anomalies have been observed across the southern, western and eastern parts of the country, where cumulative rainfall has exceeded the long-term average by approximately 50-200 mm for this period of the year. These rainfall surpluses indicate wetter-than-normal conditions across much of the country and have contributed to increasing soil moisture levels in many areas.\n\nMedium-range forecasts from the National Oceanic and Atmospheric Administration (NOAA) and the European Centre for Medium-Range Weather Forecasts (ECMWF) indicate a continued likelihood of above-average rainfall across much of Gabon in the coming weeks, particularly in the southern and western regions.  \n In addition, the ECMWF Extreme Forecast Index (EFI) highlights an increased probability of rainfall exceeding climatological norms across the western half of Gabon from 14th to 28th December. This indicates potential for unusually wet conditions and an elevated likelihood of high-impact rainfall events relative to what is typically observed at this time of year.\n\nGiven the sustained above-average rainfall observed since early November and the forecast for continued heavy precipitation, soil moisture conditions are expected to further increase, resulting in soil saturation across many parts of the country. Consequently, river and stream levels are likely to rise, increasing the risk of riverine and flash floods, particularly in low-lying and flood-prone areas.  \n Communities located along major river systems, wetlands, and urban centres with limited drainage capacity may face an elevated risk of inundation, damage to infrastructure and housing, disruption of transport networks, and impacts on livelihoods. Continued monitoring of rainfall forecasts, river conditions, and flood indicators will be essential to refine geographical targeting and support timely preparedness and early action measures.\n\n**Explain the underlying vulnerabilities and risks the hazard poses for at-risk communities?**\n\nHeavy rainfall expected between 10 and 30 December 2026 threatens communities already weakened by recurrent flooding, as demonstrated by the 2024 Mouila Floods DREF and the January 2026 floods in Libreville. Multisectoral assessments conducted in 2026 in the seven targeted areas identified 2,160 households, or 10,800 people, affected by climate shocks, of whom only 3,650 received assistance from the Gabonese Red Cross, leaving 7,150 people without support. This situation reveals a progressive weakening of household resilience to recurrent flooding and a significant gap between humanitarian needs and local response capacities. Vulnerability is exacerbated by socioeconomic hardship, uncontrolled urbanisation and the settlement of low-income populations in high-risk areas.  \n Depending on the locality, the main exposure factors include fragile housing, inadequate drainage and sanitation systems, proximity to watercourses, stagnant rainwater and isolation of certain neighbourhoods, particularly in Libreville, Franceville, Lambar\u00e9n\u00e9, Mouila, Tchibanga, Koulamoutou and Port-Gentil. Greater Libreville, Port-Gentil and Tchibanga are mainly exposed to pluvial flooding caused by stagnant water; Lambar\u00e9n\u00e9 and Mouila to flooding of the Ogoou\u00e9 and Ngouni\u00e9 rivers; and Franceville and Koulamoutou to heavy runoff, with a risk of isolation in Koulamoutou if roads are cut off.\n\nFlooding and heavy rainfall are likely to exacerbate health and protection risks. Contamination of drinking water sources, damage to latrines and malfunctioning wastewater drainage systems facilitate the spread of waterborne diseases, particularly acute diarrhoea and cholera, as well as the proliferation of malaria vectors. Loss of housing and essential belongings may also lead to displacement, family separation, loss of administrative documents and risks of violence, exploitation and discrimination, particularly in temporary shelters.  \n Older people, persons with disabilities, pregnant women, children under five, female-headed households and low-income households are particularly vulnerable. These situations may also cause psychological distress requiring appropriate psychosocial support.  \n Early action is therefore necessary to limit these impacts before the flood peak through timely alerts, safe evacuation of flood-prone areas, prevention of waterborne diseases and targeted support to the most vulnerable groups.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/96",
-                "id": 96,
-                "name": "Gabon",
-                "shortname": "Gabon",
-                "iso3": "gab",
-                "location": {
-                    "lat": -0.59,
-                    "lon": 11.8
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1242",
-                    "id": 1242,
-                    "name": "International Federation of Red Cross and Red Crescent Societies",
-                    "shortname": "IFRC",
-                    "longname": "International Federation of Red Cross and Red Crescent Societies",
-                    "spanish_name": "Federaci\u00f3n Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja",
-                    "homepage": "https://www.ifrc.org/",
-                    "type": {
-                        "id": 276,
-                        "name": "Red Cross/Red Crescent Movement"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242529",
-            "date": {
-                "original": "2026-12-11T00:00:00+00:00",
-                "changed": "2026-12-14T05:03:25+00:00",
-                "created": "2026-12-14T04:13:22+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242529"
-    },
-    {
-        "id": "4242527",
-        "score": 1,
-        "fields": {
-            "title": "CORE Situation d'urgence au Tchad : Mise \u00e0 jour des arriv\u00e9es du Soudan (14 Dec. 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4242527",
-            "date": {
-                "original": "2026-12-14T00:00:00+00:00",
-                "changed": "2026-12-14T04:47:48+00:00",
-                "created": "2026-12-14T04:03:25+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4242527"
     }
 ]
