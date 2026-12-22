@@ -1,5 +1,56 @@
 [
     {
+        "id": "4243849",
+        "score": 1,
+        "fields": {
+            "title": "Clustr sant\u00e9 Tchad: rapport de r\u00e9union de coordination mensuelle_03122026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/15477",
+                    "id": 15477,
+                    "name": "Health Cluster",
+                    "shortname": "Health Cluster",
+                    "homepage": "https://healthcluster.who.int/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                },
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1275",
+                    "id": 1275,
+                    "name": "World Health Organization",
+                    "shortname": "WHO",
+                    "longname": "World Health Organization",
+                    "spanish_name": "Organizaci\u00f3n Mundial de la Salud",
+                    "homepage": "https://www.who.int/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243849",
+            "date": {
+                "original": "2026-12-10T00:00:00+00:00",
+                "changed": "2026-12-21T15:24:30+00:00",
+                "created": "2026-12-21T15:22:16+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243849"
+    },
+    {
         "id": "4243827",
         "score": 1,
         "fields": {
@@ -38,6 +89,86 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4243827"
+    },
+    {
+        "id": "4243815",
+        "score": 1,
+        "fields": {
+            "title": "Beni: Why is trust proving so hard to rebuild? Community perceptions, rumours and expectations",
+            "body": "**Summary**\n\nIn Beni, Ebola is widely known and perceived as a serious threat. Yet the response is struggling to win people over. Our survey of 283 people in 28 neighbourhoods, conducted from 19 to 24 November 2026, shows as much. It covers the four communes where the RESET consortium (Responsive Stabilisation Through Transition), led by Mercy Corps, supports the Ebola response through its Rapid Response Fund (RRF). The main finding: the challenge lies as much in a deficit of trust as in specific knowledge gaps. Almost all respondents (98.5%) say they know about the disease, and 78% regard it as a high or very high threat. Gaps nonetheless remain: only 37% cite safe and dignified burial (SDB) as a means of prevention, and only 4% mention the alert mechanism when a relative shows symptoms. In three of the four communes, respondents more often perceive a deterioration than an improvement in knowledge and practices. The response is judged harshly: 57% consider it poor or very poor, and only 16% believe the community is involved in it. This reflects very limited buy-in, however, rather than rejection. Trust goes first to community and religious leaders, ahead of health workers and the authorities; in Beu, trust remains low across the board. More than one respondent in two (54%) had heard a rumour in the month preceding the survey. Denial, suspicion of profiteering and fear of Ebola treatment centres (ETCs) predominate. Some of the narratives about ETCs are rooted in concrete grievances: lack of food and water, no news of patients, and confirmed and suspected cases being mixed together. Respondents say rumours may lead people to refuse or delay care (86%) and not to report suspected cases (73%). The epidemic is also weakening social ties in Mulekera and Ruwenzori, mainly through fear of contamination; Beu and Bungulu remain broadly stable. Most participants consider psychosocial support useful, but few people know about it: only 25 of the 283 respondents took part. In all four communes, the foremost expectation is to be better informed, yet 23% of respondents had received no recent awareness-raising message. In our assessment, five factors are holding back the restoration of trust: a sense of being kept at arm\u2019s length, a lack of transparency in patient care, a response driven mainly by institutions, messages poorly matched to people\u2019s expectations, and fear.\n\n- We draw four priorities from this:\n- Make patient care more transparent and improve its conditions;\n- Genuinely involve communities and the leaders they trust;\n- Improve information, respond swiftly to rumours and publicise the alert mechanism;\n- Protect social ties and tailor the response to each commune.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1929",
+                    "id": 1929,
+                    "name": "Mercy Corps",
+                    "shortname": "Mercy Corps",
+                    "longname": "Mercy Corps",
+                    "homepage": "https://www.mercycorps.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243815",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T00:10:56+00:00",
+                "created": "2026-12-21T13:20:05+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243815"
+    },
+    {
+        "id": "4243813",
+        "score": 1,
+        "fields": {
+            "title": "Beni : pourquoi la confiance peine \u00e0 \u00eatre restaur\u00e9e ? Perceptions, rumeurs et attentes des communaut\u00e9s",
+            "body": "**R\u00e9sum\u00e9**\n\n\u00c0 Beni, Ebola est largement connu et per\u00e7u comme une menace s\u00e9rieuse. La riposte peine pourtant \u00e0 convaincre. Notre enqu\u00eate aupr\u00e8s de 283 personnes dans 28 quartiers, men\u00e9e du 19 au 24 novembre 2026, le montre. Elle couvre les quatre communes o\u00f9 le consortium RESET (Responsive Stabilisation Through Transition), dirig\u00e9 par Mercy Corps, appuie la r\u00e9ponse \u00e0 Ebola par son Fonds de r\u00e9ponse rapide (Rapid Response Fund, RRF). Principal enseignement : \\*\\*le d\u00e9fi tient autant \u00e0 un d\u00e9ficit de confiance qu\u2019\u00e0 des lacunes cibl\u00e9es de connaissances.\\*\\*La quasi-totalit\u00e9 des r\u00e9pondants (98,5 %) d\u00e9clare conna\u00eetre la maladie, et 78 % y voient une menace \u00e9lev\u00e9e ou tr\u00e8s \u00e9lev\u00e9e. Des lacunes persistent n\u00e9anmoins : 37 % seulement citent l\u2019enterrement digne et s\u00e9curis\u00e9 (EDS) parmi les moyens de pr\u00e9vention, et 4 % le m\u00e9canisme d\u2019alerte face aux sympt\u00f4mes d\u2019un proche. Dans trois communes sur quatre, les r\u00e9pondants per\u00e7oivent plus souvent un recul qu\u2019un progr\u00e8s des connaissances et des pratiques. L\u2019appr\u00e9ciation de la riposte est s\u00e9v\u00e8re : 57 % la jugent mauvaise ou tr\u00e8s mauvaise, et 16 % seulement estiment que la communaut\u00e9 y est impliqu\u00e9e. Il s\u2019agit toutefois d\u2019une adh\u00e9sion tr\u00e8s limit\u00e9e plut\u00f4t que d\u2019un rejet. La confiance va d\u2019abord aux leaders communautaires et religieux, devant les agents de sant\u00e9 et les autorit\u00e9s ; \u00e0 Beu, elle reste faible envers tous. Plus d\u2019un r\u00e9pondant sur deux (54 %) a entendu une rumeur dans le mois pr\u00e9c\u00e9dant l\u2019enqu\u00eate. Le d\u00e9ni, le soup\u00e7on d\u2019enrichissement et la peur des centres de traitement Ebola (CTE) dominent. Une partie des r\u00e9cits sur les CTE s\u2019appuie sur des griefs concrets : manque de nourriture et d\u2019eau, absence de nouvelles des patients, m\u00e9lange des cas confirm\u00e9s et suspects. Selon les r\u00e9pondants, les rumeurs peuvent amener \u00e0 refuser ou retarder les soins (86 %) et \u00e0 ne pas signaler un cas suspect (73 %). L\u2019\u00e9pid\u00e9mie fragilise aussi les liens sociaux \u00e0 Mulekera et \u00e0 Ruwenzori, surtout par peur de la contagion ; Beu et Bungulu restent globalement stables. Jug\u00e9 utile par la plupart des participants, le soutien psychosocial reste peu connu : seuls 25 des 283 r\u00e9pondants y ont pris part. Partout, la premi\u00e8re attente est d\u2019\u00eatre mieux inform\u00e9, alors que 23 % des r\u00e9pondants n\u2019ont re\u00e7u aucun message de sensibilisation r\u00e9cent. Selon notre lecture, cinq facteurs freinent le retour de la confiance : sentiment d\u2019\u00eatre tenu \u00e0 l\u2019\u00e9cart, manque de transparence dans la prise en charge, riposte port\u00e9e surtout par les institutions, messages peu adapt\u00e9s aux attentes et peur. Nous en tirons quatre priorit\u00e9s :\n\n- Rendre la prise en charge plus transparente et en am\u00e9liorer les conditions ;\n- Associer r\u00e9ellement les communaut\u00e9s et les leaders en qui elles ont confiance ;\n- Mieux informer, r\u00e9pondre vite aux rumeurs et faire conna\u00eetre le m\u00e9canisme d\u2019alerte ;\n- Prot\u00e9ger les liens sociaux et adapter l\u2019action \u00e0 chaque commune.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1929",
+                    "id": 1929,
+                    "name": "Mercy Corps",
+                    "shortname": "Mercy Corps",
+                    "longname": "Mercy Corps",
+                    "homepage": "https://www.mercycorps.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243813",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T00:11:28+00:00",
+                "created": "2026-12-21T13:16:49+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243813"
     },
     {
         "id": "4243690",
@@ -1519,124 +1650,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4243225"
-    },
-    {
-        "id": "4243194",
-        "score": 1,
-        "fields": {
-            "title": "SIPRI Policy Brief- When Peacekeepers Leave: Protection, Displacement and the Transition in South Kivu (December 2026)",
-            "body": "**Summary**\n\nThe early withdrawal of peace operations can affect civilian protection and influence people\u2019s decisions to flee or return home. This SIPRI Policy Brief examines the implications of the withdrawal of the United Nations Organization Stabilization Mission in the Democratic Republic of the Congo (MONUSCO) from South Kivu in 2024 for internal displacement.\n\nDrawing on interviews and displacement data, it finds that the effects of the withdrawal in the province varied according to local security dynamics and the protection role played by the mission. While the withdrawal appeared to have had little effect on displacement across much of the province, it contributed to protection gaps in areas where civilians were particularly vulnerable. The accelerated withdrawal timetable also constrained efforts to sustain protection activities.\n\nThe policy brief offers recommendations for future peace operation transitions that better account for civilian protection needs and displacement dynamics.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1143",
-                    "id": 1143,
-                    "name": "Stockholm International Peace Research Institute",
-                    "shortname": "SIPRI",
-                    "longname": "Stockholm International Peace Research Institute",
-                    "homepage": "http://www.sipri.se/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243194",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-17T10:07:35+00:00",
-                "created": "2026-12-17T08:43:00+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243194"
-    },
-    {
-        "id": "4243192",
-        "score": 1,
-        "fields": {
-            "title": "\u00c0 Bunia en R\u00e9publique d\u00e9mocratique du Congo, des journalistes s\u2019engagent \u00e0 informer pour sauver des vies face \u00e0 Ebola",
-            "body": "Derri\u00e8re son microphone \u00e0 la radio La Voix de la V\u00e9rit\u00e9, Pamoja Mapendano Serges est r\u00e9guli\u00e8rement confront\u00e9 aux inqui\u00e9tudes, aux interrogations et aux rumeurs de ses auditeurs sur la maladie \u00e0 virus Ebola.\n\nPour ce journaliste, trouver les mots justes et les sources fiables est devenu une responsabilit\u00e9 quotidienne.\n\nEn dix ann\u00e9es de carri\u00e8re, Serges a couvert deux \u00e9pid\u00e9mies d\u2019Ebola : celle qui a frapp\u00e9 le Nord-Kivu et l\u2019Ituri entre 2018 et 2020, et la 17\u1d49 \u00e9pid\u00e9mie, actuellement en cours, caus\u00e9e par le virus Bundibugyo.\n\nMalgr\u00e9 son exp\u00e9rience, certains d\u00e9fis persistent, notamment lorsqu\u2019il s\u2019agit de r\u00e9pondre aux pr\u00e9occupations des communaut\u00e9s.\n\nDu 7 au 8 d\u00e9cembre 2026, il a particip\u00e9 \u00e0 une formation organis\u00e9e par Africa CDC visant \u00e0 renforcer les capacit\u00e9s des journalistes dans la couverture des urgences sanitaires.\n\n*\u00ab J\u2019avais parfois du mal \u00e0 bien identifier les sources pour r\u00e9pondre \u00e0 certains retours des auditeurs sur Ebola. Apr\u00e8s cette formation de deux jours, je suis en mesure d\u2019orienter les pr\u00e9occupations communautaires vers les sources appropri\u00e9es \u00bb,* explique Serges.\n\n**Transformer les rumeurs en opportunit\u00e9s d\u2019information**\n\n\u00c0 travers des exercices pratiques et des \u00e9changes, les journalistes ont approfondi leurs connaissances en mati\u00e8re d\u2019\u00e9thique journalistique, de v\u00e9rification des faits, de gestion des rumeurs et de production de contenus adapt\u00e9s aux r\u00e9alit\u00e9s des communaut\u00e9s.\n\nPour Serges, l\u2019un des principaux enseignements de cette formation r\u00e9side dans la mani\u00e8re d\u2019aborder les rumeurs sans contribuer \u00e0 leur propagation.\n\n*\u00ab Nous avons appris que le journaliste ne doit pas \u00eatre un vecteur de rumeurs lors d\u2019une crise sanitaire. Il peut plut\u00f4t s\u2019appuyer sur celles-ci pour rechercher des \u00e9claircissements aupr\u00e8s des experts et relayer les bonnes informations qui sauvent des vies \u00bb*, souligne-t-il.\n\nIl a \u00e9galement d\u00e9couvert de nouvelles approches pour sensibiliser ses auditeurs, notamment \u00e0 travers des formats radiophoniques cr\u00e9atifs, tels que la po\u00e9sie.\n\n**Au-del\u00e0 de l\u2019information, cr\u00e9er un lien de confiance**\n\nPour Jo\u00ebl Wells, journaliste \u00e0 la radio Canal R\u00e9v\u00e9lation de Bunia depuis 2020, cette \u00e9pid\u00e9mie repr\u00e9sente la premi\u00e8re urgence sanitaire complexe qu\u2019il est amen\u00e9 \u00e0 couvrir.\n\nFace \u00e0 la circulation de fausses informations, particuli\u00e8rement sur les r\u00e9seaux sociaux, Jo\u00ebl reconna\u00eet combien il peut \u00eatre difficile pour les journalistes d\u2019apporter des r\u00e9ponses fiables aux interrogations des populations.\n\n*\u00ab Nous avons appris comment et o\u00f9 trouver les experts pour d\u00e9construire les fausses informations \u00bb,* confie-t-il.\n\nLa formation lui a \u00e9galement permis de repenser sa mani\u00e8re de communiquer avec ses auditeurs. Au-del\u00e0 des \u00e9missions interactives classiques, il souhaite d\u00e9sormais explorer des formats capables de susciter l\u2019\u00e9motion, d\u2019encourager le dialogue et de favoriser des changements de comportement.\n\n*\u00ab Nous avons appris l\u2019importance de produire des contenus qui touchent les gens et apportent du changement, comme les po\u00e8mes et les slams \u00bb,* poursuit-il.\n\n**Les m\u00e9dias, des alli\u00e9s essentiels de la riposte**\n\nDans un contexte o\u00f9 la d\u00e9sinformation peut fragiliser la confiance des communaut\u00e9s et compromettre les efforts de lutte contre Ebola, les journalistes jouent un r\u00f4le essentiel dans la riposte.\n\nDe sa part, Docteur Sarah Sumbuso, d\u00e9l\u00e9gu\u00e9 de la division provinciale de la sant\u00e9 en Ituri a cet atelier a tenu \u00e0 rappeler aux chevaliers de la plume et du micro que le gouvernement congolais compte sur eux en vue de porter haut toutes les informations qui peuvent aider \u00e0 juguler l\u2019\u00e9pid\u00e9mie.\n\nCelle-ci a rappel\u00e9 que les autorit\u00e9s congolaises ne m\u00e9nagent d\u2019aucun effort pour que la maladie soit mise sous contr\u00f4le dans des d\u00e9lais raisonnables.\n\n*\u201cCette maladie n\u2019est pas une fatalit\u00e9. Une fois tout le monde s\u2019implique, cette \u00e9pid\u00e9mie sera vaincue. La RDC a d\u00e9montr\u00e9 dans le pass\u00e9 qu\u2019elle est \u00e0 mesure de faire face \u00e0 des multiples \u00e9pid\u00e9mies d\u2019Ebola. Si les populations ont acc\u00e8s \u00e0 la bonne information, elles peuvent prendre des d\u00e9cisions responsables\u201d* rappelle Dr Sarah avec conviction.\n\nJulien Tshunge, expert en communication des risques et engagement communautaire (CREC) \u00e0 Africa CDC, a rappel\u00e9 l\u2019importance de diffuser des informations fiables, transparentes et accessibles, notamment en traduisant les termes scientifiques et m\u00e9dicaux dans un langage compr\u00e9hensible par tous.[\\[RL1\\]](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/#_msocom_1)\n\n*\u201cDans la pr\u00e9paration et la production de ses contenus destin\u00e9s aux publics locaux, les journalistes sont appel\u00e9s \u00e0 recourir \u00e0 un jargon facile \u00e0 comprendre au sein des communaut\u00e9s sans pour autant \u00eatre l\u00e9gers\u201d laisse entendre Julien.*\n\nLes m\u00e9dias jouent un r\u00f4le d\u00e9terminant dans la construction d\u2019une relation de confiance entre les communaut\u00e9s et les acteurs de la riposte. C\u2019est dans cette dynamique qu\u2019Africa CDC accompagne les autorit\u00e9s sanitaires nationales en renfor\u00e7ant les capacit\u00e9s des journalistes \u00e0 informer, sensibiliser et favoriser l\u2019engagement communautaire.\n\nDe retour derri\u00e8re leurs microphones, Serges et Jo\u00ebl entendent mettre leurs nouvelles connaissances au service de leurs communaut\u00e9s, avec une conviction renforc\u00e9e : en situation d\u2019urgence sanitaire, une information fiable, accessible et diffus\u00e9e au bon moment peut sauver des vies.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/50373",
-                    "id": 50373,
-                    "name": "Africa Centres for Disease Control and Prevention",
-                    "shortname": "Africa CDC",
-                    "longname": "Africa Centres for Disease Control and Prevention",
-                    "homepage": "https://africacdc.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243192",
-            "date": {
-                "original": "2026-12-15T00:00:00+00:00",
-                "changed": "2026-12-17T10:03:15+00:00",
-                "created": "2026-12-17T08:35:50+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243192"
-    },
-    {
-        "id": "4243186",
-        "score": 1,
-        "fields": {
-            "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 14 Dec 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/50373",
-                    "id": 50373,
-                    "name": "Africa Centres for Disease Control and Prevention",
-                    "shortname": "Africa CDC",
-                    "longname": "Africa Centres for Disease Control and Prevention",
-                    "homepage": "https://africacdc.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243186",
-            "date": {
-                "original": "2026-12-14T00:00:00+00:00",
-                "changed": "2026-12-17T10:00:31+00:00",
-                "created": "2026-12-17T08:20:35+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243186"
     }
 ]
