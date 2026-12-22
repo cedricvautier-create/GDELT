@@ -1,9 +1,709 @@
 [
     {
+        "id": "4244059",
+        "score": 1,
+        "fields": {
+            "title": "West and Central Africa: Latest Events at a glance (15\u201321 December 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244059",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T13:10:33+00:00",
+                "created": "2026-12-22T13:10:13+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244059"
+    },
+    {
+        "id": "4244058",
+        "score": 1,
+        "fields": {
+            "title": "Afrique de l\u2019Ouest et centrale : Derniers \u00e9v\u00e9nements en bref (du 15 au 21 d\u00e9cembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244058",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T13:09:43+00:00",
+                "created": "2026-12-22T13:09:18+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244058"
+    },
+    {
+        "id": "4244050",
+        "score": 1,
+        "fields": {
+            "title": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
+            "body": "**Highlights**\n\n- Cholera transmission continues in the Far North and North regions, although the epidemiological trend is declining. Confirmed cases have been reported in 20 health districts, with four additional districts under investigation.\n- UNICEF continues to support the Government-led response through Health, WASH, Nutrition, Social and Behaviour Change (SBC)/AAP, Child Protection, Youth Engagement and coordination interventions, while progressively shifting towards prevention, preparedness and resilience-building activities in high-risk areas.\n- The response is 78.3 per cent funded, leaving a funding gap of US$275,002. Additional resources are needed to sustain prevention, preparedness and resilience-building interventions across Nutrition, SBC, Child Protection (including MHPSS), WASH and Health sectors.\n- Although cholera cases have declined substantially overall, renewed transmission in the North Region, including cases associated with the Inaba serotype, underscores the continuing risk of localized outbreaks. As of 25 November 2026, 3,116 cases (+26 since the previous update) and 94 deaths (+2) had been reported, corresponding to a case fatality rate of 3.02%.\n- The response remains Government-led and multisectoral, with UNICEF supporting Health, WASH, Nutrition, SBC/AAP, Child Protection, Youth Engagement and coordination.\n- During the reporting period, cholera cases were reported in Maroua 2 Health District in the Far North Region.\n- In the North Region, health authorities declared the end of the first 2026 outbreak following more than 40 days without a reported case. Subsequently, new cases were detected, including 15 in Ngong Health District and one in Pitoa Health District. Laboratory testing identified the Inaba serotype of Vibrio cholerae. These localized developments require targeted surveillance and response despite the broader decline in reported cases. None of the 16 newly reported cases had been vaccinated, according to the available update. These cases were detected on 25 November 2026 but were officially reported by the health authorities only on 8 December 2026, through a situation report dated 6 December 2026. This distinction between the date of detection, the situation-report reference date and the date of official publication explains why the information became available after the reporting period closed.\n- The Inaba serotype is not reported to be more severe than the previously detected Ogawa serotype, and available cholera vaccines provide protection against both. The regional figures indicate 25 affected health districts (18 in the Far North and seven in the North), including 21 with laboratory-confirmed cases. The number of districts reporting no cases for at least 28 days remains to be reconciled with the latest district-level surveillance data. The median age of cases is 12 years in the Far North and 13 years in the North; cases range from three months to 100 years.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/49",
+                "id": 49,
+                "name": "Cameroon",
+                "shortname": "Cameroon",
+                "iso3": "cmr",
+                "location": {
+                    "lat": 4.81,
+                    "lon": 12.21
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1979",
+                    "id": 1979,
+                    "name": "UN Children's Fund",
+                    "shortname": "UNICEF",
+                    "longname": "United Nations Children's Fund",
+                    "spanish_name": "Fondo de las Naciones Unidas para la Infancia",
+                    "homepage": "https://www.unicef.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244050",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T12:39:58+00:00",
+                "created": "2026-12-22T12:39:49+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244050"
+    },
+    {
+        "id": "4244047",
+        "score": 1,
+        "fields": {
+            "title": "Rapport d'\u00e9valuation rapide des besoins de sant\u00e9 de la Reproduction et VBG dans la zone de sant\u00e9 d'UVIRA, Est de la RDCongo, D\u00e9cembre 2026",
+            "body": "Depuis d\u00e9cembre 2025, la d\u00e9gradation de la situation s\u00e9curitaire au Sud-Kivu, notamment \u00e0 Uvira, a provoqu\u00e9 d'importants mouvements de population et accru la pression sur les formations sanitaires. Dans ce contexte, le Groupe de travail SSR (GT SSR) Sud-Kivu a conduit, du 8 au 10 d\u00e9cembre 2026, une \u00e9valuation rapide des besoins en sant\u00e9 sexuelle et reproductive (SSR) et en prise en charge des violences bas\u00e9es sur le genre (VBG/EAS) dans la zone de sant\u00e9 d'Uvira.\n\nL'\u00e9valuation repose sur 22 \u00e9tablissements de soins de sant\u00e9 (19 aires de sant\u00e9) et 56 entretiens communautaires (population h\u00f4te, d\u00e9plac\u00e9s internes et retourn\u00e9s). Les donn\u00e9es de routine couvrent ao\u00fbt \u00e0 novembre 2026.\n\nPrincipaux constats :\n\n- Les 22 structures fonctionnent 24 h/24, mais le score moyen de pr\u00e9paration n'est que de 59,6 % (4 structures au niveau \u00e9lev\u00e9, 14 moyen, 4 faible).\n- 82,1 % des r\u00e9pondants d\u00e9clarent l'accouchement payant et pr\u00e8s d'un quart ont d\u00e9j\u00e0 renonc\u00e9 \u00e0 des soins SSR faute de moyens.\n- Les services pour adolescents et jeunes (15,9 %) et l'IST/VIH (40,9 %) sont les domaines les plus faibles. Les \u00e9quipements atteignent 48,1 %, et 4 structures seulement assurent les 7 fonctions SONU de base.\n- En mati\u00e8re de VBG, 59,1 % des structures n'ont pas d'espace s\u00fbr d\u00e9di\u00e9, et seuls 10 suivis juridiques ont \u00e9t\u00e9 rapport\u00e9s pour 264 incidents rapport\u00e9s dans les \u00e9tablissement de sant\u00e9 .\n- La redevabilit\u00e9 envers les populations est quasi absente : 1,8 % ont \u00e9t\u00e9 consult\u00e9s avant le projet.\n\nRecommandations en quatre axes : renforcement des capacit\u00e9s, approvisionnement, \u00e9quipements et gratuit\u00e9 cibl\u00e9e, coordination multisectorielle, et approche communautaire et redevabilit\u00e9.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1070",
+                    "id": 1070,
+                    "name": "United Nations Population Fund",
+                    "shortname": "UNFPA",
+                    "longname": "United Nations Population Fund",
+                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
+                    "homepage": "https://www.unfpa.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244047",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T12:35:04+00:00",
+                "created": "2026-12-22T12:34:51+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244047"
+    },
+    {
+        "id": "4244024",
+        "score": 1,
+        "fields": {
+            "title": "Cameroon Operational Presence | 3W (Who does What Where) January to September 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/49",
+                "id": 49,
+                "name": "Cameroon",
+                "shortname": "Cameroon",
+                "iso3": "cmr",
+                "location": {
+                    "lat": 4.81,
+                    "lon": 12.21
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244024",
+            "date": {
+                "original": "2026-09-30T00:00:00+00:00",
+                "changed": "2026-12-22T11:11:32+00:00",
+                "created": "2026-12-22T11:10:07+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244024"
+    },
+    {
+        "id": "4244006",
+        "score": 1,
+        "fields": {
+            "title": "West and Central Africa: 2026 Regional Funding Status - General Overview (as of 21 December 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244006",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T10:05:59+00:00",
+                "created": "2026-12-22T10:05:50+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244006"
+    },
+    {
+        "id": "4243998",
+        "score": 1,
+        "fields": {
+            "title": "RAPPORT DE LA R\u00c9UNION MENSUELLE DU GROUPE DE TRAVAIL SANT\u00c9 SEXUELLE ET REPRODUCTIVE (GT SSR/DMU): Analyse des indicateurs cl\u00e9s de Janvier \u00e0 Octobre 2026 \u2013 SUD-KIVU",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1070",
+                    "id": 1070,
+                    "name": "United Nations Population Fund",
+                    "shortname": "UNFPA",
+                    "longname": "United Nations Population Fund",
+                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
+                    "homepage": "https://www.unfpa.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243998",
+            "date": {
+                "original": "2026-11-25T00:00:00+00:00",
+                "changed": "2026-12-22T13:28:23+00:00",
+                "created": "2026-12-22T09:29:58+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243998"
+    },
+    {
+        "id": "4243994",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique D\u00e9mocratique du Congo - \u00c9pid\u00e9mie de maladie \u00e0 virus Ebola - Aper\u00e7u de la situation, semaine 49 - \u00e0 la date du 6 d\u00e9cembre 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243994",
+            "date": {
+                "original": "2026-12-10T00:00:00+00:00",
+                "changed": "2026-12-22T13:16:20+00:00",
+                "created": "2026-12-22T09:13:21+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243994"
+    },
+    {
+        "id": "4243990",
+        "score": 1,
+        "fields": {
+            "title": "Ituri: More than 5,000 civilians protected by MONUSCO peacekeepers following armed attacks in Djugu",
+            "body": "More than 5,000 civilians, including many displaced persons, sought refuge under the protection of United Nations Organization Stabilization Mission in the Democratic Republic of the Congo (MONUSCO) peacekeepers last week, following a series of attacks attributed to militiamen from the Cooperative for the Development of the Congo (CODECO) in Djugu Territory, Ituri Province.\n\nIn response to the resurgence of violence, Bangladeshi peacekeepers reinforced their security measures, increased patrols and carried out deterrence operations to protect threatened communities.\n\n## **Worsening security situation raises serious concerns**\n\nFor several days, Djugu Territory has experienced a renewed deterioration in the security situation, marked by repeated attacks by armed groups on inhabited localities and positions held by the Armed Forces of the Democratic Republic of the Congo (FARDC).\n\nThe violence has triggered significant population movements, disrupted traffic along certain roads and increased the vulnerability of thousands of civilians, who have been forced to abandon their homes to escape the fighting.\n\nThe situation deteriorated particularly sharply on Friday, 18 December, when several attacks attributed to CODECO elements were reported in the localities of Djangi and Largu, as well as in the Mount Okapi area.\n\nIn response to the escalating tensions, Bangladeshi MONUSCO peacekeepers deployed in the region were placed on maximum alert to prevent further violence and ensure the safety of civilian populations.\n\nIn Drodro, approximately 2,000 people, including displaced persons from the Djangi site and residents of Largu, sought protection at the MONUSCO base, as local security sources reported that a group of an estimated 250 militiamen was advancing towards Djangi.\n\nTo prevent an attack on civilians, peacekeepers quickly implemented protective and deterrent measures. Warning shots were fired to halt the attackers' advance, while two reinforced patrols were deployed in the Largu market area to secure the zone and prevent further incursions.\n\nThe UN peacekeepers were subsequently joined by FARDC troops. This joint mobilisation enabled the forces to repel the attackers, who withdrew towards their stronghold in Masumbuko around midday.\n\nThe intervention helped prevent a further deterioration of the situation and maintain a secure environment in which civilians could remain protected.\n\n\"We commend the intervention of the FARDC and MONUSCO peacekeepers. Their intervention helped limit the damage. Without it, we would have witnessed a real humanitarian tragedy, with a much heavier toll,\" said H\u00e9ritier Dezunga, a member of the local civil society.\n\n## **Civilians take shelter under MONUSCO protection in Rhoe**\n\nAlongside the events in the Drodro area, approximately 3,000 other civilians sought refuge at the MONUSCO base in Rhoe due to the reported presence of CODECO militiamen in the surrounding area.\n\nPeacekeepers immediately strengthened their security arrangements, particularly by increasing patrols and monitoring areas exposed to potential threats.\n\nThis deterrent presence helped secure the civilian population gathered around the base and reduce the risk of further attacks.\n\nThe relative improvement in security conditions in certain areas also enabled some displaced persons to return to their villages.\n\nIn total, more than 5,000 civilians benefited from the protection of MONUSCO peacekeepers in the Drodro and Rhoe areas, highlighting the importance of peacekeeping forces' presence in regions affected by the activities of armed groups.\n\nAccording to several local sources, including the Djugu Territorial Administrator and civil society representatives, the attacks attributed to CODECO left around ten people dead and many others injured.\n\nMONUSCO peacekeepers remain on high alert and continue conducting patrols in sensitive areas to prevent further attacks. The UN Mission remains committed to protecting civilians, in accordance with its mandate, in coordination with the Congolese authorities and national security forces.\n\n## **An additional obstacle to the health response**\n\nThe resurgence of violence comes at a time when insecurity is also posing a major challenge to humanitarian and healthcare interventions in eastern Democratic Republic of the Congo.\n\nDuring an official visit to the DRC, World Health Organization (WHO) Director-General Dr Tedros Adhanom Ghebreyesus arrived in Bunia late on the morning of Saturday, 19 December.\n\nDuring his visit to Kinshasa, he had highlighted the impact of insecurity on efforts to combat Ebola virus disease.\n\n\"Eight provinces have been affected by Ebola. In four of them, transmission has been interrupted, particularly because there is no violence. However, in the other four provinces, where violence persists, transmission of the virus is also continuing. This clearly demonstrates the extent to which security challenges, particularly insecurity, influence the Ebola response,\" the WHO Director-General told the press in Kinshasa.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/4316",
+                    "id": 4316,
+                    "name": "UN Organization Stabilization Mission in the Democratic Republic of the Congo",
+                    "shortname": "MONUSCO",
+                    "longname": "United Nations Organization Stabilization Mission in the Democratic Republic of the Congo",
+                    "homepage": "https://monusco.unmissions.org/en",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243990",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T10:55:04+00:00",
+                "created": "2026-12-22T09:09:02+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243990"
+    },
+    {
+        "id": "4243987",
+        "score": 1,
+        "fields": {
+            "title": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+            "body": "*In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.*\n\nIn the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. It is happening in everyday conversations, in meetings with community leaders and in the relationships being built between residents and those working to protect their health.\n\nAt the heart of these efforts is Furaha, a dedicated Risk Communication and Community Engagement (RCCE) worker who spends her days walking through villages, meeting residents, listening to their fears and helping families make informed decisions about their health.\n\nHer mission is as challenging as it is essential: to help communities understand Ebola, adopt protective behaviours, seek care early and feel confident enough to reach out to response teams when someone develops symptoms.\n\nBut Furaha knows that providing information alone is not enough. Before people can act on public health advice, they need to trust those delivering it.\n\n**Building bridges in Bankoko**\n\nToday, Furaha\u2019s work takes her to Bankoko, a neighbourhood in Bunia, where she works hand in hand with the local chief, street leaders and community volunteers.\n\nThese local leaders are more than intermediaries between communities and response teams. They are familiar and trusted voices who understand the realities, concerns and social dynamics of the people they serve.\n\nTogether, they create opportunities for residents to ask difficult questions, express their fears and discuss practical ways of protecting themselves, their families and their neighbours.\n\nThrough this collaboration, four educational sessions and a large community dialogue have been organised, bringing together street leaders and community representatives to identify challenges and explore solutions collectively.\n\nIn just two weeks, more than 1,020 people have been reached through community engagement activities in Bankoko.\n\nYet, for Furaha, the significance of this work goes beyond the numbers. Every conversation is an opportunity to address uncertainty, strengthen a relationship and potentially influence a decision that could save a life.\n\n**Listening before speaking**\n\nIn a community affected by Ebola, questions and fears are inevitable. Some residents want to understand how the virus is transmitted. Others are concerned about what happens when a loved one is admitted to an Ebola treatment centre or are uncertain about interventions carried out by response teams.\n\nFor Furaha, these concerns are not obstacles to the response. They are an essential starting point for meaningful engagement.\n\n*\u201cWhen we enter a community, our first responsibility is to listen. People need to feel heard and understood before they can trust us. Fighting Ebola is not just about sharing prevention messages; it is about working together with communities to protect lives,\u201d* says Furaha.\n\nWorking alongside trusted community leaders, she helps address misinformation, clarify misconceptions and respond to concerns with empathy and respect.\n\nSometimes, addressing a concern requires providing accurate information. At other times, it means taking people\u2019s experiences and complaints back to response teams so that services and interventions can better respond to their needs.\n\nThrough these exchanges, community members are no longer simply recipients of public health messages. They become active partners in shaping the response.\n\n**When trust begins to translate into action**\n\nIn Bankoko, encouraging signs of change are emerging.\n\nAn increase in community-generated alerts has been observed, suggesting heightened vigilance among residents and a growing willingness to report suspected Ebola cases to surveillance teams.\n\nBehind every alert is a potentially important decision: someone recognising that a symptom should not be ignored, a family reaching out for assistance, or a community member choosing to act to protect others.\n\nThese decisions matter. Early reporting can facilitate timely investigation, diagnosis and access to care, helping to interrupt transmission and protect lives.\n\nWhile the increase in alerts requires continued monitoring, it offers an encouraging indication of how sustained community engagement can contribute to the effectiveness of the wider Ebola response.\n\nFor Furaha and her community partners, this is where the value of their work begins to become visible, when conversations extend beyond awareness and are reflected in the actions people take.\n\n**Making every community voice count**\n\nFuraha\u2019s working day does not end when the last community dialogue concludes.\n\nShe meets with community leaders and volunteers to reflect on the day\u2019s activities, review the concerns raised by residents and identify issues that require further action.\n\nThe insights gathered are shared with response teams, helping them understand what communities are experiencing, where barriers persist and how interventions can be better tailored to local realities.\n\nThis continuous process of listening, responding and following up is essential to sustaining trust. It reinforces the understanding that community engagement is not a one-way exchange of information, but an ongoing relationship built on participation and accountability.\n\n**The human face of the Ebola response**\n\nFuraha\u2019s work in Bankoko offers an important lesson for public health emergencies: communities are not merely populations to be protected. They are partners whose knowledge, experiences and actions are indispensable to an effective response.\n\nWhile laboratories detect the virus, treatment centres provide care and surveillance teams investigate alerts, community engagement workers like Furaha help connect these essential services with the people who need them.\n\nTheir contribution may not always make headlines. It is often found in quiet conversations, patiently answered questions, restored confidence and the decision of a family to seek help early.\n\nYet it is through these everyday interactions that public health interventions become meaningful in people\u2019s lives.\n\nIn Bankoko, Furaha continues to build these connections, one conversation and one relationship at a time.\n\nHer commitment reminds us that the fight against Ebola is not only a fight against a virus. It is also an endeavour to earn trust, uphold dignity and empower communities to protect themselves and one another.\n\n**Because when communities are heard, trust can grow. When trust grows, people are more likely to act. And when people act together, lives can be saved.**",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/50373",
+                    "id": 50373,
+                    "name": "Africa Centres for Disease Control and Prevention",
+                    "shortname": "Africa CDC",
+                    "longname": "Africa Centres for Disease Control and Prevention",
+                    "homepage": "https://africacdc.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243987",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T10:52:05+00:00",
+                "created": "2026-12-22T08:55:26+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243987"
+    },
+    {
+        "id": "4243986",
+        "score": 1,
+        "fields": {
+            "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+            "body": "**Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026**\n\nUnder the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts to end the ongoing Ebola outbreak, with renewed emphasis on peace, humanitarian access, community ownership and operational coordination.\n\nThe high-level joint mission, involving the Minister of Health of the DRC, WHO Director-General Dr Tedros Adhanom Ghebreyesus and senior representatives of Africa CDC and response partners, focuses on engaging national and provincial authorities, frontline health workers and affected communities in Kinshasa, Beni and Bunia.\n\n**An urgent call for peace and humanitarian access**\n\nThe ongoing insecurity in eastern DRC remains a significant barrier to the Ebola response, limiting access to affected communities, disrupting essential health services and exposing frontline health workers to considerable risks.\n\nThe mission underscores the urgent need for peace, the protection of health workers and health facilities, and unhindered humanitarian access to ensure that lifesaving interventions reach every community in need.\n\n*\u201cWe cannot effectively fight Ebola while insecurity prevents response teams from reaching affected communities. Peace is not separate from the Ebola response; it is fundamental to its success. Africa CDC stands in solidarity with the Government and the people of the DRC, and we call on all stakeholders to create an environment where health workers can save lives without fear and communities can safely access the care they need.\u201d Explains Dr Wessam Mankoula, Ebola Incident Manager and Director of Emergency Preparedness and Response at Africa CDC* *representing the Director General of Africa CDC, H.E. Dr Jean Kaseya, during the high-level joint mission..*\n\n**Scaling Up the Village-Centered Response: Bringing the Ebola Response Closer to Communities**\n\nRecognizing that ending Ebola begins within communities, a key priority of the high-level joint mission is to support the Government of the DRC in scaling up the Village-Centered Response (VCR).\n\nThis approach represents a strategic shift towards more localized, decentralized and community-led interventions, tailored to the specific needs and realities of affected villages. It brings together community leaders, community health workers, local authorities and response partners to strengthen surveillance, early detection, community engagement, infection prevention and access to essential health services.\n\n*\u201cThe Village-Centered Approach reflects a fundamental commitment to bringing response interventions closer to communities, strengthening their participation and making every village an active partner in the fight against the epidemic.*\n\n*I call upon all stakeholders across our province, particularly administrative, traditional and religious authorities, as well as community leaders, to mobilize and fully support this initiative.\u201d said Major General Gaby Kasongo Mulumba Batoka, Military Governor of Ituri Province.*\n\n*\u201cFor the first time in several months, Ituri has recorded fewer than 150 cases in a week, despite an extremely challenging security situation. The Village-Centered Response (VCR) is already increasing the number of community alerts and will further strengthen the response, alongside a potential vaccine. The launch of the Tumaini vaccine trial and the Village-Centered Response address two key priorities: preventing transmission and strengthening community leadership. Both will be instrumental in bringing the outbreak under control,\u201d said Prof. Steve Ahuka, National Ebola Incident Manager in the DRC.*\n\nThe Village-Centered Response aims to strengthen local ownership, build public trust, address community resistance and ensure that no community is left behind.\n\nBeyond ending the current outbreak, this approach seeks to strengthen community resilience and lay the foundations for more sustainable and responsive local health systems.\n\n\u201cThe fight against Ebola must begin where people live. Through the Village-Centered Response, we are investing in trusted community health workers, strengthening local capacities and bringing essential health services closer to families. Trained community health workers equipped with digital tools are strengthening early case identification and contact tracing, enabling a faster and more effective response. Our ambition is not only to end this outbreak, but also to leave behind stronger, more resilient primary health care systems capable of responding to future health threats,\u201d said Dr Landry Dongmo Tsague, Director of the Centre for Primary Health Care, Africa CDC.\n\n**Strengthening coordination under national leadership**\n\nThe relocation of the Incident Management Support Team (IMST) from Kampala to Kinshasa marks an important milestone in the response. It aims to further anchor strategic decision-making and operational coordination under the leadership of the Government of the DRC, strengthen complementarity among partners and maintain technical and operational support to frontline teams in Beni and Bunia.\n\nDr Marie-Roseline B\u00e9lizaire, Regional Emergencies Director at the WHO Regional Office for Africa, emphasises that bringing the IMST closer to national decision-making structures is an important step towards a more coordinated, agile and effective response, ensuring that, under the leadership of the Government of the DRC, every partner, every resource and every intervention contributes to a shared objective: stopping Ebola transmission and saving lives.\n\n**Strengthening operational capacities through targeted support**\n\nAs part of the high-level joint mission to Bunia, Africa CDC, through its DRC Country Office, handed over essential equipment to support the provincial Ebola response and strengthen the operational capacities of frontline teams.\n\nThis contribution reflects Africa CDC\u2019s commitment to translating institutional commitments into tangible support that addresses operational needs on the ground.\n\n*\u201cEnding Ebola in the DRC requires concrete action and sustained investment in the capacities of our frontline teams. Africa CDC remains committed to supporting the Government of the DRC with the technical, logistical and operational resources needed to interrupt transmission, protect communities and strengthen national health security,\u201d said Dr Hyppolyte Kalambay, Africa CDC Country Director in the DRC.*\n\n**One collective commitment: ending Ebola**\n\nThe Government of the DRC, Africa CDC, WHO and response partners reaffirm their commitment to mobilizing resources, addressing operational challenges and delivering a coordinated, effective and community-centred response.\n\nThe mission sends a clear message: peace is fundamental to health security, national leadership is essential to an effective response, and collective action is critical to ending Ebola.\n\n\\###\n\n**About Africa CDC**\n\nThe Africa Centres for Disease Control and Prevention (Africa CDC) is the African Union\u2019s autonomous public health agency. Established in 2016 and launched in 2017, it works with Member States to strengthen public health systems and improve disease prevention, preparedness and emergency response. Headquartered in Addis Ababa, it operates through five Regional Coordinating Centres. For more information, visit: [http://www.africacdc.org](http://www.africacdc.org/) and follow Africa CDC on [LinkedIn](https://www.linkedin.com/company/14792760/), [X](https://x.com/AfricaCDC), [Facebook](https://www.facebook.com/africacdc), and [YouTube](https://www.youtube.com/AfricaCDC).\n\n**Media enquiries:** Directorate of Communications and Public Information, Africa CDC | Email: communications@africacdc.org",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/50373",
+                    "id": 50373,
+                    "name": "Africa Centres for Disease Control and Prevention",
+                    "shortname": "Africa CDC",
+                    "longname": "Africa Centres for Disease Control and Prevention",
+                    "homepage": "https://africacdc.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243986",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T10:46:23+00:00",
+                "created": "2026-12-22T08:48:38+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243986"
+    },
+    {
+        "id": "4243983",
+        "score": 1,
+        "fields": {
+            "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 21 Dec 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/50373",
+                    "id": 50373,
+                    "name": "Africa Centres for Disease Control and Prevention",
+                    "shortname": "Africa CDC",
+                    "longname": "Africa Centres for Disease Control and Prevention",
+                    "homepage": "https://africacdc.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243983",
+            "date": {
+                "original": "2026-12-18T00:00:00+00:00",
+                "changed": "2026-12-22T10:45:11+00:00",
+                "created": "2026-12-22T08:30:35+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243983"
+    },
+    {
+        "id": "4243982",
+        "score": 1,
+        "fields": {
+            "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 20 Dec 2026",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/50373",
+                    "id": 50373,
+                    "name": "Africa Centres for Disease Control and Prevention",
+                    "shortname": "Africa CDC",
+                    "longname": "Africa Centres for Disease Control and Prevention",
+                    "homepage": "https://africacdc.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243982",
+            "date": {
+                "original": "2026-12-18T00:00:00+00:00",
+                "changed": "2026-12-22T10:44:58+00:00",
+                "created": "2026-12-22T08:25:41+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243982"
+    },
+    {
+        "id": "4243950",
+        "score": 1,
+        "fields": {
+            "title": "Ebola in DRC: Health promotion efforts hampered by shortcomings in the international response",
+            "body": "**Butembo, December 2026.** *A city of two million people in North Kivu, many people with Ebola die at home without ever reaching a specialised treatment facility. Rumours about the disease are widespread, with some claiming that Ebola is a fabrication or a tool used by those in power to decimate the population. Doctors Without Borders/M\u00e9decins Sans Fronti\u00e8res (MSF) health promotion teams work every day to rebuild trust in healthcare facilities and share accurate information about Ebola. It is an enormous task, particularly as international funding commitments have yet to translate into concrete, coordinated action on the ground that meets people's needs.*\n\nMSF's health promotion team is visiting a church in the Kiambongo neighbourhood of Butembo. As with every visit, the people in charge have been informed in advance. The pastor welcomes the team, and Mohamed Camara, MSF's health promotion and community engagement manager, explains what they have come to do.\n\n\"When there is an information vacuum, rumours take hold,\" says Mohamed. \"It's a constant battle. We have to keep showing up and listening to people.\"\n\nDeclared on 15 May 2026 in Ituri province, the Ebola outbreak caused by the Bundibugyo virus is the largest in DRC's history, with 13,566 confirmed cases and 6,800 deaths as of 18 December. According to the World Health Organization (WHO), North Kivu now accounts for the highest number of new cases in the country. The Butembo, Katwa and Musienene health zones, which cover the city of Butembo and its surrounding areas, have recorded nearly 1,400 confirmed cases since the outbreak began. MSF has been responding in the area since late May, running Ebola treatment centres (ETCs) in Kitatumba and Musienene, as well as two transit centres where suspected cases can be isolated.\n\nYet much of the outbreak is unfolding outside Ebola treatment facilities. Nearly two-thirds of reported Ebola deaths in the area occur in communities rather than treatment centres.\n\n\"And yet, our centres in Butembo are not full,\" says St\u00e9phanie Hoffmann, MSF emergency coordinator. \"We have the capacity to admit patients and provide care that could help save their lives.\"\n\n**Fear of healthcare facilities**\n\n\"Most people now know the signs and symptoms of Ebola. They know that a fever could be Ebola. But that doesn't mean they will seek treatment,\" St\u00e9phanie Hoffmann continues.\n\nThe early symptoms of Ebola, including fever, fatigue, muscle pain and headaches, can easily be mistaken for other illnesses, such as malaria.\n\n\"Someone might think: I just have malaria,\" explains Mohamed Camara. \"Usually, they'll go to a traditional healer or buy themselves some paracetamol. But it doesn't work.\"\n\nEbola treatment centres frighten a large part of the population.\n\n\"Some people say these are places you go to die,\" says St\u00e9phanie Hoffmann. \"The disease has a very high mortality rate, around 50,1%. But the care provided in these centres can help patients recover. Relatives can also see patients through glass windows, allowing them to stay in contact while preventing the spread of the disease.\"\n\nSome people in Butembo are also afraid of healthcare facilities more generally. Several people have contracted Ebola in health facilities because of insufficient resources and training in infection prevention and control.\n\n\"Not all healthcare facilities have doctors trained to deal with Ebola. If we go there, we risk getting sick ourselves, or even dying,\" explains a member of the church in Butembo's Kiambongo neighbourhood.\n\nSocial pressure and stigma also play a major role in fuelling mistrust. Some rumours claim that Ebola does not exist, meaning that taking a relative to an Ebola treatment centre amounts to publicly acknowledging that the disease is real. Others suggest that Ebola was deliberately created to kill people in eastern Congo.\n\n\"The region has been affected by successive wars for the past 30 years,\" says St\u00e9phanie Hoffmann. \"A large part of the population feels abandoned and has little trust in the authorities or the healthcare system. The resurgence of conflict, with the M23 offensive in 2025 \\[the group is now known as FRN\\], has placed enormous strain on communities. Fighting is still taking place near Butembo.\"\n\n**Widespread mistrust**\n\nThe term \"community resistance\" is frequently used in the Ebola response. It suggests that people are unwilling to understand or cooperate.\n\n\"It's more that people are afraid and distrustful,\" says St\u00e9phanie Hoffmann. \"Talking about resistance places the problem, and the responsibility for it, on communities, while overlooking the broader political, social and military context.\"\n\nBeyond the beliefs and rumours surrounding Ebola, patients also face numerous practical barriers. Someone who does not go to a treatment centre is not necessarily refusing care. They may be unable to afford transport, have no one to look after their children, or simply fail to recognise Ebola behind what appears to be an ordinary fever.\n\nHealthcare is not free, and many people prefer to consult traditional healers, often as their first point of contact, because they are \"cheaper, often closer and more familiar\", according to St\u00e9phanie Hoffmann.\n\nAnd Ebola is just one of many threats people face.\n\n\"There's fear, but there's also exhaustion,\" says Mohamed Camara. \"After everything they've been through with the conflict, people are tired.\"\n\nIn Butembo, this mistrust, or reluctance to engage with the response, also has its roots in the 2018\u20132020 Ebola outbreak. At the time, MSF warned that using the police and military to enforce public health measures was counterproductive. In February 2019, two MSF Ebola treatment centres were attacked and set on fire.\n\n\"When we heard that Ebola had returned, we immediately thought back to 2018\u20132019,\" recalls a member of the church in Kiambongo. \"That outbreak left deep scars. We didn't want to hear about Ebola again. Over the past few months, we had doubts about whether it was real. It was seeing people fall ill and die in our communities that finally convinced us.\"\n\n**Keep coming back, keep listening**\n\nMSF's health promotion teams have embarked on a long-term effort to rebuild trust.\n\n\"You have to build trust and maintain it,\" explains Mohamed Camara. \"You have to come back several times. Trust needs to be nurtured. The first conversations can be tense, but gradually people become much more open.\"\n\nTo do this, MSF works with people who are trusted and listened to within their communities: pastors, neighbourhood leaders and traditional healers.\n\nIn Butembo, MSF has established a network of 75 community leaders and traditional healers who act as links with different neighbourhoods across the city. Today, residents sometimes approach MSF teams themselves to report a death.\n\n\"We've achieved the first step: we can work peacefully in Butembo,\" says St\u00e9phanie Hoffmann. \"But we could still be much more deeply rooted in the community.\"\n\nRisk communication and community engagement are among the key components of the Ebola response. These activities are essential to bringing an outbreak under control.\n\n\"It's a cornerstone of the response, and yet, on the ground, we're simply not seeing resources deployed on a scale that matches the magnitude of this outbreak,\" says St\u00e9phanie Hoffmann. \"Community health workers are not being properly paid by the government and non-governmental organisations that are supposed to support them. The collective Ebola response has focused on treatment centres. These centres save lives, but they won't bring the outbreak to an end.\"\n\nAccording to the UN OCHA Financial Tracking Service, in December, the Ebola response plan, estimated at US$2.13 billion, was only 56,3% funded, and even the money that has been disbursed is struggling to reach frontline activities.\n\n\"In North Kivu, despite the funding, WHO has very little presence on the ground, and many community health workers are absent,\" says Claire Nicolet, MSF head of emergencies.\n\nMSF hopes to strengthen its community presence in Butembo by increasing the number of community representatives from 75 to 120.\n\n\"I'm pleased that I've been able to help improve people's understanding of Ebola through the conversations I've had,\" says Mohamed Camara. \"But I know there's still so much more to do.\"\n\nIn Butembo, some residents are finding their own ways to contribute to the response.\n\nSam Kelegue Mufandjala, who has worked as an MSF logistician for around 20 years, has teamed up with Mayaya Santa, a reggae artist well known in the region, to create a song about Ebola in Swahili and Kinande. Written in collaboration with MSF's medical and health promotion teams, the song highlights the main ways people can protect themselves from Ebola: washing their hands, avoiding contact with the bodies of people who have died, allowing trained teams to carry out safe and dignified burials, and seeking medical care as soon as symptoms appear.\n\n\"Everyone listens to music in DRC. Every evening, families listen to music together,\" explains Sam.\n\nThe song is being played on a local radio station and is now being shared with several smaller stations across the region.\n\n\"I feel it's already making a difference, even in areas our teams can't reach,\" he concludes.\n\n**John Riaga**\n\n*Media Manager*\n\nEmail: john.riaga@nairobi.msf.org\n\nWebsite: [msf.or.ke](https://prezlymail.com/l/k1/987732/6276201c4b390bfec1169ef706941d1de4c67188/3778af5a-8f16-470e-9dc6-33e5d6e67ea7/https%3A%2F%2Fmsf.or.ke)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2904",
+                    "id": 2904,
+                    "name": "M\u00e9decins Sans Fronti\u00e8res",
+                    "shortname": "MSF",
+                    "longname": "M\u00e9decins Sans Fronti\u00e8res",
+                    "spanish_name": "M\u00e9dicos Sin Fronteras",
+                    "homepage": "https://www.msf.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243950",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T07:08:50+00:00",
+                "created": "2026-12-22T05:34:58+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243950"
+    },
+    {
+        "id": "4243917",
+        "score": 1,
+        "fields": {
+            "title": "Central African Republic: Residual elections mark a step towards completing the electoral cycle",
+            "body": "**Residual legislative, regional and municipal elections were held on Sunday, 20 December 2026, in the Central African Republic. Nearly 331,000 voters were called to the polls across 24 constituencies, under a security arrangement involving the national defense and security forces and MINUSCA.**\n\nVoting operations across 950 polling stations began under conditions deemed satisfactory by the National Elections Authority (ANE), notably thanks to the availability of electoral materials and the security arrangements deployed on the ground.\n\nThe security of the electoral process was ensured through the mobilization of the Central African Armed Forces (FACA), the Internal Security Forces (ISF), and MINUSCA\u2019s military and police components.\n\nSpeaking to Radio Guira, the President of the National Elections Authority, Mathias Barth\u00e9lemy Morouba, welcomed the conduct of electoral operations and voter turnout across the constituencies concerned. According to him, the necessary measures had been taken to enable citizens to exercise their right to vote.\n\nAccording to the President of the ANE, these residual elections represent an important milestone towards completing the electoral cycle in the Central African Republic.\n\n\u201cWith the residual elections, we will bring the electoral cycle to a close,\u201d he said.\n\nMathias Barth\u00e9lemy Morouba also outlined the next steps, including consolidating election results, the ANE publishing provisional results, and the competent judicial authorities proclaiming final results.\n\nThese elections are intended to complete citizens\u2019 representation within the relevant legislative, regional and municipal institutions.\n\n**Bernard Guioua**",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/14612",
+                    "id": 14612,
+                    "name": "UN Multidimensional Integrated Stabilization Mission in the Central African Republic",
+                    "shortname": "MINUSCA",
+                    "longname": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+                    "homepage": "https://minusca.unmissions.org/en",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243917",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T02:33:01+00:00",
+                "created": "2026-12-22T02:33:01+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243917"
+    },
+    {
+        "id": "4243910",
+        "score": 1,
+        "fields": {
+            "title": "COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en R\u00e9publique D\u00e9mocratique du Congo (2026-12-22)",
+            "body": "## **Description**\n\nDans la nuit du 19 au 20 d\u00e9cembre 2026, une pluie diluvienne s'est abattue sur la ville-province de Kinshasa, occasionnant d'importantes perturbations dans plusieurs communes de la capitale. Des inondations, glissements de terrain, \u00e9boulements et l'avanc\u00e9e de t\u00eates d'\u00e9rosion ont caus\u00e9 d'importants d\u00e9g\u00e2ts mat\u00e9riels et englouti des maisons ; plusieurs corps ont \u00e9t\u00e9 d\u00e9nombr\u00e9s et des recherches restaient en cours sous les d\u00e9combres, sans bilan officiel encore publi\u00e9. Plusieurs quartiers ont enregistr\u00e9 d'importantes accumulations d'eau, affectant les activit\u00e9s socio-\u00e9conomiques et les d\u00e9placements de la population.\n\nCette situation survient pendant la saison des pluies, marqu\u00e9e par la r\u00e9currence des inondations urbaines dans la ville-province de Kinshasa, notamment dans plusieurs communes o\u00f9 les probl\u00e8mes de drainage des eaux pluviales, l'occupation des zones \u00e0 risque et la d\u00e9gradation des infrastructures d'assainissement accentuent la vuln\u00e9rabilit\u00e9 des populations.\n\nLe bilan des inondations fournit les donn\u00e9es suivantes : sur les 24 communes de la ville de Kinshasa, 21 communes et 123 quartiers sont touch\u00e9s, affectant 66 198 personnes, soit 11 033 m\u00e9nages. Sur le plan humain, on d\u00e9nombre 20 personnes d\u00e9c\u00e9d\u00e9es et 155 bless\u00e9s. Sur le plan mat\u00e9riel, les eaux ont envahi 3 867 maisons et provoqu\u00e9 la destruction compl\u00e8te de 1 046 habitations.\n\nCes donn\u00e9es repr\u00e9sentent un aper\u00e7u pr\u00e9liminaire de la situation, des impacts observ\u00e9s ainsi que des actions recommand\u00e9es en faveur des populations sinistr\u00e9es ; l'\u00e9valuation est en cours.\n\n## **Demandes d'aide**\n\nDemandes d'assistance internationale des gouvernements\n\n**Oui**\n\nDemandes d'assistance internationale des Soci\u00e9t\u00e9s Nationales\n\n**Oui**\n\n## **Bulletin d'information publi\u00e9**\n\nNon\n\n## **Actions entreprises par Soci\u00e9t\u00e9 nationale**\n\n### **General**\n\nEau et assainissement\n\nPremiers secours\n\nSant\u00e9\n\nGestion et identification des restes humains\n\nDistribution de secours/d\u2019approvisionnement\n\nRLF\n\nServices de soutien psychosocial\n\n**R\u00e9sum\u00e9**\n\nFace aux inondations, la Croix-Rouge de la RDC est pr\u00eate \u00e0 d\u00e9ployer un plan d'intervention d'urgence en six secteurs prioritaires d\u00e8s la mobilisation des financements n\u00e9cessaires : Premiers secours et sant\u00e9 : Stabilisation des bless\u00e9s, \u00e9vacuations sanitaires, soins primaires et surveillance \u00e9pid\u00e9miologique communautaire. Eau, Hygi\u00e8ne et Assainissement : Acc\u00e8s \u00e0 l'eau potable, sensibilisation et distribution de kits d'hygi\u00e8ne pour pr\u00e9venir les maladies hydriques. Logistique et secours : Pr\u00e9positionnement et distribution s\u00e9curis\u00e9e en nature de biens essentiels (b\u00e2ches, couvertures, moustiquaires, kits de cuisine), avec suivi post-distribution. Soutien psychosocial : Premiers secours psychologiques, espaces s\u00e9curis\u00e9s pour les enfants, groupes de parole et accompagnement des volontaires. Gestion des restes humains (GDM) : R\u00e9cup\u00e9ration s\u00e9curis\u00e9e, documentation pour la tra\u00e7abilit\u00e9, inhumations dignes et sensibilisation communautaire. Par ce dispositif, la Croix-Rouge r\u00e9affirme son r\u00f4le d'auxiliaire des pouvoirs publics et sa capacit\u00e9 \u00e0 agir rapidement pour sauver des vies et pr\u00e9server la dignit\u00e9 des sinistr\u00e9s.\n\n## **Actions initi\u00e9es par d'autres**\n\n\u00c0 la suite des pluies diluviennes tomb\u00e9es dans la nuit du dimanche 20 au lundi 21 d\u00e9cembre 2026 \u00e0 Kinshasa, la r\u00e9ponse imm\u00e9diate des autorit\u00e9s politico administratives reste, \u00e0 ce stade, essentiellement concentr\u00e9e au niveau communal pour la gestion de l'urgence. Les bourgmestres des communes sinistr\u00e9es se sont ainsi rendus sur le terrain aupr\u00e8s des populations touch\u00e9es et ont organis\u00e9 les \u00e9vacuations.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/52293",
+                    "id": 52293,
+                    "name": "Croix-Rouge de la RDC",
+                    "shortname": "Croix-Rouge de la RDC",
+                    "longname": "Croix-Rouge de la R\u00e9publique D\u00e9mocratique du Congo",
+                    "homepage": "https://www.croixrouge-rdc.org/",
+                    "type": {
+                        "id": 276,
+                        "name": "Red Cross/Red Crescent Movement"
+                    }
+                },
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1242",
+                    "id": 1242,
+                    "name": "International Federation of Red Cross and Red Crescent Societies",
+                    "shortname": "IFRC",
+                    "longname": "International Federation of Red Cross and Red Crescent Societies",
+                    "spanish_name": "Federaci\u00f3n Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja",
+                    "homepage": "https://www.ifrc.org/",
+                    "type": {
+                        "id": 276,
+                        "name": "Red Cross/Red Crescent Movement"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243910",
+            "date": {
+                "original": "2026-12-22T00:00:00+00:00",
+                "changed": "2026-12-22T01:59:07+00:00",
+                "created": "2026-12-22T01:54:19+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243910"
+    },
+    {
+        "id": "4243891",
+        "score": 1,
+        "fields": {
+            "title": "ACNUR insta a proporcionar ayuda e inversiones urgentes mientras Chad sigue acogiendo a personas refugiadas sudanesas",
+            "body": "YAMENA \u2013 Al concluir su visita a Chad, el Alto Comisionado Adjunto para las Operaciones de ACNUR, Ant\u00f3n Leis Garc\u00eda, advirti\u00f3 del aumento de las necesidades humanitarias al este del pa\u00eds, donde personas refugiadas siguen huyendo del devastador conflicto en Sud\u00e1n.\n\nLeis Garc\u00eda pidi\u00f3 financiaci\u00f3n humanitaria urgente para mantener la asistencia vital y la protecci\u00f3n de la poblaci\u00f3n refugiada, junto con inversiones en las zonas de acogida para apoyar a las comunidades de acogida y ayudar a que las personas refugiadas logren autosuficiencia.\n\nDurante su visita de esta semana, se reuni\u00f3 con personas refugiadas reci\u00e9n llegadas, comunidades locales, refugiados emprendedores, funcionarios del Gobierno, socios humanitarios y de desarrollo, y representantes del sector privado. Pudo comprobar de primera mano la magnitud de las necesidades humanitarias, las consecuencias de la falta de financiaci\u00f3n y las oportunidades para ayudar a las personas refugiadas a reconstruir sus vidas.\n\n\u201cChad sigue en primera l\u00ednea de la mayor crisis de desplazamiento del mundo. Siguen llegando personas desde Sud\u00e1n que necesitan desesperadamente protecci\u00f3n y asistencia, pero los recursos humanitarios son peligrosamente insuficientes\u201d, se\u00f1al\u00f3 Leis Garc\u00eda. \u201cLa comunidad internacional debe intensificar urgentemente su apoyo a Chad, tanto para salvar vidas como para invertir en el futuro de las personas refugiadas y de las comunidades que las acogen\u201d.\n\nTan solo este a\u00f1o, m\u00e1s de 90.000 personas refugiadas han cruzado la frontera hacia Chad, la mayor\u00eda de ellas mujeres y ni\u00f1as. En Adr\u00e9, en la frontera con Sud\u00e1n, Leis Garc\u00eda se reuni\u00f3 con familias que le contaron sus historias de violencia y p\u00e9rdida.\n\nEntre ellas se encontraba Madina, de 23 a\u00f1os, quien hab\u00eda llegado dos semanas antes. Mientras lloraba la muerte de su esposo, un dron atac\u00f3 su casa en Darfur del Norte, matando a su hijo de un mes y dej\u00e1ndola gravemente herida. Al huir hacia Chad, cargada por su hermano, se separ\u00f3 de su hija de cuatro a\u00f1os, quien sigue desaparecida. Madina le cont\u00f3 a Leis Garc\u00eda que su mayor deseo era recuperarse de sus heridas y reunirse con su hija.\n\nPara las personas supervivientes como Madina, llegar a un lugar seguro es solo el comienzo de la recuperaci\u00f3n. Sin embargo, la grave falta de financiaci\u00f3n est\u00e1 comprometiendo el acceso a un alojamiento adecuado, alimentos, atenci\u00f3n m\u00e9dica y servicios de protecci\u00f3n.\n\nA pesar de ello, ACNUR ha reubicado este a\u00f1o a casi 93.000 personas refugiadas de zonas fronterizas inseguras a asentamientos con acceso a servicios esenciales. Entre enero y agosto se realizaron casi 700.000 consultas de asistencia m\u00e9dica y psicosocial.\n\nDurante una visita a Aboutengu\u00e9, al este de Chad, Leis Garc\u00eda se reuni\u00f3 con refugiados emprendedores y pudo comprobar c\u00f3mo las inversiones en infraestructuras hidr\u00e1ulicas, como presas de distribuci\u00f3n de agua y bombas, est\u00e1n mejorando el acceso al agua y ampliando la producci\u00f3n agr\u00edcola tanto para las personas refugiadas como para las comunidades de acogida.\n\nLas pol\u00edticas inclusivas de Chad est\u00e1n ayudando a los refugiados a contribuir a nivel local y a prestar servicios p\u00fablicos. Casi 3.000 profesores refugiados trabajan en las aulas, y m\u00e1s de 300 trabajadores de la salud refugiados ayudan a brindar atenci\u00f3n m\u00e9dica. M\u00e1s de 3.500 mujeres refugiadas han lanzado peque\u00f1os negocios. Desde 2024, m\u00e1s de 10.000 hogares han recibido apoyo agr\u00edcola, lo que ha ayudado a las familias refugiadas y chadianas a producir alimentos y obtener ingresos.\n\nLeis Garc\u00eda elogi\u00f3 al Gobierno y al pueblo de Chad por mantener abierta la frontera y defender el derecho al asilo, a pesar de la presi\u00f3n sobre los servicios y los recursos limitados. El rol de Chad como coorganizador del [Foro Mundial sobre los Refugiados](https://www.acnur.org/foro-mundial-sobre-los-refugiados) de 2027 destaca su liderazgo en materia de protecci\u00f3n de la poblaci\u00f3n refugiada y b\u00fasqueda de soluciones.\n\n\u201cLo que vi al este de Chad demuestra la urgencia de la situaci\u00f3n humanitaria y el enorme potencial de invertir en los refugiados y sus comunidades de acogida\u201d, afirm\u00f3 Leis Garc\u00eda. \u201cLas personas refugiadas quieren trabajar, mantener a sus familias y contribuir a la comunidad local. Necesitan oportunidades para hacerlo. Pero no podemos construir soluciones sostenibles mientras las necesidades humanitarias sigan sin satisfacerse\u201d.\n\nA trav\u00e9s de su visi\u00f3n \u201c[50 para 35](https://www.unhcr.org/what-we-do/build-better-futures/50-by-35-vision)\u201d \u2013 reducir a la mitad, para 2035, el n\u00famero de refugiados en situaciones de desplazamiento prolongado que dependen de la asistencia humanitaria \u2013 , ACNUR est\u00e1 apoyando la transici\u00f3n hacia una mayor autosuficiencia e inclusi\u00f3n de la poblaci\u00f3n refugiada. Partiendo del marco de asilo de Chad y de su plan nacional de desarrollo, \u201cChad Connexion 2030\u201d, estas iniciativas incluyen mejorar el acceso a documentaci\u00f3n legal y permitir que los refugiados ejerzan sus derechos, accedan a los servicios p\u00fablicos y tengan medios de vida.\n\nLeis Garc\u00eda inst\u00f3 a los donantes a mantener la ayuda vital y la protecci\u00f3n, as\u00ed como a aumentar las inversiones en infraestructuras y servicios, y pidi\u00f3 a los socios del sector privado que creen puestos de trabajo y ampl\u00eden el acceso a los mercados.\n\n## Para m\u00e1s informaci\u00f3n sobre este tema, favor de contactar:\n\n- En Chad, H\u00e9l\u00e8ne Caux, caux@unhcr.org, +235 85 15 81 34\n- En Dakar (regional), Fidelia Bohissou, bohissou@unhcr.org, +221 77 569 91 60\n- En Ginebra, Eujin Byun, byun@unhcr.org, +41 79 747 8719",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/55",
+                "id": 55,
+                "name": "Chad",
+                "shortname": "Chad",
+                "iso3": "tcd",
+                "location": {
+                    "lat": 15.36,
+                    "lon": 18.66
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2868",
+                    "id": 2868,
+                    "name": "UN High Commissioner for Refugees",
+                    "shortname": "UNHCR",
+                    "longname": "United Nations High Commissioner for Refugees",
+                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
+                    "homepage": "https://www.unhcr.org/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4243891",
+            "date": {
+                "original": "2026-12-21T00:00:00+00:00",
+                "changed": "2026-12-22T06:30:34+00:00",
+                "created": "2026-12-21T20:03:05+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4243891"
+    },
+    {
         "id": "4243849",
         "score": 1,
         "fields": {
-            "title": "Clustr sant\u00e9 Tchad: rapport de r\u00e9union de coordination mensuelle_03122026",
+            "title": "Tchad : Rapport r\u00e9union mensuelle du cluster sant\u00e9 3 d\u00e9cembre 2026 de 10h00- 12h00 salle r\u00e9union World Vision/en ligne",
             "primary_country": {
                 "href": "https://api.reliefweb.int/v2/countries/55",
                 "id": 55,
@@ -43,8 +743,8 @@
             ],
             "url": "https://reliefweb.int/node/4243849",
             "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-21T15:24:30+00:00",
+                "original": "2026-12-03T00:00:00+00:00",
+                "changed": "2026-12-22T09:47:47+00:00",
                 "created": "2026-12-21T15:22:16+00:00"
             }
         },
@@ -963,692 +1663,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4243490"
-    },
-    {
-        "id": "4243489",
-        "score": 1,
-        "fields": {
-            "title": "WFP Central African Republic Country Brief, December 2026",
-            "body": "**KEY HIGHLIGHTS**\n\n\u2022 WFP continued providing food, cash-based assistance, school feeding and resilience support to refugees, internally displaced persons and vulnerable host communities across eastern and northeastern C.A.R..\n\n\u2022 WFP continued to combine humanitarian assistance with investments in school feeding, agricultural livelihoods and resilient food systems, supporting both vulnerable populations and the Government's development priorities.\n\n**SITUATION OVERVIEW**\n\n\u2022 The Central African Republic remains affected by a fragile regional environment, with crossborder insecurity linked to the Sudan crisis continuing to drive displacement, refugee inflows and access constraints, particularly in northeastern border areas such as Vakaga.\n\n\u2022 Humanitarian needs remain exceptionally high despite modest improvements in food security conditions. The provisional October 2026 IPC analysis projects 1.89 million people in IPC Phase 3 or above, including 224,493 people in IPC Phase 4 (Emergency).\n\n\u2022 Humanitarian needs in northeastern C.A.R. continue to outpace response capacity. Insecurity and continued arrivals from Sudan and population movements in Vakaga are increasing pressure on humanitarian actors, while access constraints and funding limitations continue to hinder assistance delivery.\n\n\u2022 Internal displacement remains elevated due to insecurity, localized violence and population movements linked to the Sudan crisis. Most displaced people continue to be hosted by families and communities despite growing pressure on already limited resources.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1741",
-                    "id": 1741,
-                    "name": "World Food Programme",
-                    "shortname": "WFP",
-                    "longname": "United Nations World Food Programme",
-                    "spanish_name": "Programa Mundial de Alimentos",
-                    "homepage": "https://www.wfp.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243489",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-18T11:47:17+00:00",
-                "created": "2026-12-18T10:50:38+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243489"
-    },
-    {
-        "id": "4243464",
-        "score": 1,
-        "fields": {
-            "title": "Cluster Protection RDC : Points saillants de la situation de protection en R\u00e9publique d\u00e9mocratique du Congo du mois de novembre 2026",
-            "body": "*En novembre 2026, l\u2019environnement de protection en R\u00e9publique d\u00e9mocratique du Congo (RDC) est demeur\u00e9 extr\u00eamement volatile, marqu\u00e9 par la persistance des violences arm\u00e9es dans l\u2019Est du pays et une d\u00e9t\u00e9rioration rapide de la situation s\u00e9curitaire au Sud-Kivu. Les populations civiles, particuli\u00e8rement les personnes d\u00e9plac\u00e9es et retourn\u00e9es, sont rest\u00e9es expos\u00e9es aux affrontements, aux exactions des acteurs arm\u00e9s et aux restrictions d\u2019acc\u00e8s humanitaire.*\n\n*Au **Sud-Kivu**, l'intensification des affrontements \u00e0 Kalehe, notamment \u00e0 Bunyakiri et Kalonge, a provoqu\u00e9 d'importants d\u00e9placements vers Kabare, Bukavu et Idjwi. Les affrontements arm\u00e9s survenus \u00e0 la fin du mois dans la plaine de la Ruzizi et le territoire d'Uvira ont entra\u00een\u00e9 de nouveaux d\u00e9placements et perturb\u00e9 l'acc\u00e8s humanitaire. Les conditions pr\u00e9caires de d\u00e9placement et l'acc\u00e8s limit\u00e9 \u00e0 l'eau potable ont \u00e9galement accentu\u00e9 les risques sanitaires, notamment dans les zones affect\u00e9es par le chol\u00e9ra \u00e0 Uvira et Mwenga.*\n\n*Au **Nord-Kivu,** la persistance des affrontements arm\u00e9s dans les territoires de Masisi et de Walikale, ainsi que des attaques attribu\u00e9es aux ADF \u00e0 Beni et Lubero, a continu\u00e9 d\u2019exposer les populations civiles aux violences, aux enl\u00e8vements, aux d\u00e9placements forc\u00e9s et aux restrictions d\u2019acc\u00e8s humanitaire.*\n\n*En **Ituri,** l'intensification des affrontements entre les FARDC et la CRP \u00e0 Djugu, ainsi que les attaques attribu\u00e9es aux ADF \u00e0 Mambasa, ont entra\u00een\u00e9 des pertes en vies humaines, des enl\u00e8vements et de nouveaux d\u00e9placements. Les exactions des groupes arm\u00e9s \u00e0 Irumu et Mahagi ont \u00e9galement continu\u00e9 d'affecter la s\u00e9curit\u00e9 des civils et leurs moyens de subsistance.*\n\n*Au **Tanganyika**, les violences arm\u00e9es, les agressions physiques, les enl\u00e8vements et les destructions de biens ont continu\u00e9 d'affecter les populations civiles, particuli\u00e8rement \u00e0 Kalemie, Nyunzu et Moba, dans un contexte marqu\u00e9 par la persistance de l'ins\u00e9curit\u00e9 et les difficult\u00e9s d'acc\u00e8s aux services de protection.*\n\n*Dans **l\u2019Ouest du pays**, la persistance de l'influence des groupes Mobondo dans certaines localit\u00e9s et les abus imput\u00e9s \u00e0 certains \u00e9l\u00e9ments des forces de s\u00e9curit\u00e9 ont continu\u00e9 de limiter la libert\u00e9 de circulation et l'acc\u00e8s aux moyens de subsistance. \u00c0 Kinshasa, la criminalit\u00e9, les incidents de protection et les difficult\u00e9s d'acc\u00e8s \u00e0 certains services essentiels ont continu\u00e9 d'affecter les populations vuln\u00e9rables.*",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/8619",
-                    "id": 8619,
-                    "name": "Protection Cluster",
-                    "shortname": "Protection Cluster",
-                    "longname": "Protection Cluster",
-                    "homepage": "https://www.globalprotectioncluster.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243464",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-18T11:13:39+00:00",
-                "created": "2026-12-18T09:05:18+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243464"
-    },
-    {
-        "id": "4243450",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique d\u00e9mocratique du Congo : Sites de personnes d\u00e9plac\u00e9es dans les zones affect\u00e9es par la maladie \u00e0 virus Ebola (Au 13 d\u00e9cembre 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243450",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-18T08:40:59+00:00",
-                "created": "2026-12-18T07:22:31+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243450"
-    },
-    {
-        "id": "4243449",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique d\u00e9mocratique du Congo : Personnes d\u00e9plac\u00e9es internes dans les zones affect\u00e9es par la maladie \u00e0 virus Ebola (Au 13 d\u00e9cembre 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243449",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-18T08:39:59+00:00",
-                "created": "2026-12-18T07:20:40+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243449"
-    },
-    {
-        "id": "4243405",
-        "score": 1,
-        "fields": {
-            "title": "Le Directeur g\u00e9n\u00e9ral de l\u2019OMS de retour en R\u00e9publique d\u00e9mocratique du Congo pour souligner la n\u00e9cessit\u00e9 de la paix dans la lutte contre Ebola",
-            "body": "Le Directeur g\u00e9n\u00e9ral de l\u2019Organisation mondiale de la Sant\u00e9 (OMS), le Dr Tedros Adhanom Ghebreyesus, est arriv\u00e9 en R\u00e9publique d\u00e9mocratique du Congo (RDC) pour sa troisi\u00e8me visite officielle dans le pays depuis la d\u00e9claration, en mai 2026, de l\u2019\u00e9pid\u00e9mie de maladie \u00e0 virus Ebola caus\u00e9e par le virus Bundibugyo.\n\nCette mission intervient \u00e0 un moment crucial de la riposte, alors que l\u2019ins\u00e9curit\u00e9 persistante favorise des niveaux \u00e9lev\u00e9s de transmission du virus, particuli\u00e8rement dans les quatre provinces o\u00f9 les violences arm\u00e9es se poursuivent.\n\nMalgr\u00e9 ces d\u00e9fis, la recherche scientifique sur les vaccins et les traitements continue de susciter l\u2019espoir.\n\nAu 14 d\u00e9cembre 2026, selon les donn\u00e9es de l\u2019Institut national de sant\u00e9 publique (INSP), la RDC avait enregistr\u00e9 13 346 cas confirm\u00e9s, dont 6 678 d\u00e9c\u00e8s, soit un taux de l\u00e9talit\u00e9 de 50 %, et 3 760 gu\u00e9risons. L\u2019\u00e9pid\u00e9mie, qui a touch\u00e9 huit provinces du pays, continue de constituer une urgence de sant\u00e9 publique de port\u00e9e internationale.\n\n\u00ab Je me suis rendu en RDC pour observer directement les op\u00e9rations de riposte et \u00e9couter les agents de sant\u00e9 et les communaut\u00e9s \u00bb, a d\u00e9clar\u00e9 le Dr Tedros. \u00ab Je souhaite \u00e9galement t\u00e9moigner ma solidarit\u00e9 \u00e0 mes coll\u00e8gues de l\u2019OMS et aux autres acteurs de la riposte qui passent cette p\u00e9riode de f\u00eates loin de leurs familles. \u00bb\n\n\u00ab La semaine derni\u00e8re, j\u2019ai pr\u00e9sent\u00e9 au Conseil de s\u00e9curit\u00e9 des Nations Unies un expos\u00e9 sur l\u2019\u00e9pid\u00e9mie et sollicit\u00e9 son soutien pour obtenir des tr\u00eaves d\u2019au moins six mois entre toutes les parties, dans toutes les provinces. Les tr\u00eaves ne suffiront pas, \u00e0 elles seules, \u00e0 mettre fin \u00e0 l\u2019\u00e9pid\u00e9mie. Mais elles donneront aux communaut\u00e9s et aux \u00e9quipes de riposte la possibilit\u00e9 d\u2019identifier et d\u2019interrompre les cha\u00eenes de transmission qui \u00e9chappent actuellement \u00e0 la d\u00e9tection. \u00bb\n\nAu cours de sa mission, le Directeur g\u00e9n\u00e9ral rencontrera les hautes autorit\u00e9s nationales et provinciales, les partenaires, les agents de sant\u00e9, les \u00e9quipes de riposte et les communaut\u00e9s touch\u00e9es afin de faire le point sur les progr\u00e8s accomplis et d\u2019identifier les actions prioritaires pour intensifier la riposte, r\u00e9duire la transmission et sauver des vies.\n\nSous la conduite des institutions nationales de recherche, avec l\u2019appui de l\u2019OMS et de ses partenaires internationaux, plusieurs essais cliniques sont en cours afin d\u2019identifier des moyens efficaces de pr\u00e9venir et de traiter la maladie caus\u00e9e par le virus Bundibugyo.\n\nAu 9 d\u00e9cembre 2026, l\u2019essai clinique Tumaini, lanc\u00e9 le 23 octobre \u00e0 Bunia, avait recrut\u00e9 plus de 530 participants et portait sur deux vaccins candidats sp\u00e9cifiquement d\u00e9velopp\u00e9s contre ce virus. L\u2019essai PARTNERS, qui \u00e9value des traitements, avait recrut\u00e9 plus de 1 190 participants, tandis que l\u2019essai EBO-PEP, qui \u00e9value des strat\u00e9gies de prophylaxie post-exposition, avait recrut\u00e9 plus de 1 090 participants.\n\nDes progr\u00e8s ont \u00e9galement \u00e9t\u00e9 r\u00e9alis\u00e9s dans le renforcement des capacit\u00e9s de diagnostic et de prise en charge des cas. La transmission a ralenti dans plusieurs des zones les plus durement touch\u00e9es au d\u00e9but de l\u2019\u00e9pid\u00e9mie, o\u00f9 les \u00e9quipes de riposte ont b\u00e9n\u00e9fici\u00e9 d\u2019un acc\u00e8s s\u00e9curis\u00e9 et continu aux communaut\u00e9s.\n\nCependant, l\u2019intensification des violences, les d\u00e9placements de populations et l\u2019ins\u00e9curit\u00e9 compromettent les op\u00e9rations de riposte et l\u2019acc\u00e8s aux services de sant\u00e9 essentiels. Au 16 d\u00e9cembre, 138 attaques contre les soins de sant\u00e9 avaient \u00e9t\u00e9 signal\u00e9es depuis la d\u00e9claration de l\u2019\u00e9pid\u00e9mie d\u2019Ebola par le Gouvernement de la RDC, le 15 mai, soit en moyenne une attaque tous les deux jours, faisant sept morts et 42 bless\u00e9s.\n\nEn outre, six d\u00e9c\u00e8s li\u00e9s \u00e0 Ebola sur dix sont survenus en dehors des centres de traitement, mettant en \u00e9vidence les d\u00e9fis persistants en mati\u00e8re de d\u00e9tection pr\u00e9coce, d\u2019acc\u00e8s aux soins et de confiance des communaut\u00e9s.\n\n**Contacts pour les m\u00e9dias**\n\n**\u00c9quipe M\u00e9dias de l\u2019OMS**\n\nOrganisation mondiale de la Sant\u00e9\n\n**Email:** mediainquiries@who.int",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1275",
-                    "id": 1275,
-                    "name": "World Health Organization",
-                    "shortname": "WHO",
-                    "longname": "World Health Organization",
-                    "spanish_name": "Organizaci\u00f3n Mundial de la Salud",
-                    "homepage": "https://www.who.int/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243405",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-18T04:09:48+00:00",
-                "created": "2026-12-18T04:09:48+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243405"
-    },
-    {
-        "id": "4243395",
-        "score": 1,
-        "fields": {
-            "title": "Attacks on healthcare facilities jeopardise patient and staff safety in North Kivu province, DRC",
-            "body": "M\u00e9decins Sans Fronti\u00e8res (MSF) condemns the petrol bomb attacks that [targeted healthcare facilities](https://www.msf.org/attacks-medical-care) in Beni, North Kivu province, [Democratic Republic of Congo](https://www.msf.org/democratic-republic-congo-drc), on 16 December. Two arson attacks were committed on our [Ebola](https://www.msf.org/drc-ebola-outbreaks) treatment centre (ETC), and another attack targeted a health centre supported by MSF. This is the third time the same ETC has been targeted in just 40 days.\n\nWhile no one was injured and medical activities have continued, these repeated attacks are unacceptable. They jeopardise the safety of patients and healthcare workers, and risk undermining people\u2019s access to essential medical care.\n\nMSF acknowledges and supports the efforts of the community to de-escalate tensions and ensure the continuation of essential healthcare activities. We must all work together to prevent further attacks and ensure that healthcare facilities remain safe spaces for patients and medical staff.\n\nOur ETC is currently providing specialised care for 36 patients. They must be able to receive treatment without fear, and healthcare workers must be able to carry out their duties safely.\n\nHealthcare facilities must be respected and protected at all times. Patients must never have to fear for their safety when seeking medical care.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2904",
-                    "id": 2904,
-                    "name": "M\u00e9decins Sans Fronti\u00e8res",
-                    "shortname": "MSF",
-                    "longname": "M\u00e9decins Sans Fronti\u00e8res",
-                    "spanish_name": "M\u00e9dicos Sin Fronteras",
-                    "homepage": "https://www.msf.org/",
-                    "type": {
-                        "id": 274,
-                        "name": "Non-governmental Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243395",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-18T04:20:42+00:00",
-                "created": "2026-12-18T01:57:25+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243395"
-    },
-    {
-        "id": "4243392",
-        "score": 1,
-        "fields": {
-            "title": "Suivi des urgences - Mouvements de populations I Synth\u00e8se de d\u00e9placement \u00c0 Ounianga-K\u00e9bir et Faya - Tchad | Tableau de bord : 236 | Collecte des donn\u00e9es : 12 - 30 novembre 2026 | Date de publication : 17 d\u00e9cembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1255",
-                    "id": 1255,
-                    "name": "International Organization for Migration",
-                    "shortname": "IOM",
-                    "longname": "International Organization for Migration",
-                    "spanish_name": "Organizaci\u00f3n Internacional para las Migraciones",
-                    "homepage": "https://www.iom.int/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243392",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-18T01:58:18+00:00",
-                "created": "2026-12-18T01:33:16+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243392"
-    },
-    {
-        "id": "4243389",
-        "score": 1,
-        "fields": {
-            "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
-            "body": "The Director-General of the World Health Organization (WHO), Dr Tedros Adhanom Ghebreyesus, has arrived in the Democratic Republic of the Congo (DRC) for his third official visit to the country since the declaration, in May 2026, of the Ebola disease outbreak caused by the Bundibugyo virus.\n\nThe mission comes at a critical juncture in the response, which has been affected by the persistent insecurity that is driving high levels of virus transmission, especially in the four provinces where armed violence continues.\n\nDespite these challenges, scientific research into vaccines and therapeutics continues to provide hope.\n\nAs of 14 December 2026, according to data from the National Institute of Public Health (INSP), DRC had recorded 13 346 confirmed cases, including 6678 deaths, representing a case fatality ratio of 50%, and 3760 recoveries. The outbreak, which has affected eight provinces across the country, continues to constitute a public health emergency of international concern.\n\n\u201cI have travelled to the DRC to see the response first-hand and to hear directly from health workers and communities,\u201d said Dr Tedros. \u201cI also want to show solidarity with WHO colleagues and other responders who are away from their families in this holiday season.\u201d\n\n\u201cLast week, I briefed the United Nations Security Council on the epidemic, and asked for their support in securing a set of truces of at least six months between all parties in all provinces. Truces will not end the epidemic alone. But they will give communities and response teams a chance to find and break chains of transmission that are now going unseen.\u201d\n\nDuring his mission, the Director-General will meet with senior national and provincial authorities, partners, health workers, response teams and affected communities to review progress and identify priority actions to intensify the response, reduce transmission and save lives.\n\nUnder the leadership of national research institutions, with support from WHO and its international partners, several clinical trials are underway to identify effective means of preventing and treating disease caused by the Bundibugyo virus.\n\nAs of 9 December 2026, the Tumaini clinical trial, launched on 23 October in Bunia, had enrolled more than 530 participants and included two vaccine candidates specifically developed against the virus. The PARTNERS trial, which evaluates therapeutics, had enrolled more than 1190 participants, while the EBO-PEP trial, which evaluates post-exposure prophylaxis strategies, had enrolled more than 1090 participants.\n\nProgress has also been made in strengthening diagnostic and case management capacities. Transmission has slowed in several of the areas hardest hit at the beginning of the outbreak, where response teams have had safe and sustained access to communities.\n\nHowever, escalating violence, population displacement and insecurity are undermining response operations and access to essential health services. As of 16 December, 138 attacks on health care had been reported since the declaration on 15 May by the Government of the Democratic Republic of the Congo of the Ebola outbreak, on average one every other day, resulting in seven deaths and 42 injuries.\n\nFurthermore, six in ten Ebola-related deaths have occurred outside treatment centres, highlighting persistent challenges in early detection, access to care and community trust.\n\n**Media Contacts**\n\n**WHO Media Team**  \n World Health Organization  \n**Email:** mediainquiries@who.int",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1275",
-                    "id": 1275,
-                    "name": "World Health Organization",
-                    "shortname": "WHO",
-                    "longname": "World Health Organization",
-                    "spanish_name": "Organizaci\u00f3n Mundial de la Salud",
-                    "homepage": "https://www.who.int/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243389",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-18T04:09:01+00:00",
-                "created": "2026-12-18T00:45:10+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243389"
-    },
-    {
-        "id": "4243373",
-        "score": 1,
-        "fields": {
-            "title": "UNFPA Cameroon Situation Report: Humanitarian Crisis (1 - 30 November 2026)",
-            "body": "**Highlights**\n\n\u25cf Security conditions in Cameroon\u2019s Far North's Logone-et-Chari division deteriorated in early November amid recurring non-state armed group (NSAG) incursions along the Nigerian border and Lake Chad basin. Following attacks in late October, further armed incidents between 4-6 November across Tchika, Djibouniba, and the Waza district caused civilian fatalities, abductions, and property looting. The situation is exacerbating protection risks for women and girls and access barriers to care.\n\n\u25cf Despite severe funding constraints, UNFPA reinforced local healthcare delivery by supporting 22 health facilities and deploying 33 humanitarian midwives and gender-based violence (GBV) specialists. Simultaneously, partnerships with women-led organizations strengthened community-level survivor response \u2014 expanding service access, support networks, and localized referral pathways through capacity-building and multisectoral monitoring.\n\n\u25cf As of 30 November, UNFPA faces a 40 per cent funding shortfall of the US$4 million required for life-saving sexual and reproductive health (SRH) and GBV services in Cameroon.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1070",
-                    "id": 1070,
-                    "name": "United Nations Population Fund",
-                    "shortname": "UNFPA",
-                    "longname": "United Nations Population Fund",
-                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
-                    "homepage": "https://www.unfpa.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243373",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-18T03:31:13+00:00",
-                "created": "2026-12-17T20:33:07+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243373"
-    },
-    {
-        "id": "4243328",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - R\u00e9fugi\u00e9s Burundais au 30 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243328",
-            "date": {
-                "original": "2026-12-16T00:00:00+00:00",
-                "changed": "2026-12-18T04:22:37+00:00",
-                "created": "2026-12-17T15:04:28+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243328"
-    },
-    {
-        "id": "4243327",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - R\u00e9fugi\u00e9s Rwandais au 30 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243327",
-            "date": {
-                "original": "2026-12-16T00:00:00+00:00",
-                "changed": "2026-12-18T04:20:42+00:00",
-                "created": "2026-12-17T15:04:20+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243327"
-    },
-    {
-        "id": "4243326",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - R\u00e9fugi\u00e9s Sud-soudanais au 30 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243326",
-            "date": {
-                "original": "2026-12-16T00:00:00+00:00",
-                "changed": "2026-12-18T04:20:19+00:00",
-                "created": "2026-12-17T15:04:08+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243326"
-    },
-    {
-        "id": "4243325",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - R\u00e9fugi\u00e9s Centrafricains au 30 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243325",
-            "date": {
-                "original": "2026-12-16T00:00:00+00:00",
-                "changed": "2026-12-18T04:19:48+00:00",
-                "created": "2026-12-17T15:03:58+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243325"
-    },
-    {
-        "id": "4243322",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - Statistiques mensuelles des r\u00e9fugi\u00e9s et des demandeurs d'asile - 30 novembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243322",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-18T03:29:19+00:00",
-                "created": "2026-12-17T15:03:30+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243322"
-    },
-    {
-        "id": "4243284",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - \u00c9pid\u00e9mie de maladie \u00e0 virus Ebola - Aper\u00e7u de la situation, semaine 50 - \u00e0 la date du 13 d\u00e9cembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243284",
-            "date": {
-                "original": "2026-12-17T00:00:00+00:00",
-                "changed": "2026-12-17T14:23:14+00:00",
-                "created": "2026-12-17T13:42:09+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243284"
-    },
-    {
-        "id": "4243263",
-        "score": 1,
-        "fields": {
-            "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 15 Dec 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/50373",
-                    "id": 50373,
-                    "name": "Africa Centres for Disease Control and Prevention",
-                    "shortname": "Africa CDC",
-                    "longname": "Africa Centres for Disease Control and Prevention",
-                    "homepage": "https://africacdc.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243263",
-            "date": {
-                "original": "2026-12-15T00:00:00+00:00",
-                "changed": "2026-12-17T13:22:46+00:00",
-                "created": "2026-12-17T12:19:45+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243263"
-    },
-    {
-        "id": "4243225",
-        "score": 1,
-        "fields": {
-            "title": "Democratic Republic of the Congo, Kenya, Nigeria, Uganda | Ebola Bundibugyo virus disease outbreak and EU response - DG ECHO Daily Map | 10/12/2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/620",
-                    "id": 620,
-                    "name": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations",
-                    "shortname": "ECHO",
-                    "longname": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations",
-                    "spanish_name": "Direcci\u00f3n General de Protecci\u00f3n Civil y Operaciones de Ayuda Humanitaria Europeas",
-                    "homepage": "https://civil-protection-humanitarian-aid.ec.europa.eu/index_en",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243225",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-17T11:34:07+00:00",
-                "created": "2026-12-17T10:19:37+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243225"
     }
 ]
