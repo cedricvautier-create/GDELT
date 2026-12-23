@@ -1,5 +1,168 @@
 [
     {
+        "id": "4244254",
+        "score": 1,
+        "fields": {
+            "title": "RD Congo : Situation humanitaire dans la province du Nord-Kivu \u2013 rapport de situation #12, 30 novembre 2026",
+            "body": "**Faits saillants**\n\n- Dans le territoire de Beni, les attaques contre les civils ont fait au moins 44 morts, et plus de 17 000 personnes d\u00e9plac\u00e9es ont \u00e9t\u00e9 signal\u00e9es dans la zone de sant\u00e9 de Mabalako ;\n- Dans le territoire de Lubero, les affrontements ont contraint plus de 73 500 personnes \u00e0 se d\u00e9placer ;\n- L\u2019\u00e9pid\u00e9mie d\u2019Ebola touche 18 des 34 zones de sant\u00e9 de la province, avec 3 419 cas confirm\u00e9s au 28 novembre ;\n- Plus de 60 500 personnes ont b\u00e9n\u00e9fici\u00e9 d\u2019une assistance alimentaire dans le territoire de Rutshuru.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244254",
+            "date": {
+                "original": "2026-12-23T00:00:00+00:00",
+                "changed": "2026-12-23T13:15:39+00:00",
+                "created": "2026-12-23T13:14:06+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244254"
+    },
+    {
+        "id": "4244229",
+        "score": 1,
+        "fields": {
+            "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
+            "body": "**FOOD SECURITY SNAPSHOT**\n\n\u2022 Cereal production affected by ongoing conflict and population displacements\n\n\u2022 Prices of maize and imported rice at high levels in 2026\n\n\u2022 About 29 million people estimated to face acute food insecurity in late 2026\n\n**Cereal production affected by ongoing conflict and population displacements**\n\nHarvesting of the 2026 main maize crop was completed in November in the bimodal rainfall northern provinces, while it is underway in the central provinces. In conflict-affected eastern areas, insecurity and population displacements have continued to disrupt agricultural activities and restrict access to fields, resulting in a below-average area planted with the 2026 main-season maize crop. Consequently, maize production is expected to remain constrained, limiting food availability and agricultural incomes. Looking ahead, above-average rainfall amounts associated with El Ni\u00f1o conditions are forecast between October 2026 and May 2027 and is expected to support crop development in northern and central areas. However, excessive rainfall may also trigger localized flooding, causing crop losses, damaging infrastructure and disrupting market access.\n\n**Prices of maize and imported rice at high levels in 2026**\n\nPrices of locally produced maize and imported staple foods, particularly rice, remained elevated as of mid-2026. While prices of most basic food commodities were broadly stable at the national level, localized increases were recorded in several provinces, especially in conflict-affected and remote areas. These increases mainly reflected tight market supplies, high transport and fuel costs, and inadequate storage capacity. In eastern areas, persistent insecurity and poor road infrastructure continued to disrupt trade flows and limit market access, further constraining food supplies. Despite easing inflationary pressures in 2026, food prices remained elevated and combined with limited employment opportunities, continued to constrain household purchasing power and food access, particularly among vulnerable households.\n\n**About 29 million people estimated to face acute food insecurity in late 2026**\n\nAccording to the October 2026 Integrated Food Security Phase Classification (IPC) analysis, about 28.8 million people (23 percent of the analysed population) were estimated to face acute food insecurity (IPC Phase 3 \\[Crisis\\] and above) between September and December 2026, including 3.6 million people in IPC Phase 4 (Emergency), mainly in Ituri, North Kivu, South Kivu and Tshopo provinces. Food security conditions are projected to worsen between January and June 2027, when 30.3 million people are expected to face IPC Phase 3 and above, including 4.2 million people in IPC Phase 4 (Emergency). This would represent an increase of nearly 1.5 million people facing IPC Phase 3 and above compared with the September-December 2026 period, including about 600 000 additional people in IPC Phase 4 (Emergency). The projected deterioration reflects the combined effects of persistent conflict and displacement, disease outbreaks, climate-related shocks, high food and fuel prices, and declining humanitarian assistance.\n\nConflict remains a key driver of acute food insecurity, causing large-scale population displacement and severely disrupting agricultural production, livelihoods and market activities. As of June 2026, about 6.1 million people remained internally displaced. Internally displaced people and returnees are among the most vulnerable groups as insecurity, reduced humanitarian assistance and limited access to seeds and other essential agricultural inputs continue to undermine their livelihoods opportunities.\n\nDisclaimer: The designations employed and the presentation of material in this information product do not imply the expression of any opinion whatsoever on the part of FAO concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries.\n\nThis brief was prepared using the following data/tools:\n\nFAO/GIEWS Country Cereal Balance Sheet (CCBS) [https://www.fao.org/giews/data-tools/en/](https://www.fao.org/giews/data-tools/en/). FAO/GIEWS Food Price Monitoring and Analysis (FPMA) Tool [https://fpma.fao.org/](https://fpma.fao.org/). FAO/GIEWS Earth Observation for Crop Monitoring [https://www.fao.org/giews/earthobservation/](https://www.fao.org/giews/earthobservation/). Integrated Food Security Phase Classification (IPC) [https://www.ipcinfo.org/](https://www.ipcinfo.org/).",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2836",
+                    "id": 2836,
+                    "name": "Food and Agriculture Organization of the United Nations",
+                    "shortname": "FAO",
+                    "longname": "Food and Agriculture Organization of the United Nations",
+                    "spanish_name": "Organizaci\u00f3n de las Naciones Unidas para la Agricultura y la Alimentaci\u00f3n",
+                    "homepage": "https://www.fao.org/home/en/",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244229",
+            "date": {
+                "original": "2026-12-23T00:00:00+00:00",
+                "changed": "2026-12-23T11:43:42+00:00",
+                "created": "2026-12-23T11:33:50+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244229"
+    },
+    {
+        "id": "4244227",
+        "score": 1,
+        "fields": {
+            "title": "Forum des ONGI RDC: La protection des civils et l'acc\u00e8s humanitaire doivent \u00eatre garantis alors que la situation s'aggrave au Sud-Kivu (Le 16 d\u00e9cembre 2026)",
+            "body": "Le Forum des ONG internationales en RDC est profond\u00e9ment pr\u00e9occup\u00e9 par l'escalade des hostilit\u00e9s dans la province du Sud-Kivu, dans l'est de la R\u00e9publique d\u00e9mocratique du Congo. Selon OCHA, depuis le 20 novembre, au moins 156 000 personnes ont \u00e9t\u00e9 d\u00e9plac\u00e9es de force en raison des combats 1 . Les violences ayant d\u00e9sormais atteint la p\u00e9riph\u00e9rie d'Uvira, principal centre humanitaire de la province, des milliers d\u2019autres personnes ont \u00e9t\u00e9 contraintes de fuir.\n\nDepuis fin novembre, les affrontements se sont \u00e9tendus depuis les zones de sant\u00e9 de Bunyakiri et de Kalonge vers le sud, faisant craindre une nouvelle d\u00e9t\u00e9rioration de la situation humanitaire. L'ins\u00e9curit\u00e9 croissante a d\u00e9j\u00e0 provoqu\u00e9 des mouvements de population, perturb\u00e9 les moyens de subsistance et restreint l'acc\u00e8s aux services essentiels dans de nombreuses zones du Sud-Kivu. Dans les territoires de Kalehe et de Kabare, plus de 447 000 personnes ont d\u00e9j\u00e0 fui leur foyer 2 . Des localit\u00e9s telles que Miti-Murhesa, Katana et Kavumu, ainsi que la ville de Bukavu, accueillent un nombre croissant de familles d\u00e9plac\u00e9es en qu\u00eate de s\u00e9curit\u00e9.\n\nLes enfants comptent parmi les premi\u00e8res victimes de cette aggravation du conflit. Les d\u00e9placements forc\u00e9s, la s\u00e9paration des familles, la perturbation de la scolarit\u00e9 et l\u2019exposition accrue \u00e0 la violence, \u00e0 l\u2019exploitation, au recrutement par des groupes arm\u00e9s ou encore \u00e0 la d\u00e9tresse psychosociale ont de graves r\u00e9percussions sur leur s\u00e9curit\u00e9 et leur bien-\u00eatre. Alors que de nombreuses familles cherchent refuge dans des conditions pr\u00e9caires, il est essentiel que toutes les parties au conflit renforcent les mesures de protection de l\u2019enfance, garantissent l\u2019acc\u00e8s \u00e0 des services essentiels de qualit\u00e9, notamment l\u2019\u00e9ducation, les soins de sant\u00e9 et le soutien psychosocial, et respectent les droits des enfants conform\u00e9ment au droit international humanitaire et \u00e0 la Convention relative aux droits de l\u2019enfant.\n\nL'acc\u00e8s humanitaire est \u00e9galement gravement affect\u00e9. Uvira constitue une plaque tournante humanitaire et logistique essentielle pour le Sud-Kivu, facilitant \u00e0 la fois les op\u00e9rations humanitaires et la circulation des personnes et des marchandises. Cependant, l'acc\u00e8s par la RN5, la route principale reliant Uvira \u00e0 Bukavu, est d\u00e9j\u00e0 perturb\u00e9 \u00e0 plusieurs endroits en raison de l'ins\u00e9curit\u00e9. Ces contraintes limitent les d\u00e9placements des civils et l'acheminement de l'aide humanitaire, tout en augmentant le risque d'isolement des communaut\u00e9s touch\u00e9es par le conflit.\n\nSi les violences devaient continuer \u00e0 s'\u00e9tendre dans le Sud-Kivu, les organisations humanitaires craignent que leur capacit\u00e9 \u00e0 fournir une aide ne soit encore davantage entrav\u00e9e et que l'acc\u00e8s \u00e0 l'aide vitale ne soit restreint, en particulier pour les populations les",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/51081",
+                    "id": 51081,
+                    "name": "Forum des ONGI en RDC",
+                    "shortname": "Forum ONGI RDC",
+                    "longname": "Forum des Organisations Non-Gouvernementales Internationales (ONGI) en RDC",
+                    "homepage": "https://www.forumongi-rdc.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244227",
+            "date": {
+                "original": "2026-12-18T00:00:00+00:00",
+                "changed": "2026-12-23T12:37:10+00:00",
+                "created": "2026-12-23T11:24:51+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244227"
+    },
+    {
+        "id": "4244225",
+        "score": 1,
+        "fields": {
+            "title": "Forum des ONGI RDC: Humanitarian access and civilian protection must be guaranteed in South Kivu (December 18th 2026)",
+            "body": "The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo. According to OCHA, at least 156,000 people have been forcibly displaced by the fighting since 20 November 1 . With violence reaching the outskirts of Uvira, the province's main humanitarian hub, thousands more people have been forced to flee.\n\nFor years, conflict in eastern DRC has displaced millions of people and left communities struggling to recover from repeated cycles of violence. The latest escalation in South Kivu comes at a time when many households rely on humanitarian assistance to meet their basic needs.\n\nSince late November, clashes have spread southwards from the Bunyakiri and Kalonge health zones, raising fears of a further deterioration in the humanitarian situation. Growing insecurity has already triggered population movements, disrupted livelihoods and restricted access to essential services across many areas of South Kivu. In the territories of Kalehe and Kabare, more than 447,000 people have already fled their homes 2 . Towns such as MitiMurhesa, Katana and Kavumu, as well as the city of Bukavu, are receiving an increasing number of displaced families seeking safety.\n\nChildren are among the first victims of this escalating conflict. Forced displacement, family separation, disruption to education, and increased exposure to violence, exploitation, recruitment by armed groups and psychosocial distress have serious consequences for their safety and well-being. As many families seek refuge in precarious conditions, it is essential that all parties to the conflict strengthen child protection measures, ensure access to quality essential services, including education, healthcare and psychosocial support, and respect children's rights in accordance with international humanitarian law and the Convention on the Rights of the Child.\n\nHumanitarian access is also severely affected. Uvira serves as a key humanitarian and logistical hub for South Kivu, facilitating both humanitarian operations and the movement of people and goods. However, access along National Road 5 (RN5), the main road linking Uvira to Bukavu, is already disrupted at several points due to insecurity. These constraints are limiting civilian movement and the delivery of humanitarian assistance, while increasing the risk of communities affected by the conflict becoming isolated.\n\nShould the violence continue to spread across South Kivu, humanitarian organizations fear further disruptions to their ability to provide assistance and reduced access to life-saving assistance for vulnerable populations.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/51081",
+                    "id": 51081,
+                    "name": "Forum des ONGI en RDC",
+                    "shortname": "Forum ONGI RDC",
+                    "longname": "Forum des Organisations Non-Gouvernementales Internationales (ONGI) en RDC",
+                    "homepage": "https://www.forumongi-rdc.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244225",
+            "date": {
+                "original": "2026-12-18T00:00:00+00:00",
+                "changed": "2026-12-23T12:32:30+00:00",
+                "created": "2026-12-23T11:20:44+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244225"
+    },
+    {
         "id": "4244168",
         "score": 1,
         "fields": {
@@ -168,14 +331,14 @@
         "fields": {
             "title": "West and Central Africa: Latest Events at a glance (15\u201321 December 2026)",
             "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
                 "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
+                    "lat": -4.03833,
+                    "lon": 21.7587
                 }
             },
             "source": [
@@ -197,7 +360,7 @@
             "url": "https://reliefweb.int/node/4244059",
             "date": {
                 "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T13:10:33+00:00",
+                "changed": "2026-12-23T06:23:09+00:00",
                 "created": "2026-12-22T13:10:13+00:00"
             }
         },
@@ -209,14 +372,14 @@
         "fields": {
             "title": "Afrique de l\u2019Ouest et centrale : Derniers \u00e9v\u00e9nements en bref (du 15 au 21 d\u00e9cembre 2026)",
             "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
                 "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
+                    "lat": -4.03833,
+                    "lon": 21.7587
                 }
             },
             "source": [
@@ -238,7 +401,7 @@
             "url": "https://reliefweb.int/node/4244058",
             "date": {
                 "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T13:09:43+00:00",
+                "changed": "2026-12-23T06:23:29+00:00",
                 "created": "2026-12-22T13:09:18+00:00"
             }
         },
@@ -289,7 +452,7 @@
         "id": "4244047",
         "score": 1,
         "fields": {
-            "title": "Rapport d'\u00e9valuation rapide des besoins de sant\u00e9 de la Reproduction et VBG dans la zone de sant\u00e9 d'UVIRA, Est de la RDCongo, D\u00e9cembre 2026",
+            "title": "Rapport d'\u00e9valuation rapide des besoins en sant\u00e9 sexuelle et reproductive (SSR) et VBG/EAS: Zone de Sant\u00e9 d\u2019Uvira, Province du Sud-Kivu, R\u00e9publique D\u00e9mocratique du Congo, D\u00e9cembre 2026",
             "body": "Depuis d\u00e9cembre 2025, la d\u00e9gradation de la situation s\u00e9curitaire au Sud-Kivu, notamment \u00e0 Uvira, a provoqu\u00e9 d'importants mouvements de population et accru la pression sur les formations sanitaires. Dans ce contexte, le Groupe de travail SSR (GT SSR) Sud-Kivu a conduit, du 8 au 10 d\u00e9cembre 2026, une \u00e9valuation rapide des besoins en sant\u00e9 sexuelle et reproductive (SSR) et en prise en charge des violences bas\u00e9es sur le genre (VBG/EAS) dans la zone de sant\u00e9 d'Uvira.\n\nL'\u00e9valuation repose sur 22 \u00e9tablissements de soins de sant\u00e9 (19 aires de sant\u00e9) et 56 entretiens communautaires (population h\u00f4te, d\u00e9plac\u00e9s internes et retourn\u00e9s). Les donn\u00e9es de routine couvrent ao\u00fbt \u00e0 novembre 2026.\n\nPrincipaux constats :\n\n- Les 22 structures fonctionnent 24 h/24, mais le score moyen de pr\u00e9paration n'est que de 59,6 % (4 structures au niveau \u00e9lev\u00e9, 14 moyen, 4 faible).\n- 82,1 % des r\u00e9pondants d\u00e9clarent l'accouchement payant et pr\u00e8s d'un quart ont d\u00e9j\u00e0 renonc\u00e9 \u00e0 des soins SSR faute de moyens.\n- Les services pour adolescents et jeunes (15,9 %) et l'IST/VIH (40,9 %) sont les domaines les plus faibles. Les \u00e9quipements atteignent 48,1 %, et 4 structures seulement assurent les 7 fonctions SONU de base.\n- En mati\u00e8re de VBG, 59,1 % des structures n'ont pas d'espace s\u00fbr d\u00e9di\u00e9, et seuls 10 suivis juridiques ont \u00e9t\u00e9 rapport\u00e9s pour 264 incidents rapport\u00e9s dans les \u00e9tablissement de sant\u00e9 .\n- La redevabilit\u00e9 envers les populations est quasi absente : 1,8 % ont \u00e9t\u00e9 consult\u00e9s avant le projet.\n\nRecommandations en quatre axes : renforcement des capacit\u00e9s, approvisionnement, \u00e9quipements et gratuit\u00e9 cibl\u00e9e, coordination multisectorielle, et approche communautaire et redevabilit\u00e9.",
             "primary_country": {
                 "href": "https://api.reliefweb.int/v2/countries/75",
@@ -320,7 +483,7 @@
             "url": "https://reliefweb.int/node/4244047",
             "date": {
                 "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T12:35:04+00:00",
+                "changed": "2026-12-23T06:21:18+00:00",
                 "created": "2026-12-22T12:34:51+00:00"
             }
         },
@@ -1464,165 +1627,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4243849"
-    },
-    {
-        "id": "4243827",
-        "score": 1,
-        "fields": {
-            "title": "Obo: 137 former combatants turn their backs on armed violence through the CVR Program",
-            "body": "**In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA\u2019s Community Violence Reduction (CVR) Program brought together 300 participants, including 137 former members of the A Zand\u00e9 Ani Kpi Gb\u00e9 (AAKG) armed group, from 26 August to 17 December 2026. Over four months, they helped clean and rehabilitate public buildings and spaces, as well as roads, as part of a cash-for-work project aimed at facilitating their socioeconomic reintegration into their communities.**\n\nJeannette B., Geoffroy A. and Paul D. are former members of the AAKG armed group who participated in the Program. They joined the armed group for different reasons but say they laid down their arms with the same hope: to contribute to peace and stability.\n\nPaul and Geoffroy explain that they joined the group to fight S\u00e9l\u00e9ka elements who had invaded Obo.\n\nJeannette, meanwhile, says she was driven by anger and a desire for revenge after suffering violence at the hands of armed elements.\n\n\u201cIn 2024, while I was on my way to the river, I was seized by armed men, taken into the forest, stripped and severely beaten. They asked me to stay and fight alongside them. I refused, and they released me,\u201d she recalls.\n\n\u201cBut when I returned home, I could not find peace. I wanted revenge and wanted others to suffer what I had suffered. So I went back into the forest and spent two years there before leaving earlier this year,\u201d she continues.\n\nJeannette spent two years with the armed group, Geoffroy more than a year, and Paul three years. Their participation in the CVR Program marks a new chapter in their lives as they return to civilian life.\n\n**The challenge of reintegration into communities**\n\nOne of the difficulties former combatants often face after laying down their arms is gaining acceptance from their families and communities.\n\n\u201cWhen I first came back, my relatives were afraid of me and did not want to come near me. They did not want me in the house. But I stayed and kept explaining to them that I had truly laid down my arms and that I was still their child. Little by little, trust returned,\u201d Geoffroy recalls, adding that awareness-raising activities conducted by peace committees, including the CMOP and CLPR, on the acceptance and reintegration of former combatants also helped considerably.\n\n\u201cThe reactions in my family were mixed. Some were happy to see me again, while others were afraid because some people were saying that we had come back to steal or forcibly take others away with us,\u201d Jeannette explains.\n\nPaul\u2019s family, on the other hand, celebrated his return, relieved to have their son back alive and healthy.\n\n\u201cMy two wives knew where I was, but my family and friends truly thanked God for my return, and I am also happy to be reunited with them all,\u201d he says after spending three years alongside AAKG fighters.\n\n**Laying down arms to contribute to peace**\n\nToday, the three former combatants want to contribute to their community's development. They are calling on their former comrades to lay down their arms and encouraging the community to welcome those who choose to return.\n\nAll three say they voluntarily laid down their arms to help build their country in peace.\n\n\u201cI laid down my arms because I do not like war. Peace is better, and I cannot live in the bush indefinitely,\u201d Jeannette acknowledges.\n\n\u201cOur leaders in the bush had also agreed to lay down their arms. We were supposed to come back together because our objective in taking up arms was to drive out the S\u00e9l\u00e9ka. Now that this has been achieved, there is no longer any need to carry weapons,\u201d Geoffroy continues.\n\n\u201cI decided to leave after attending an awareness-raising session organized by the contact committee, where we were told that if we came out of the bush, we could receive training or support and would not be arrested or imprisoned,\u201d Paul explains.\n\n**A new life through income-generating activities**\n\nToday, the three former combatants are looking to the future, determined to rebuild their lives in peace, provide for their families and contribute to the development of their country.\n\nGeoffroy and Jeannette plan to start small businesses with the money they earned through the cash-for-work project, while Paul intends to take up farming.\n\n\u201cI have lived in the bush, and I know what it is like. Today, I choose to live alongside my family and friends,\u201d Paul insists.\n\n\u201cI am truly grateful to MINUSCA because, through the CVR Program, we keep ourselves busy, earn some money and help keep our community clean,\u201d Geoffroy says with a broad smile.\n\nDrawing on their experiences as former combatants, they want their voices to be heard in the development of their community. They are encouraging their former comrades to join them and calling on the community to welcome those who return.\n\n\u201cPeace is better, and we must build our country. Laying down our arms allows us to stay with our families and ensure their education and well-being,\u201d Jeannette says.\n\n\u201cI would like to ask my former comrades who are still in the bush to come out without fear. I came back, and no harm came to me. Instead, through the CVR Program, I received some funds to start a new activity,\u201d Paul adds.\n\nGeoffroy concludes: \u201cI would particularly like to ask families and the community not to reject us when we lay down our arms. Despite everything, we are still their children. They should continue to support and advise us so that we are no longer tempted to return to the bush.\u201d\n\n**Support for socioeconomic reintegration**\n\nAccording to Abdoulkadri Aboule Yacouba, Coordinator of MINUSCA\u2019s Disarmament, Demobilization and Reintegration (DDR) Section in Obo, one of the CVR Program's objectives is to facilitate the socioeconomic reintegration of former combatants into their communities.\n\n\u201cThat is why, during the implementation of activities, we also raise awareness about savings, the establishment of groups and the management of community projects,\u201d he explains, adding that \u201cafter each cycle, there are always opportunities to provide further support to beneficiaries, particularly when they form groups to undertake income-generating activities.\u201d\n\nOf the 300 participants in the ninth cycle, 73 were women. The participants included 137 former combatants, two of whom were women, who took part in cash-for-work activities over four months, working five hours a day.\n\nMINUSCA\u2019s CVR projects support the National Disarmament, Demobilization, Reintegration and Repatriation (DDRR) Program in the Central African Republic.\n\n**Solange Fiaty**",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/14612",
-                    "id": 14612,
-                    "name": "UN Multidimensional Integrated Stabilization Mission in the Central African Republic",
-                    "shortname": "MINUSCA",
-                    "longname": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
-                    "homepage": "https://minusca.unmissions.org/en",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243827",
-            "date": {
-                "original": "2026-12-21T00:00:00+00:00",
-                "changed": "2026-12-21T13:50:12+00:00",
-                "created": "2026-12-21T13:50:12+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243827"
-    },
-    {
-        "id": "4243815",
-        "score": 1,
-        "fields": {
-            "title": "Beni: Why is trust proving so hard to rebuild? Community perceptions, rumours and expectations",
-            "body": "**Summary**\n\nIn Beni, Ebola is widely known and perceived as a serious threat. Yet the response is struggling to win people over. Our survey of 283 people in 28 neighbourhoods, conducted from 19 to 24 November 2026, shows as much. It covers the four communes where the RESET consortium (Responsive Stabilisation Through Transition), led by Mercy Corps, supports the Ebola response through its Rapid Response Fund (RRF). The main finding: the challenge lies as much in a deficit of trust as in specific knowledge gaps. Almost all respondents (98.5%) say they know about the disease, and 78% regard it as a high or very high threat. Gaps nonetheless remain: only 37% cite safe and dignified burial (SDB) as a means of prevention, and only 4% mention the alert mechanism when a relative shows symptoms. In three of the four communes, respondents more often perceive a deterioration than an improvement in knowledge and practices. The response is judged harshly: 57% consider it poor or very poor, and only 16% believe the community is involved in it. This reflects very limited buy-in, however, rather than rejection. Trust goes first to community and religious leaders, ahead of health workers and the authorities; in Beu, trust remains low across the board. More than one respondent in two (54%) had heard a rumour in the month preceding the survey. Denial, suspicion of profiteering and fear of Ebola treatment centres (ETCs) predominate. Some of the narratives about ETCs are rooted in concrete grievances: lack of food and water, no news of patients, and confirmed and suspected cases being mixed together. Respondents say rumours may lead people to refuse or delay care (86%) and not to report suspected cases (73%). The epidemic is also weakening social ties in Mulekera and Ruwenzori, mainly through fear of contamination; Beu and Bungulu remain broadly stable. Most participants consider psychosocial support useful, but few people know about it: only 25 of the 283 respondents took part. In all four communes, the foremost expectation is to be better informed, yet 23% of respondents had received no recent awareness-raising message. In our assessment, five factors are holding back the restoration of trust: a sense of being kept at arm\u2019s length, a lack of transparency in patient care, a response driven mainly by institutions, messages poorly matched to people\u2019s expectations, and fear.\n\n- We draw four priorities from this:\n- Make patient care more transparent and improve its conditions;\n- Genuinely involve communities and the leaders they trust;\n- Improve information, respond swiftly to rumours and publicise the alert mechanism;\n- Protect social ties and tailor the response to each commune.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1929",
-                    "id": 1929,
-                    "name": "Mercy Corps",
-                    "shortname": "Mercy Corps",
-                    "longname": "Mercy Corps",
-                    "homepage": "https://www.mercycorps.org/",
-                    "type": {
-                        "id": 274,
-                        "name": "Non-governmental Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243815",
-            "date": {
-                "original": "2026-12-21T00:00:00+00:00",
-                "changed": "2026-12-22T00:10:56+00:00",
-                "created": "2026-12-21T13:20:05+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243815"
-    },
-    {
-        "id": "4243813",
-        "score": 1,
-        "fields": {
-            "title": "Beni : pourquoi la confiance peine \u00e0 \u00eatre restaur\u00e9e ? Perceptions, rumeurs et attentes des communaut\u00e9s",
-            "body": "**R\u00e9sum\u00e9**\n\n\u00c0 Beni, Ebola est largement connu et per\u00e7u comme une menace s\u00e9rieuse. La riposte peine pourtant \u00e0 convaincre. Notre enqu\u00eate aupr\u00e8s de 283 personnes dans 28 quartiers, men\u00e9e du 19 au 24 novembre 2026, le montre. Elle couvre les quatre communes o\u00f9 le consortium RESET (Responsive Stabilisation Through Transition), dirig\u00e9 par Mercy Corps, appuie la r\u00e9ponse \u00e0 Ebola par son Fonds de r\u00e9ponse rapide (Rapid Response Fund, RRF). Principal enseignement : \\*\\*le d\u00e9fi tient autant \u00e0 un d\u00e9ficit de confiance qu\u2019\u00e0 des lacunes cibl\u00e9es de connaissances.\\*\\*La quasi-totalit\u00e9 des r\u00e9pondants (98,5 %) d\u00e9clare conna\u00eetre la maladie, et 78 % y voient une menace \u00e9lev\u00e9e ou tr\u00e8s \u00e9lev\u00e9e. Des lacunes persistent n\u00e9anmoins : 37 % seulement citent l\u2019enterrement digne et s\u00e9curis\u00e9 (EDS) parmi les moyens de pr\u00e9vention, et 4 % le m\u00e9canisme d\u2019alerte face aux sympt\u00f4mes d\u2019un proche. Dans trois communes sur quatre, les r\u00e9pondants per\u00e7oivent plus souvent un recul qu\u2019un progr\u00e8s des connaissances et des pratiques. L\u2019appr\u00e9ciation de la riposte est s\u00e9v\u00e8re : 57 % la jugent mauvaise ou tr\u00e8s mauvaise, et 16 % seulement estiment que la communaut\u00e9 y est impliqu\u00e9e. Il s\u2019agit toutefois d\u2019une adh\u00e9sion tr\u00e8s limit\u00e9e plut\u00f4t que d\u2019un rejet. La confiance va d\u2019abord aux leaders communautaires et religieux, devant les agents de sant\u00e9 et les autorit\u00e9s ; \u00e0 Beu, elle reste faible envers tous. Plus d\u2019un r\u00e9pondant sur deux (54 %) a entendu une rumeur dans le mois pr\u00e9c\u00e9dant l\u2019enqu\u00eate. Le d\u00e9ni, le soup\u00e7on d\u2019enrichissement et la peur des centres de traitement Ebola (CTE) dominent. Une partie des r\u00e9cits sur les CTE s\u2019appuie sur des griefs concrets : manque de nourriture et d\u2019eau, absence de nouvelles des patients, m\u00e9lange des cas confirm\u00e9s et suspects. Selon les r\u00e9pondants, les rumeurs peuvent amener \u00e0 refuser ou retarder les soins (86 %) et \u00e0 ne pas signaler un cas suspect (73 %). L\u2019\u00e9pid\u00e9mie fragilise aussi les liens sociaux \u00e0 Mulekera et \u00e0 Ruwenzori, surtout par peur de la contagion ; Beu et Bungulu restent globalement stables. Jug\u00e9 utile par la plupart des participants, le soutien psychosocial reste peu connu : seuls 25 des 283 r\u00e9pondants y ont pris part. Partout, la premi\u00e8re attente est d\u2019\u00eatre mieux inform\u00e9, alors que 23 % des r\u00e9pondants n\u2019ont re\u00e7u aucun message de sensibilisation r\u00e9cent. Selon notre lecture, cinq facteurs freinent le retour de la confiance : sentiment d\u2019\u00eatre tenu \u00e0 l\u2019\u00e9cart, manque de transparence dans la prise en charge, riposte port\u00e9e surtout par les institutions, messages peu adapt\u00e9s aux attentes et peur. Nous en tirons quatre priorit\u00e9s :\n\n- Rendre la prise en charge plus transparente et en am\u00e9liorer les conditions ;\n- Associer r\u00e9ellement les communaut\u00e9s et les leaders en qui elles ont confiance ;\n- Mieux informer, r\u00e9pondre vite aux rumeurs et faire conna\u00eetre le m\u00e9canisme d\u2019alerte ;\n- Prot\u00e9ger les liens sociaux et adapter l\u2019action \u00e0 chaque commune.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1929",
-                    "id": 1929,
-                    "name": "Mercy Corps",
-                    "shortname": "Mercy Corps",
-                    "longname": "Mercy Corps",
-                    "homepage": "https://www.mercycorps.org/",
-                    "type": {
-                        "id": 274,
-                        "name": "Non-governmental Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243813",
-            "date": {
-                "original": "2026-12-21T00:00:00+00:00",
-                "changed": "2026-12-22T00:11:28+00:00",
-                "created": "2026-12-21T13:16:49+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243813"
-    },
-    {
-        "id": "4243690",
-        "score": 1,
-        "fields": {
-            "title": "End-of-year mobility in the health zones affected by Ebola: What the last two end-of-year periods show, as a guide for this year - Based on privacy-secure analysis of mobile operator data from Vodacom Congo (DRC) (December 2026)",
-            "body": "**Key messages**\n\nThis brief shows how the mobility of mobile phone subscribers changed over the last two end-ofyear periods (2024-25 and 2025-26) in the 71 health zones with confirmed or suspected cases of the 2026 Ebola (Bundibugyo) outbreak reported by 14 December 2026 (the affected health zones), and how they are linked with Kinshasa and other large cities. The data are from one mobile operator, Vodacom Congo. The main measure is the share of a health zone\u2019s subscribers who are away on a given day: not seen that day in their usual health zone, where they were seen on most days of November. It is compared with four ordinary periods of 2025 without a holiday. **Both endof-year periods are from before the outbreak: this year may be different (message 6).**\n\n1. A small increase in travel overall. From 23 December to 4 January, about 10.5% of the subscribers of the affected health zones are away from their usual health zone on a given day, against 9.4% in ordinary periods: an increase of 11% in 2024-25 and 13% in 2025-26.\n2. The increase is largest in ten health zones (Figure 1, Table 1). In 10 of the 71 affected health zones, the share of subscribers away is 14% to 67% higher than in ordinary periods (an increase of 3 to 9 percentage points). Mandima, one of the ten health zones with the most confirmed cases, shows the largest change: from 13.6% to 22.7% of subscribers (an increase of 67%). Seventeen other health zones show a smaller increase. In the main towns (Bunia, Beni, Butembo, Goma, Kisangani, Isiro and Mambasa), the share of subscribers away does not increase.\n3. The increase lasts two to three weeks and consists of short absences (Figures 2 and 3). The increase in travel starts around 20 December, is highest on 28 December and is over in the first week of January. The overall increase in travel is composed of absences ranging from a few days to under three weeks; absences of three weeks or more are no more frequent than usual.\n4. The subscribers who leave their health zone go to nearby towns, where visitors become more numerous (Figure 1). They go mainly to Beni, Butembo, Bunia, Kisangani, Isiro and Mambasa. In Beni, the proportion of visitors in the city (see Annex A) goes from 10.5% of the subscribers present in ordinary periods to 11.8\u201313.9% at the end of the year (an increase of 12% to 33%). The subscribers of Mandima spend almost twice as much time in Beni as in ordinary periods.\n5. Between Kinshasa and the affected health zones, travel is limited and barely changes (section 6). Travel to Kinshasa: at the end of the year, about 0.17% of the subscribers of the affected health zones are there on a given day (0.15% to 0.23% in ordinary periods). Travel from Kinshasa: at the end of 2025-26, 0.20% of its subscribers made a trip to an affected health zone over four weeks, mainly to Kisangani (0.17\u20130.18% in ordinary periods); of those seen in Kinshasa on a given day, 0.05% had been in an affected health zone in the previous 21 days (0.03% to 0.05% in ordinary periods). Both were higher in 2024-25 (0.27% and 0.10%), before travel with Goma stopped.\n6. The largest changes followed violence, not the end-of-year period (section 5). Around Alimbongo in December 2024, and in Bambu, Drodro, Nizi and Mongbwalu in December 2025, the share of subscribers away was 4 to 15 percentage points above ordinary periods. They started on other dates and lasted for weeks. These five health zones are included in the overall result, but are not among the ten, because they show a large increase in one year only. Without them, the overall increase is 10% in 2024-25 and 8% in 2025-26. This year may differ: violence was reported around Djugu and Mambasa in November, and the outbreak and the response may change travel.\n7. Mobility alone does not translate directly into risk (section 7). A health zone that sends or receives more subscribers is not for this reason alone at higher risk: these results need to be combined with case data and local knowledge. Cross-border movements are not observed.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/35926",
-                    "id": 35926,
-                    "name": "Flowminder Foundation",
-                    "shortname": "Flowminder Foundation",
-                    "longname": "Flowminder Foundation",
-                    "homepage": "http://www.flowminder.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243690",
-            "date": {
-                "original": "2026-12-18T00:00:00+00:00",
-                "changed": "2026-12-21T05:18:04+00:00",
-                "created": "2026-12-21T03:00:35+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243690"
     }
 ]
