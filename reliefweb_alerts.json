@@ -1,10 +1,94 @@
 [
     {
+        "id": "4244414",
+        "score": 1,
+        "fields": {
+            "title": "RD Congo : Situation humanitaire dans la province d'Ituri \u2013 rapport de situation #12, 24 d\u00e9cembre 2026",
+            "body": "**FAITS SAILLANTS**  \n\u2022 Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au d\u00e9placement, exacerbe les besoins humanitaires et restreint l\u2019acc\u00e8s humanitaire ;  \n\u2022 Les affrontements arm\u00e9s autour du site de d\u00e9plac\u00e9s de Plaine Savo, dans le territoire de Djugu, exposent pr\u00e8s de 70 000 personnes d\u00e9plac\u00e9es \u00e0 de graves risques de protection ;  \n\u2022 Les attaques arm\u00e9es dans le territoire de Mambasa auraient fait au moins 93 morts parmi les civils et d\u00e9plac\u00e9 plus de 15 900 personnes, aggravant les besoins humanitaires dans un contexte d\u2019\u00e9pid\u00e9mie d\u2019Ebola.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244414",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T16:44:29+00:00",
+                "created": "2026-12-24T16:44:17+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244414"
+    },
+    {
+        "id": "4244413",
+        "score": 1,
+        "fields": {
+            "title": "RD Congo : Situation humanitaire dans la province du Sud-Kivu \u2013 rapport de situation #12, 24 d\u00e9cembre 2026",
+            "body": "**FAITS SAILLANTS**  \n\u2022 Les affrontements arm\u00e9s ont provoqu\u00e9 le d\u00e9placement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu, Uvira, Fizi et Kabare, accentuant les besoins en protection, abris, alimentation et services essentiels ;  \n\u2022 Plusieurs structures de sant\u00e9 ont \u00e9t\u00e9 pill\u00e9es dans le territoire de Kalehe, et le chol\u00e9ra progresse, avec 2 807 cas en novembre contre 2 647 en octobre ;  \n\u2022 Les aides alimentaires et mon\u00e9taires ont permis d\u2019atteindre plus de 300 000 personnes dans les territoires de Kalehe, Walungu, Uvira et Fizi. Toutefois, l\u2019ampleur des besoins continue de d\u00e9passer les ressources disponibles.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244413",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T16:44:56+00:00",
+                "created": "2026-12-24T16:41:33+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244413"
+    },
+    {
         "id": "4244391",
         "score": 1,
         "fields": {
             "title": "R\u00e9publique d\u00e9mocratique du Congo - Nord-Kivu : Aper\u00e7u des mouvements de populations au 31 octobre 2026",
-            "body": "Depuis janvier 2026, plus de 619 000 personnes ont \u00e9t\u00e9 forc\u00e9es de se d\u00e9placer dans la province du Nord-Kivu, portant le total \u00e0 pr\u00e8s de 1,2 million de personnes d\u00e9plac\u00e9es internes (PDI).  \nPlus de 81 % des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s. Par ailleurs, 56 % des PDI sont h\u00e9berg\u00e9es dans les territoires de Masisi (474 714) et de Beni (188 967).",
+            "body": "Depuis janvier 2026, plus de 619 000 personnes ont \u00e9t\u00e9 forc\u00e9es de se d\u00e9placer dans la province du Nord-Kivu, portant le total \u00e0 pr\u00e8s de 1,2 million de personnes d\u00e9plac\u00e9es internes (PDI).  \n Plus de 81 % des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s. Par ailleurs, 56 % des PDI sont h\u00e9berg\u00e9es dans les territoires de Masisi (474 714) et de Beni (188 967).",
             "primary_country": {
                 "href": "https://api.reliefweb.int/v2/countries/75",
                 "id": 75,
@@ -35,7 +119,7 @@
             "url": "https://reliefweb.int/node/4244391",
             "date": {
                 "original": "2026-12-24T00:00:00+00:00",
-                "changed": "2026-12-24T12:26:23+00:00",
+                "changed": "2026-12-24T13:31:31+00:00",
                 "created": "2026-12-24T12:26:08+00:00"
             }
         },
@@ -702,7 +786,7 @@
             "url": "https://reliefweb.int/node/4244334",
             "date": {
                 "original": "2026-12-23T00:00:00+00:00",
-                "changed": "2026-12-24T04:40:35+00:00",
+                "changed": "2026-12-24T15:09:01+00:00",
                 "created": "2026-12-24T02:10:59+00:00"
             }
         },
@@ -1587,85 +1671,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4244036"
-    },
-    {
-        "id": "4244035",
-        "score": 1,
-        "fields": {
-            "title": "UNHCR Chad I CORE Sudan Emergency Situation (21 December 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244035",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T13:56:25+00:00",
-                "created": "2026-12-22T12:03:28+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244035"
-    },
-    {
-        "id": "4244034",
-        "score": 1,
-        "fields": {
-            "title": "UNHCR Tchad I CORE Situation d'urgence des R\u00e9fugi\u00e9s Soudanais (21 d\u00e9c. 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244034",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T13:54:40+00:00",
-                "created": "2026-12-22T12:03:18+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244034"
     }
 ]
