@@ -1,5 +1,593 @@
 [
     {
+        "id": "4244391",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo - Nord-Kivu : Aper\u00e7u des mouvements de populations au 31 octobre 2026",
+            "body": "Depuis janvier 2026, plus de 619 000 personnes ont \u00e9t\u00e9 forc\u00e9es de se d\u00e9placer dans la province du Nord-Kivu, portant le total \u00e0 pr\u00e8s de 1,2 million de personnes d\u00e9plac\u00e9es internes (PDI).  \nPlus de 81 % des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s. Par ailleurs, 56 % des PDI sont h\u00e9berg\u00e9es dans les territoires de Masisi (474 714) et de Beni (188 967).",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244391",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T12:26:23+00:00",
+                "created": "2026-12-24T12:26:08+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244391"
+    },
+    {
+        "id": "4244395",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo - Ituri : Aper\u00e7u des mouvements de populations au 31 octobre 2026",
+            "body": "Depuis le d\u00e9but de l'ann\u00e9e 2026, pr\u00e8s de 166 000 personnes se sont nouvellement d\u00e9plac\u00e9es en lturi, portant le total \u00e0 pr\u00e8s de 1,01 million de personnes d\u00e9plac\u00e9es.  \n Les femmes repr\u00e9sentent 51 % de la population d\u00e9plac\u00e9e dans la province. Pr\u00e8s de 46% des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s.  \n Depuis janvier 2025, pr\u00e8s de 640 000 personnes sont retourn\u00e9es, dont 60% dans le territoire d'lrumu.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244395",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:26:36+00:00",
+                "created": "2026-12-24T12:24:24+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244395"
+    },
+    {
+        "id": "4244390",
+        "score": 1,
+        "fields": {
+            "title": "Central African Republic: Overview of incidents affecting humanitarian workers (January - Novembre 2026)",
+            "body": "Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15 incidents were reported, compared to 12 in October, representing a 25 per cent increase.  \n Seven of the incidents recorded in November were criminal in nature (five thefts and two armed robberies). For the second time in just two months, a humanitarian worker was killed by armed individuals. The remaining incidents involved various forms of violence, including threats and searches of humanitarian personnel during the implementation of activities.  \n The Birao Sub-Prefecture remained the most affected, with seven incidents, followed by the sub-prefectures of Am-Dafock, Bangui, Batangafo, Bocaranga, Diema, D\u00e9koa, Ouandja Kotto, and Markounda, each reporting one incident. International NGOs were the most affected, with eight incidents, followed by national NGOs with six incidents, and United Nations agencies with one incident.  \n Since January 2026, Vakaga Prefecture has remained the most affected, with 32 recorded incidents, followed by Bangui (22 incidents) and Haut-Mbomou (18 incidents).",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244390",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:24:18+00:00",
+                "created": "2026-12-24T12:18:54+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244390"
+    },
+    {
+        "id": "4244389",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo - Sud-Kivu et Maniema : Aper\u00e7u des mouvements de populations au 31 octobre 2026",
+            "body": "Depuis janvier, plus de 781 000 personnes se sont nouvellement d\u00e9plac\u00e9es dans le Sud-Kivu et le Maniema, portant le total \u00e0 environ 1,22 million de PDI.  \n Environ 95 % des d\u00e9placements de l\u2019ann\u00e9e sont dus aux attaques et affrontements arm\u00e9s. Par ailleurs, le territoire de  \n Walungu a enregistr\u00e9 le plus grand nombre (209 000) de personnes retourn\u00e9es depuis janvier.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244389",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:22:28+00:00",
+                "created": "2026-12-24T12:18:08+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244389"
+    },
+    {
+        "id": "4244388",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique centrafricaine : Aper\u00e7u des incidents ayant affect\u00e9 les travailleurs humanitaires (janvier - novembre 2026)",
+            "body": "Depuis janvier 2026, 111 incidents ont affect\u00e9 les travailleurs humanitaires en R\u00e9publique centrafricaine. En novembre, 15 incidents ont \u00e9t\u00e9 enregistr\u00e9s, contre 12 en octobre, soit une hausse de 25 %.  \n Sept des incidents enregistr\u00e9s en novembre \u00e9taient de nature criminelle (cinq vols et deux braquages). Pour la deuxi\u00e8me fois en seulement deux mois, un acteur humanitaire a \u00e9t\u00e9 tu\u00e9 par des individus arm\u00e9s lors d\u2019un d\u00e9placement. Les sept autres incidents de novembre \u00e9taient li\u00e9s \u00e0 des violences, notamment des menaces et fouilles visant les acteurs humanitaires lors de la mise en oeuvre des activit\u00e9s.  \n La sous-pr\u00e9fecture de Birao reste la plus affect\u00e9e avec sept incidents, suivi des sous-pr\u00e9fectures d\u2019Am-Dafock, Bangui, Batangafo, Bocaranga, Djemah, D\u00e9koa, Oundja Kotto et Markounda, avec un incident chacune. Les ONG internationales ont \u00e9t\u00e9 les plus affect\u00e9es, avec huit incidents, suivies des ONG nationales avec six incidents, et les agences des Nations Unies avec un incident.  \n Depuis janvier 2026, la pr\u00e9fecture de la Vakaga demeure la plus affect\u00e9e avec 32 incidents enregistr\u00e9s, suivi de Bangui (22 incidents) et du Haut-Mbomou (18 incidents).",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244388",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:21:28+00:00",
+                "created": "2026-12-24T12:16:08+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244388"
+    },
+    {
+        "id": "4244387",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo - Tanganyika : Aper\u00e7u des mouvements de populations au 31 octobre 2026",
+            "body": "Entre janvier et octobre 2026, la province du Tanganyika a enregistr\u00e9 plus de 31 000 nouveaux d\u00e9plac\u00e9s, pour un total d\u2019environ 236 000 personnes d\u00e9plac\u00e9es.  \n Les femmes repr\u00e9sentent pr\u00e8s de 52 % des d\u00e9plac\u00e9s. 26 % des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s, 22 % aux conflits fonciers et 20 % aux catastrophes naturelles ; les sites de d\u00e9plac\u00e9s (30 %) rel\u00e8vent de causes mixtes.  \n Pr\u00e8s de 43 000 personnes sont retourn\u00e9es dans leurs villages d\u2019origine, principalement dans les zones de sant\u00e9 de Kiambi, Nyunzu et Nyemba.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244387",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:20:34+00:00",
+                "created": "2026-12-24T12:13:28+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244387"
+    },
+    {
+        "id": "4244386",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo - Aper\u00e7u des mouvements de populations au 31 octobre 2026",
+            "body": "La RDC fait face \u00e0 une crise humanitaire persistante, avec une dynamique de d\u00e9placements largement li\u00e9e aux violences arm\u00e9es. Depuis janvier 2026, plus de 1,8 million de personnes se sont nouvellement d\u00e9plac\u00e9es, portant le total \u00e0 environ 5,2 millions de PDI. Environ 51 % des d\u00e9placements sont dus aux attaques et affrontements arm\u00e9s, tandis que 83 % des d\u00e9placements de l\u2019ann\u00e9e ont eu lieu dans le Sud-Kivu (40 %), le Nord-Kivu (34 %) et l\u2019Ituri (9 %).\n\nPar ailleurs, 95 % des retours de 2026 ont \u00e9t\u00e9 enregistr\u00e9s dans le Sud-Kivu (37 %), le Nord-Kivu (29 %) et l\u2019Ituri (29 %).",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244386",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T13:20:06+00:00",
+                "created": "2026-12-24T12:07:47+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244386"
+    },
+    {
+        "id": "4244382",
+        "score": 1,
+        "fields": {
+            "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
+            "body": "**CONTEXT**\n\nBetween January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47 subprefectures of the Central African Republic, transferring US$12.4 million.\n\nThis represents 41.7 per cent of the 1.3 million people targeted under the 2026 Humanitarian Needs and Response Plan (HNRP). Compared with the same period in 2025, the number of people assisted more than doubled, from 265,800 to 542,000, while the amount transferred increased by 41 per cent, from $8.8 million to $12.4 million. Geographic coverage expanded from 34 to 47 subprefectures. Food security remained the main sector of assistance, reaching 490,600 people, compared with 138,000 in 2025.\n\nCash transfers remained the most widely used modality, reaching 428,000 people, followed by vouchers (113,700 people). Electronic transfers reached 49 people, down from 3,500 in 2025. Multipurpose cash assistance reached 28,800 people, compared with 26,100 in 2025. The expansion of CVA is consistent with the Humanitarian Country Team's efforts to increase the use of cash assistance. However, reported figures may include some double counting, as people may receive assistance from multiple organizations or activities.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244382",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T12:02:09+00:00",
+                "created": "2026-12-24T10:51:57+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244382"
+    },
+    {
+        "id": "4244381",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique Centrafricaine: Assistance en esp\u00e8ces et bons d\u2019achat (CVA): 1er janvier - 30 septembre 2026",
+            "body": "**CONTEXTE**\n\nDe janvier \u00e0 septembre 2026, 21 partenaires ont fourni une assistance en esp\u00e8ces et en bons d\u2019achat \u00e0 542 000 personnes dans 47 sous-pr\u00e9fectures de la R\u00e9publique centrafricaine, pour un montant total de 12,4 millions de dollars. Ce nombre repr\u00e9sente 41,7 % des 1,3 million de personnes cibl\u00e9es par le Plan de r\u00e9ponse aux besoins humanitaires (HNRP) 2026.\n\nPar rapport \u00e0 la m\u00eame p\u00e9riode en 2025, le nombre de personnes assist\u00e9es a augment\u00e9 de 104 %, les montants transf\u00e9r\u00e9s de 41 % et la couverture g\u00e9ographique est pass\u00e9e de 34 \u00e0 47 sous-pr\u00e9fectures. La s\u00e9curit\u00e9 alimentaire reste le principal secteur d\u2019intervention, avec 490 600 personnes assist\u00e9es. Les transferts en esp\u00e8ces constituent la principale modalit\u00e9 d\u2019assistance, avec 428 000 personnes assist\u00e9es, suivis des bons d\u2019achat (113 700 personnes).\n\nLes transferts \u00e9lectroniques ont b\u00e9n\u00e9fici\u00e9 \u00e0 49 personnes. Les transferts en esp\u00e8ces \u00e0 usages multiples (TEUM) ont atteint 28 800 personnes, soit une augmentation de 10 % par rapport \u00e0 2025. La Banque mondiale, la Banque africaine de d\u00e9veloppement et le Fonds humanitaire figurent parmi les bailleurs de fonds contribuant \u00e0 cette assistance. L\u2019augmentation du nombre de personnes assist\u00e9es et de la couverture g\u00e9ographique s\u2019inscrit dans les orientations de l\u2019\u00c9quipe humanitaire pays visant \u00e0 renforcer le recours aux transferts mon\u00e9taires.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244381",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T12:01:09+00:00",
+                "created": "2026-12-24T10:48:15+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244381"
+    },
+    {
+        "id": "4244379",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique Centrafricaine : Tableau de bord humanitaire - R\u00e9ponse Intersectorielle (janvier - septembre 2026)",
+            "body": "**SITUATION HUMANITAIRE**\n\nEntre janvier et septembre 2026, la r\u00e9ponse humanitaire en R\u00e9publique centrafricaine a permis d' assister 528 000 personnes ce qui repr\u00e9sente une baisse de 27% compar\u00e9e aux 726 000 assist\u00e9es durant la m\u00eame p\u00e9riode en 2025, dans un contexte de r\u00e9duction de la population cibl\u00e9e. Sur les 1,3 million de personnes cibl\u00e9es, 528 000 (42 %) ont re\u00e7u une assistance dans au moins un secteur, contre 480 300 (38 %) \u00e0 fin ao\u00fbt 2026. Toutefois, seules 249 400 personnes (20 %) ont b\u00e9n\u00e9fici\u00e9 d'une couverture multisectorielle dans au moins la moiti\u00e9 des secteurs pertinents. Parmi les 932 100 personnes prioris\u00e9es, 478 400 (51%) ont \u00e9t\u00e9 assist\u00e9es, mais seulement 222 200 (24 %) ont b\u00e9n\u00e9fici\u00e9 d'une couverture multisectorielle.  \n Le taux de financement du Plan de r\u00e9ponse aux besoins humanitaires (HNRP) au 7 octobre 2026 est de 46% alors qu'il \u00e9tait \u00e0 24% au 15 octobre 2025 soit une am\u00e9lioration de 22,6% sans n\u00e9cessairement que cela se traduise a une augmentation du nombre de personnes assist\u00e9es pour diverses raisons (co\u00fbts \u00e9lev\u00e9s de la r\u00e9ponse, impact de la saison des pluies sur l' accessibilt\u00e9 des zones recul\u00e9es, etc.). Toutefois, cette am\u00e9lioration du financement ne s'est pas traduite par une augmentation du nombre de personnes assist\u00e9es. Au 10 novembre 2026, 148,6 millions de dollars avaient \u00e9t\u00e9 mobilis\u00e9s sur les 264,1 millions requis (56,3 %). Les d\u00e9ficits demeurent particuli\u00e8rement importants dans la s\u00e9curit\u00e9 alimentaire (11 %), la nutrition (8,8 %), la protection de l'enfance (13 %) et les transferts mon\u00e9taires (1,2 %).  \n Ces d\u00e9ficits de financement entravent la capacit\u00e9 des partenaires \u00e0 assurer une r\u00e9ponse humanitaire de qualit\u00e9 et une couverture multisectorielle ad\u00e9quate, laissant une proportion importante des personnes cibl\u00e9es sans assistance suffisamment diversifi\u00e9e pour r\u00e9pondre \u00e0 leurs besoins essentiels.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244379",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T11:59:30+00:00",
+                "created": "2026-12-24T10:26:38+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244379"
+    },
+    {
+        "id": "4244373",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique Centrafricaine - Tableau de bord humanitaire : M\u00e9canisme collectif de retour (AAP)",
+            "body": "De janvier \u00e0 septembre 2026, les partenaires humanitaires ont poursuivi le renforcement de la redevabilit\u00e9 envers les populations affect\u00e9es (AAP) \u00e0 travers la sensibilisation et les consultations communautaires, le d\u00e9ploiement de m\u00e9canismes de feedback et de plaintes, ainsi que le renforcement des capacit\u00e9s des acteurs humanitaires et des comit\u00e9s locaux de feedback. Les donn\u00e9es recueillies aupr\u00e8s des communaut\u00e9s ont \u00e9galement aliment\u00e9 les processus de coordination et de prise de d\u00e9cision humanitaire.\n\nAu total, 371 971 personnes, dont 125 929 femmes, 111 123 hommes et 134 919 enfants, ont \u00e9t\u00e9 sensibilis\u00e9es ou consult\u00e9es sur les interventions humanitaires et les priorit\u00e9s communautaires. Par ailleurs, 15 204 personnes issues de 13 029 m\u00e9nages, dans 35 sous-pr\u00e9fectures, ont particip\u00e9 aux consultations du MSNA et aux consultations communautaires visant \u00e0 orienter la programmation humanitaire. Les capacit\u00e9s de plus de 4 000 acteurs humanitaire, acteurs locaux et membres de comit\u00e9s locaux de plainte ont \u00e9t\u00e9 renforc\u00e9es en mati\u00e8re d'AAP, tandis que 212 m\u00e9canismes de feedback et de plaintes sont rest\u00e9s op\u00e9rationnels \u00e0 travers le pays. Les donn\u00e9es AAP ont \u00e9galement fait l'objet de 18 pr\u00e9sentations analytiques au sein des structures de coordination humanitaire.\n\nMalgr\u00e9 ces avanc\u00e9es en mati\u00e8re de participation communautaire et de couverture des m\u00e9canismes de feedback, la r\u00e9ponse aux plaintes et la fermeture de la boucle de r\u00e9troaction restent des d\u00e9fis majeurs. Sur les 23 161 plaintes et retours d'information enregistr\u00e9s durant le troisi\u00e8me trimestre (juillet \u00e0 septembre 2026), seules 1 591 r\u00e9ponses ont \u00e9t\u00e9 apport\u00e9es aux communaut\u00e9s, soit un taux de r\u00e9ponse de 6,9 %. L'am\u00e9lioration du traitement des retours, du r\u00e9f\u00e9rencement des plaintes et de la communication des r\u00e9ponses aux communaut\u00e9s demeure donc essentielle pour renforcer l'efficacit\u00e9 et la cr\u00e9dibilit\u00e9 des engagements collectifs en mati\u00e8re d'AAP.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244373",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T10:13:25+00:00",
+                "created": "2026-12-24T09:43:27+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244373"
+    },
+    {
+        "id": "4244372",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique centrafricaine : Rapport de situation N\u00b0 99 au 22 d\u00e9cembre 2026",
+            "body": "**FAITS SAILLANTS**\n\n- Enregistrement d\u2019une centaine de demandeurs d'asile sud-soudanais \u00e0 Obo\n- Deux sites d'isolement Ebola rendus op\u00e9rationnels \u00e0 Bema et \u00e0 Ouango, et 19 agents de sant\u00e9 sensibilis\u00e9s \u00e0 la maladie\n- Distribution de kits scolaires \u00e0 4 625 \u00e9l\u00e8ves et de kits de dignit\u00e9 \u00e0 136 filles, \u00e0 Bozoum et \u00e0 Paoua\n\n**CONTEXTE G\u00c9N\u00c9RAL**\n\nPr\u00e9fecture du Haut-Mbomou \u2013 Sud-Est\n\n- Le 16 novembre, fuyant des attaques de groupes arm\u00e9s dans des villages sud-soudanais proches de la fronti\u00e8re centrafricaine, des demandeurs d\u2019asile, principalement des femmes et des enfants, sont arriv\u00e9s \u00e0 Obo via Bambouti. Au 20 d\u00e9cembre, le Haut-Commissariat des Nations Unies pour les r\u00e9fugi\u00e9s (HCR) et son partenaire, la Commission nationale pour les r\u00e9fugi\u00e9s (CNR), ont enregistr\u00e9 plus de 35 m\u00e9nages, soit 100 personnes. Les arriv\u00e9es \u00e0 Obo se poursuivent par petits groupes et sont enregistr\u00e9es progressivement. Une \u00e9valuation rapide men\u00e9e le 1er d\u00e9cembre par l'ONG ALIMA \u00e0 Bambouti avait mis en \u00e9vidence des besoins urgents en sant\u00e9, en protection et en eau, hygi\u00e8ne et assainissement, ainsi que des risques de violences bas\u00e9es sur le genre. Le HCR pr\u00e9voit de distribuer des articles m\u00e9nagers essentiels aux demandeurs d'asile.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244372",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T10:08:46+00:00",
+                "created": "2026-12-24T09:38:03+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244372"
+    },
+    {
+        "id": "4244371",
+        "score": 1,
+        "fields": {
+            "title": "Central African Republic: Situation Report No. 99, as of 22 December 2026",
+            "body": "## HIGHLIGHTS\n\n- Registration of around 100 South Sudanese asylum-seekers in Obo.\n- Two Ebola isolation facilities made operational in Bema and Ouango, and 19 health workers briefed on Ebola.\n- Distribution of school kits to 4,625 students and dignity kits to 136 girls in Bozoum and Paoua.\n\nGENERAL CONTEXT\n\nHaut-Mbomou Prefecture \u2013 South-East\n\n- On 16 November, asylum-seekers, mainly women and children, arrived in Obo via Bambouti after fleeing attacks by armed groups in South Sudanese villages near the border with the Central African Republic. As of 20 December, the United Nations High Commissioner for Refugees (UNHCR) and its partner, the National Commission for Refugees (CNR), had registered more than 35 households, comprising 100 people. Asylum-seekers continue to arrive in Obo in small groups and are being progressively registered. A rapid assessment conducted by the NGO ALIMA in Bambouti on 1 December identified urgent needs for health care, protection, and water, sanitation and hygiene (WASH), as well as risks of gender-based violence (GBV). UNHCR plans to distribute essential household items to the asylum-seekers.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244371",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T10:02:09+00:00",
+                "created": "2026-12-24T09:36:05+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244371"
+    },
+    {
+        "id": "4244364",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique Centrafricaine : Besoins humanitaires et plan de r\u00e9ponse - Cycle de programme humanitaire 2027 (Publi\u00e9 en d\u00e9cembre 2026)",
+            "body": "La R\u00e9publique centrafricaine aborde l\u2019ann\u00e9e 2027 dans un contexte humanitaire en \u00e9volution, marqu\u00e9 par une am\u00e9lioration relative de la situation s\u00e9curitaire dans certaines r\u00e9gions. Ces avanc\u00e9es restent toutefois fragiles et in\u00e9gales selon les r\u00e9gions. Ces progr\u00e8s t\u00e9moignent des efforts conjugu\u00e9s du gouvernement, des communaut\u00e9s et de leurs partenaires. Toutefois, dans plusieurs localit\u00e9s, l\u2019ins\u00e9curit\u00e9 persiste, des d\u00e9placements de population continuent d\u2019\u00eatre enregistr\u00e9s, les chocs climatiques et la fragilit\u00e9 des services essentiels continuent d\u2019exposer de nombreuses communaut\u00e9s \u00e0 des vuln\u00e9rabilit\u00e9s profondes.\n\nEn 2027, environ 1,9 million de personnes auront besoin d\u2019assistance humanitaire, soit une diminution de 17 % par rapport \u00e0 2026. Dans un contexte de ressources limit\u00e9es, le Plan de r\u00e9ponse humanitaire (HNRP) pr\u00e9voit d\u2019assister 1,2 million de personnes, dont plus de 538 000 personnes identifi\u00e9es dans le cadre de l\u2019exercice de priorisation, pour un financement requis de 277,6 millions de dollars. Cette approche, qui s\u2019inscrit dans la r\u00e9initialisation humanitaire (Humanitarian Reset), vise \u00e0 concentrer les ressources sur les besoins les plus critiques, sans perdre de vue les autres populations vuln\u00e9rables.\n\nLa r\u00e9initialisation humanitaire engag\u00e9e en 2025, doit d\u00e9sormais se traduire par des changements concrets dans notre mani\u00e8re d\u2019agir. Il ne s\u2019agit pas simplement de faire moins avec moins de ressources, mais de mieux r\u00e9pondre aux besoins les plus urgents, de renforcer l\u2019efficacit\u00e9 de notre action collective et de placer les populations affect\u00e9es au centre de nos d\u00e9cisions. Notre ambition est de construire une r\u00e9ponse plus agile, plus localis\u00e9e et davantage ancr\u00e9e dans les r\u00e9alit\u00e9s du terrain, dans le respect des principes humanitaires.\n\nCette transformation exige de replacer les communaut\u00e9s au c\u0153ur des d\u00e9cisions. En 2027, nous continuerons \u00e0 renforcer les m\u00e9canismes collectifs de retour d\u2019information et surtout \u00e0 traduire les pr\u00e9occupations exprim\u00e9es en actions concr\u00e8tes. Le recours aux transferts mon\u00e9taires, lorsque les conditions le permettent, contribuera \u00e9galement \u00e0 renforcer le choix, la dignit\u00e9 et l\u2019autonomie des personnes affect\u00e9es.\n\nLa r\u00e9initialisation humanitaire implique \u00e9galement de rapprocher la coordination et la prise de d\u00e9cision au niveau le plus proche des populations affect\u00e9es, en renfor\u00e7ant la d\u00e9centralisation et la d\u00e9l\u00e9gation effective du pouvoir op\u00e9rationnel et si n\u00e9cessaire d\u00e9cisionnel aux \u00e9quipes sur le terrain. Cette \u00e9volution vise \u00e0 permettre des d\u00e9cisions plus rapides, adapt\u00e9es aux r\u00e9alit\u00e9s locales et fond\u00e9es sur les priorit\u00e9s exprim\u00e9es par les communaut\u00e9s. Elle doit s\u2019accompagner d\u2019un renforcement du leadership des organisations nationales et locales, notamment celles dirig\u00e9es par des femmes. La localisation doit ainsi s\u2019appuyer sur les avanc\u00e9es d\u00e9j\u00e0 r\u00e9alis\u00e9es en mati\u00e8re de participation des acteurs nationaux aux m\u00e9canismes de d\u00e9cision et d\u2019acc\u00e8s aux financements, tout en poursuivant les efforts visant \u00e0 renforcer leur r\u00f4le dans la d\u00e9finition des priorit\u00e9s, le partage des responsabilit\u00e9s et l\u2019acc\u00e8s \u00e9quitable aux ressources.\n\nPar ailleurs, la r\u00e9duction de notre capacit\u00e9 de r\u00e9ponse ne doit pas remettre en question notre responsabilit\u00e9 collective. De nombreuses personnes dans le besoin risquent de ne pas b\u00e9n\u00e9ficier de l\u2019assistance humanitaire. Cette r\u00e9alit\u00e9 exige un engagement renforc\u00e9 du Gouvernement et des acteurs du d\u00e9veloppement, afin de consolider les acquis humanitaires, de renforcer les services essentiels et de r\u00e9duire durablement les vuln\u00e9rabilit\u00e9s. Il est essentiel de veiller \u00e0 ce que la r\u00e9duction progressive de l\u2019assistance humanitaire ne laisse pas les populations les plus vuln\u00e9rables sans soutien, notamment dans les zones o\u00f9 les services publics et les capacit\u00e9s locales restent limit\u00e9s.\n\nNous appelons nos partenaires financiers \u00e0 maintenir leur engagement en faveur des populations les plus vuln\u00e9rables, \u00e0 travers des financements suffisants, flexibles et pr\u00e9visibles. Dans un contexte de ressources de plus en plus limit\u00e9es, la r\u00e9ussite de cette transformation d\u00e9pendra \u00e9galement de notre capacit\u00e9 collective \u00e0 \u00e9viter que les populations les plus fragiles soient laiss\u00e9es pour compte.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/54",
+                "id": 54,
+                "name": "Central African Republic",
+                "shortname": "CAR",
+                "iso3": "caf",
+                "location": {
+                    "lat": 6.57,
+                    "lon": 20.48
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244364",
+            "date": {
+                "original": "2026-12-24T00:00:00+00:00",
+                "changed": "2026-12-24T11:57:53+00:00",
+                "created": "2026-12-24T08:43:03+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244364"
+    },
+    {
         "id": "4244340",
         "score": 1,
         "fields": {
@@ -1079,559 +1667,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4244034"
-    },
-    {
-        "id": "4244024",
-        "score": 1,
-        "fields": {
-            "title": "Cameroon Operational Presence | 3W (Who does What Where) January to September 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244024",
-            "date": {
-                "original": "2026-09-30T00:00:00+00:00",
-                "changed": "2026-12-23T05:13:46+00:00",
-                "created": "2026-12-22T11:10:07+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244024"
-    },
-    {
-        "id": "4244018",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9sultats MSNA - Secteur Sant\u00e9 D\u00e9cembre 2026 | Cameroun",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244018",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T15:01:14+00:00",
-                "created": "2026-12-22T10:34:44+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244018"
-    },
-    {
-        "id": "4244017",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9sultats MSNA 2026 - Secteur Protection",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244017",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T15:01:01+00:00",
-                "created": "2026-12-22T10:34:31+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244017"
-    },
-    {
-        "id": "4244016",
-        "score": 1,
-        "fields": {
-            "title": "Cameroun Nutrition Factsheet",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244016",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T15:00:40+00:00",
-                "created": "2026-12-22T10:34:21+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244016"
-    },
-    {
-        "id": "4244015",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9sultats MSNA 2026 - Secteur Eau, Hygi\u00e8ne, Assainissement (EHA) D\u00e9cembre 2026 | Cameroun",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244015",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T15:00:09+00:00",
-                "created": "2026-12-22T10:34:10+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244015"
-    },
-    {
-        "id": "4244014",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9sultats MSNA 2026 - Secteur \u00c9ducation",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244014",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:53:22+00:00",
-                "created": "2026-12-22T10:34:02+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244014"
-    },
-    {
-        "id": "4244013",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9sultats MSNA 2026 - Secteur Abris et Biens Alimentaires (ABNA) D\u00e9cembre 2026 | Cameroun",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244013",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:52:57+00:00",
-                "created": "2026-12-22T10:33:51+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244013"
-    },
-    {
-        "id": "4244012",
-        "score": 1,
-        "fields": {
-            "title": "Cameroun Factsheet Red\u00e9vabilit\u00e9",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244012",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:52:00+00:00",
-                "created": "2026-12-22T10:33:40+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244012"
-    },
-    {
-        "id": "4244011",
-        "score": 1,
-        "fields": {
-            "title": "Cameroun Factsheet Multisectorielle: R\u00e9sultats MSNA 2026 (Decembre 2026)",
-            "body": "97% de m\u00e9nages au Cameroun sont dans le besoin dans au moins un secteur dont 59% dans le besoin s\u00e9v\u00e8re\n\n**Facteurs d\u00e9terminants des besoins sectoriels**\n\nTrois secteurs ont largement contribu\u00e9 \u00e0 la proportion \u00e9lev\u00e9e de m\u00e9nages dans le besoin\n\nLes m\u00e9nages de l\u2019Extr\u00eame-Nord \u00e9taient particuli\u00e8rement concern\u00e9s par l\u2019inad\u00e9quation de l\u2019abri (51%). Les dommages \u00e9taient largement r\u00e9pandus (80%), et 14% des m\u00e9nages rapportaient un effondrement partiel ou total. Les principales causes \u00e9taient l\u2019usure (39%) et le manque d\u2019entretien (33%). Le conflit \u00e9tait davantage rapport\u00e9 comme cause du dommage dans le Nord-Ouest (18%), et l\u2019inondation pour les m\u00e9nages de l\u2019Extr\u00eame-Nord (14%)\n\nLa faim s\u00e9v\u00e8re \u00e9tait rare au Cameroun, mais 44% des m\u00e9nages connaissaient une faim mod\u00e9r\u00e9e. Pr\u00e8s de la moiti\u00e9 des m\u00e9nages (46%) rapportait recourir \u00e0 des strat\u00e9gies d\u2019adaptation de crise ou d\u2019urgence.\n\nC\u2019est dans la r\u00e9gion du Nord-Ouest que le besoin s\u00e9v\u00e8re en protection \u00e9tait le plus r\u00e9pandu (62%) La principale dimension du besoin en protection \u00e9tait la capacit\u00e9 \u00e0 acc\u00e9der aux droits et aux services avec 55% des m\u00e9nages dans le besoin",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244011",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-23T02:09:05+00:00",
-                "created": "2026-12-22T10:33:29+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244011"
-    },
-    {
-        "id": "4244010",
-        "score": 1,
-        "fields": {
-            "title": "Multi-Sectoral Needs Index 2026 - Cameroon",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244010",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:47:57+00:00",
-                "created": "2026-12-22T10:33:17+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244010"
-    },
-    {
-        "id": "4244009",
-        "score": 1,
-        "fields": {
-            "title": "MSNA 2026 Results - Protection Sector",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/49",
-                "id": 49,
-                "name": "Cameroon",
-                "shortname": "Cameroon",
-                "iso3": "cmr",
-                "location": {
-                    "lat": 4.81,
-                    "lon": 12.21
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/9965",
-                    "id": 9965,
-                    "name": "REACH Initiative",
-                    "shortname": "REACH",
-                    "longname": "REACH Initiative",
-                    "homepage": "http://www.reach-initiative.org/",
-                    "type": {
-                        "id": 270,
-                        "name": "Academic and Research Institution"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244009",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:47:05+00:00",
-                "created": "2026-12-22T10:33:08+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244009"
-    },
-    {
-        "id": "4244006",
-        "score": 1,
-        "fields": {
-            "title": "West and Central Africa: 2026 Regional Funding Status - General Overview (as of 21 December 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244006",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T14:41:18+00:00",
-                "created": "2026-12-22T10:05:50+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244006"
-    },
-    {
-        "id": "4243998",
-        "score": 1,
-        "fields": {
-            "title": "RAPPORT DE LA R\u00c9UNION MENSUELLE DU GROUPE DE TRAVAIL SANT\u00c9 SEXUELLE ET REPRODUCTIVE (GT SSR/DMU): Analyse des indicateurs cl\u00e9s de Janvier \u00e0 Octobre 2026 \u2013 SUD-KIVU",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1070",
-                    "id": 1070,
-                    "name": "United Nations Population Fund",
-                    "shortname": "UNFPA",
-                    "longname": "United Nations Population Fund",
-                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
-                    "homepage": "https://www.unfpa.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243998",
-            "date": {
-                "original": "2026-11-25T00:00:00+00:00",
-                "changed": "2026-12-22T13:28:23+00:00",
-                "created": "2026-12-22T09:29:58+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243998"
-    },
-    {
-        "id": "4243994",
-        "score": 1,
-        "fields": {
-            "title": "R\u00e9publique D\u00e9mocratique du Congo - \u00c9pid\u00e9mie de maladie \u00e0 virus Ebola - Aper\u00e7u de la situation, semaine 49 - \u00e0 la date du 6 d\u00e9cembre 2026",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4243994",
-            "date": {
-                "original": "2026-12-10T00:00:00+00:00",
-                "changed": "2026-12-22T13:16:20+00:00",
-                "created": "2026-12-22T09:13:21+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4243994"
     }
 ]
