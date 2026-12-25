@@ -1,5 +1,128 @@
 [
     {
+        "id": "4244426",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo : Pr\u00e9sence op\u00e9rationnelle - 3W (Qui fait quoi o\u00f9) (Novembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244426",
+            "date": {
+                "original": "2026-12-25T00:00:00+00:00",
+                "changed": "2026-12-25T07:43:46+00:00",
+                "created": "2026-12-25T07:43:21+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244426"
+    },
+    {
+        "id": "4244425",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo : Pr\u00e9sence op\u00e9rationnelle - 3W (Qui fait quoi o\u00f9) (Octobre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244425",
+            "date": {
+                "original": "2026-12-25T00:00:00+00:00",
+                "changed": "2026-12-25T07:41:17+00:00",
+                "created": "2026-12-25T07:40:49+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244425"
+    },
+    {
+        "id": "4244424",
+        "score": 1,
+        "fields": {
+            "title": "R\u00e9publique d\u00e9mocratique du Congo : Pr\u00e9sence op\u00e9rationnelle - 3W (Qui fait quoi o\u00f9) (Septembre 2026)",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/1503",
+                    "id": 1503,
+                    "name": "UN Office for the Coordination of Humanitarian Affairs",
+                    "shortname": "OCHA",
+                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
+                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
+                    "homepage": "https://www.unocha.org/",
+                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
+                    "type": {
+                        "id": 272,
+                        "name": "International Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244424",
+            "date": {
+                "original": "2026-12-25T00:00:00+00:00",
+                "changed": "2026-12-25T07:38:52+00:00",
+                "created": "2026-12-25T07:38:16+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244424"
+    },
+    {
         "id": "4244414",
         "score": 1,
         "fields": {
@@ -1549,127 +1672,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4244050"
-    },
-    {
-        "id": "4244047",
-        "score": 1,
-        "fields": {
-            "title": "Rapport d'\u00e9valuation rapide des besoins en sant\u00e9 sexuelle et reproductive (SSR) et VBG/EAS: Zone de Sant\u00e9 d\u2019Uvira, Province du Sud-Kivu, R\u00e9publique D\u00e9mocratique du Congo, D\u00e9cembre 2026",
-            "body": "Depuis d\u00e9cembre 2025, la d\u00e9gradation de la situation s\u00e9curitaire au Sud-Kivu, notamment \u00e0 Uvira, a provoqu\u00e9 d'importants mouvements de population et accru la pression sur les formations sanitaires. Dans ce contexte, le Groupe de travail SSR (GT SSR) Sud-Kivu a conduit, du 8 au 10 d\u00e9cembre 2026, une \u00e9valuation rapide des besoins en sant\u00e9 sexuelle et reproductive (SSR) et en prise en charge des violences bas\u00e9es sur le genre (VBG/EAS) dans la zone de sant\u00e9 d'Uvira.\n\nL'\u00e9valuation repose sur 22 \u00e9tablissements de soins de sant\u00e9 (19 aires de sant\u00e9) et 56 entretiens communautaires (population h\u00f4te, d\u00e9plac\u00e9s internes et retourn\u00e9s). Les donn\u00e9es de routine couvrent ao\u00fbt \u00e0 novembre 2026.\n\nPrincipaux constats :\n\n- Les 22 structures fonctionnent 24 h/24, mais le score moyen de pr\u00e9paration n'est que de 59,6 % (4 structures au niveau \u00e9lev\u00e9, 14 moyen, 4 faible).\n- 82,1 % des r\u00e9pondants d\u00e9clarent l'accouchement payant et pr\u00e8s d'un quart ont d\u00e9j\u00e0 renonc\u00e9 \u00e0 des soins SSR faute de moyens.\n- Les services pour adolescents et jeunes (15,9 %) et l'IST/VIH (40,9 %) sont les domaines les plus faibles. Les \u00e9quipements atteignent 48,1 %, et 4 structures seulement assurent les 7 fonctions SONU de base.\n- En mati\u00e8re de VBG, 59,1 % des structures n'ont pas d'espace s\u00fbr d\u00e9di\u00e9, et seuls 10 suivis juridiques ont \u00e9t\u00e9 rapport\u00e9s pour 264 incidents rapport\u00e9s dans les \u00e9tablissement de sant\u00e9 .\n- La redevabilit\u00e9 envers les populations est quasi absente : 1,8 % ont \u00e9t\u00e9 consult\u00e9s avant le projet.\n\nRecommandations en quatre axes : renforcement des capacit\u00e9s, approvisionnement, \u00e9quipements et gratuit\u00e9 cibl\u00e9e, coordination multisectorielle, et approche communautaire et redevabilit\u00e9.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1070",
-                    "id": 1070,
-                    "name": "United Nations Population Fund",
-                    "shortname": "UNFPA",
-                    "longname": "United Nations Population Fund",
-                    "spanish_name": "Fondo de Poblaci\u00f3n de las Naciones Unidas",
-                    "homepage": "https://www.unfpa.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244047",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-23T06:21:18+00:00",
-                "created": "2026-12-22T12:34:51+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244047"
-    },
-    {
-        "id": "4244041",
-        "score": 1,
-        "fields": {
-            "title": "UNHCR Preparedness and Response: Ebola (Bundibugyo Virus Disease), June 2026 - June 2027",
-            "body": "**Overview**\n\nThe spread of the Ebola disease outbreak caused by the Bundibugyo virus is accelerating in eastern Democratic Republic of the Congo (DRC), with some cases also detected in neighbouring countries including Kenya, Nigeria, and Somalia. Cross-border preparedness remains essential given continuing transmission in eastern DRC.\n\nMore than 2 million forcibly displaced people including more than 320,000 refugees live in the areas at risk within the DRC. In eastern DRC, more than a year of escalated conflict has severely impacted local infrastructure and healthcare systems, as well as decreasing humanitarian access and disrupting protection services for increasing numbers of affected civilians. This has increased protection risks faced by displaced people and weakened their inclusion into surveillance systems and access to healthcare.\n\nTo date, 253 confirmed Ebola cases with 118 deaths have been reported in 11 IDP sites managed by UNHCR in Ituri province, and transmission risk remains high across eastern DRC due to weakened infrastructure and a highly volatile protection environment.\n\nBurundi, Central African Republic, Rwanda, the Republic of the Congo and South Sudan are at elevated risk of transmission, particularly due to ongoing refugee movements driven by DRC and South Sudan.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/75",
-                "id": 75,
-                "name": "Democratic Republic of the Congo",
-                "shortname": "DR Congo",
-                "iso3": "cod",
-                "location": {
-                    "lat": -4.03833,
-                    "lon": 21.7587
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244041",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T16:02:41+00:00",
-                "created": "2026-12-22T12:20:53+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244041"
-    },
-    {
-        "id": "4244036",
-        "score": 1,
-        "fields": {
-            "title": "UNHCR Tchad | Afflux des R\u00e9fugi\u00e9s du Soudan | Statistiques de l'enregistrement individuel biom\u00e9trique (21 d\u00e9c. 2026)",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/55",
-                "id": 55,
-                "name": "Chad",
-                "shortname": "Chad",
-                "iso3": "tcd",
-                "location": {
-                    "lat": 15.36,
-                    "lon": 18.66
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/2868",
-                    "id": 2868,
-                    "name": "UN High Commissioner for Refugees",
-                    "shortname": "UNHCR",
-                    "longname": "United Nations High Commissioner for Refugees",
-                    "spanish_name": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados",
-                    "homepage": "https://www.unhcr.org/",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244036",
-            "date": {
-                "original": "2026-12-22T00:00:00+00:00",
-                "changed": "2026-12-22T13:50:26+00:00",
-                "created": "2026-12-22T12:03:49+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244036"
     }
 ]
