@@ -1,5 +1,45 @@
 [
     {
+        "id": "4244711",
+        "score": 1,
+        "fields": {
+            "title": "Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
+            "body": "**FAST FACTS**\n\n- On May 15, the DRC declared an outbreak of Ebola virus disease (EVD), later confirmed to be caused by the Bundibugyo strain.\n- As December 27, 14,001 confirmed EVD cases and 7,066 confirmed deaths had been reported there.\n- Twenty confirmed cases and two deaths were reported in Uganda, which released its last confirmed case on July 16 and has officially declared its outbreak over.\n- Nine cases and two deaths were reported in Kenya. It has now officially declared its outbreak, which began in October, over.\n- A case of EVD was confirmed in Nigeria in October. The patient was medically evacuated to Switzerland and has recovered.\n- No EVD cases have been confirmed in South Sudan or CAR, but risk of cross-border transmission remains high due to transient populations and porous borders with the DRC.\n- In the DRC, the outbreak remains centered in Ituri province, but cases have also been confirmed in Bas-U\u00e9l\u00e9, Haut-U\u00e9l\u00e9, North Kivu, North Ubangi, South Kivu, South Ubangi and Tshopo provinces.\n\n**OUR RESPONSE**\n\n- Across the region, we are providing case management, infection-prevention and control, screening and triage, risk communication and community engagement, training and preparedness planning.\n- We are supporting more than 70 facilities in the screening, identification and treatment of EVD.\n- Our supported sites in the DRC have conducted more than 1.4million EVD screenings and provided treatment to 4,694 patients, including 1,510 confirmed cases.\n- We have so far trained 4,232 people in the DRC on EVD case management, response and transmission prevention.\n\nInternational Medical Corps continues to closely coordinate with the DRC's Ministry of Health and relevant partners to support case management, screening-and-referral units, facility-based surveillance, mental health and psychosocial support, infection prevention and control, logistics, just-in-time training, continuity of essential health services, and water, sanitation and hygiene services. International Medical Corps also is part of broader efforts to expand contact tracing\u2014helping to strengthen mapping, daily monitoring and follow-up activities to address the risk of undetected transmission across operational areas and beyond.\n\nInternational Medical Corps also is participating in the Platform Adaptive Randomized Trial for New and Repurposed Filovirus Treatments (PARTNERS) trial, an international clinical trial evaluating potential treatments for Ebola and Marburg virus diseases. Sponsored by the WHO, the study is an international adaptive randomized controlled trial evaluating whether MBP134, remdesivir or their combination reduces 28-day mortality among patients with confirmed Bundibugyo EVD.",
+            "primary_country": {
+                "href": "https://api.reliefweb.int/v2/countries/75",
+                "id": 75,
+                "name": "Democratic Republic of the Congo",
+                "shortname": "DR Congo",
+                "iso3": "cod",
+                "location": {
+                    "lat": -4.03833,
+                    "lon": 21.7587
+                }
+            },
+            "source": [
+                {
+                    "href": "https://api.reliefweb.int/v2/sources/2019",
+                    "id": 2019,
+                    "name": "International Medical Corps",
+                    "shortname": "IMC",
+                    "longname": "International Medical Corps",
+                    "homepage": "https://internationalmedicalcorps.org/",
+                    "type": {
+                        "id": 274,
+                        "name": "Non-governmental Organization"
+                    }
+                }
+            ],
+            "url": "https://reliefweb.int/node/4244711",
+            "date": {
+                "original": "2026-12-29T00:00:00+00:00",
+                "changed": "2026-12-29T18:42:56+00:00",
+                "created": "2026-12-29T18:36:25+00:00"
+            }
+        },
+        "href": "https://api.reliefweb.int/v2/reports/4244711"
+    },
+    {
         "id": "4244698",
         "score": 1,
         "fields": {
@@ -1712,47 +1752,5 @@
             }
         },
         "href": "https://api.reliefweb.int/v2/reports/4244386"
-    },
-    {
-        "id": "4244382",
-        "score": 1,
-        "fields": {
-            "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
-            "body": "**CONTEXT**\n\nBetween January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47 subprefectures of the Central African Republic, transferring US$12.4 million.\n\nThis represents 41.7 per cent of the 1.3 million people targeted under the 2026 Humanitarian Needs and Response Plan (HNRP). Compared with the same period in 2025, the number of people assisted more than doubled, from 265,800 to 542,000, while the amount transferred increased by 41 per cent, from $8.8 million to $12.4 million. Geographic coverage expanded from 34 to 47 subprefectures. Food security remained the main sector of assistance, reaching 490,600 people, compared with 138,000 in 2025.\n\nCash transfers remained the most widely used modality, reaching 428,000 people, followed by vouchers (113,700 people). Electronic transfers reached 49 people, down from 3,500 in 2025. Multipurpose cash assistance reached 28,800 people, compared with 26,100 in 2025. The expansion of CVA is consistent with the Humanitarian Country Team's efforts to increase the use of cash assistance. However, reported figures may include some double counting, as people may receive assistance from multiple organizations or activities.",
-            "primary_country": {
-                "href": "https://api.reliefweb.int/v2/countries/54",
-                "id": 54,
-                "name": "Central African Republic",
-                "shortname": "CAR",
-                "iso3": "caf",
-                "location": {
-                    "lat": 6.57,
-                    "lon": 20.48
-                }
-            },
-            "source": [
-                {
-                    "href": "https://api.reliefweb.int/v2/sources/1503",
-                    "id": 1503,
-                    "name": "UN Office for the Coordination of Humanitarian Affairs",
-                    "shortname": "OCHA",
-                    "longname": "United Nations Office for the Coordination of Humanitarian Affairs",
-                    "spanish_name": "Oficina de Coordinaci\u00f3n de Asuntos Humanitarios",
-                    "homepage": "https://www.unocha.org/",
-                    "disclaimer": "To learn more about OCHA's activities, please visit https://www.unocha.org/.",
-                    "type": {
-                        "id": 272,
-                        "name": "International Organization"
-                    }
-                }
-            ],
-            "url": "https://reliefweb.int/node/4244382",
-            "date": {
-                "original": "2026-12-24T00:00:00+00:00",
-                "changed": "2026-12-24T12:02:09+00:00",
-                "created": "2026-12-24T10:51:57+00:00"
-            }
-        },
-        "href": "https://api.reliefweb.int/v2/reports/4244382"
     }
 ]
