@@ -1,8 +1,44 @@
 [
     {
-        "lon": -0.216667,
-        "lat": 5.55,
-        "location_name": "Accra, Greater Accra, Ghana",
+        "lon": 8.51667,
+        "lat": 11.9964,
+        "location_name": "Kano, Kano, Nigeria",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 3,
+        "color": [
+            251,
+            192,
+            45,
+            140
+        ],
+        "radius": 60000,
+        "url": "https://allafrica.com/stories/202612290320.html",
+        "sources": 6,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.51667,
+        "lat": 11.9964,
+        "location_name": "Kano, Kano, Nigeria",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 3,
+        "color": [
+            251,
+            192,
+            45,
+            140
+        ],
+        "radius": 60000,
+        "url": "https://allafrica.com/stories/202612290320.html",
+        "sources": 4,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 3.36667,
+        "lat": 6.51667,
+        "location_name": "Tinubu, Lagos, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -12,15 +48,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.ghanamma.com/2026/12/28/the-former-president-set-to-lead-ghana-once-more-199/",
-        "sources": 4,
+        "url": "https://www.myjoyonline.com/ukrainian-pilot-among-four-killed-in-plane-crash-near-nigerian-airport/",
+        "sources": 2,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": -0.216667,
-        "lat": 5.55,
-        "location_name": "Accra, Greater Accra, Ghana",
+        "lon": 28.9243,
+        "lat": 8.5139,
+        "location_name": "Alabek, Wilayat Warab, South Sudan",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -30,69 +66,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.ghanamma.com/2026/12/28/the-former-president-set-to-lead-ghana-once-more-199/",
-        "sources": 4,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": -0.233333,
-        "lat": 5.61667,
-        "location_name": "Achimota, Ghana (general), Ghana",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://www.ghanamma.com/2026/12/28/the-former-president-set-to-lead-ghana-once-more-199/",
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
         "sources": 6,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.09305,
-        "lat": 11.3834,
-        "location_name": "Damari, Katsina, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://punchng.com/using-terrorists-for-political-gain-unacceptable/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 7.5,
-        "lat": 12.25,
-        "location_name": "Katsina State, Katsina, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://punchng.com/using-terrorists-for-political-gain-unacceptable/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": -0.216667,
-        "lat": 5.55,
-        "location_name": "Accra, Greater Accra, Ghana",
+        "lon": 28.85,
+        "lat": 8.0,
+        "location_name": "Warrap State, Wilayat Warab, South Sudan",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -102,15 +84,87 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.ghanamma.com/2026/12/28/the-former-president-set-to-lead-ghana-once-more-199/",
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 10.9667,
+        "lat": 11.4833,
+        "location_name": "Adamawa, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings/",
+        "sources": 6,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 10.9667,
+        "lat": 11.4833,
+        "location_name": "Adamawa, Nigeria (general), Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 28.9243,
+        "lat": 8.5139,
+        "location_name": "Alabek, Wilayat Warab, South Sudan",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
+        "sources": 2,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 10.9667,
+        "lat": 11.4833,
+        "location_name": "Adamawa, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings/",
         "sources": 4,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": -0.233333,
-        "lat": 5.61667,
-        "location_name": "Achimota, Ghana (general), Ghana",
+        "lon": 28.6822,
+        "lat": 7.27369,
+        "location_name": "Tonj, Wilayat Warab, South Sudan",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -120,15 +174,69 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.ghanamma.com/2026/12/28/the-former-president-set-to-lead-ghana-once-more-199/",
-        "sources": 6,
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
+        "sources": 5,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.5,
-        "lat": 12.25,
-        "location_name": "Katsina State, Katsina, Nigeria",
+        "lon": 28.9243,
+        "lat": 8.5139,
+        "location_name": "Alabek, Wilayat Warab, South Sudan",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
+        "sources": 3,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 28.9243,
+        "lat": 8.5139,
+        "location_name": "Alabek, Wilayat Warab, South Sudan",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://medafricatimes.com/47648-suth-sudan-120-killed-in-communal-clashes-in-warrap-state.html",
+        "sources": 1,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 3,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -138,15 +246,177 @@
             200
         ],
         "radius": 80000,
-        "url": "https://punchng.com/using-terrorists-for-political-gain-unacceptable/",
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
         "sources": 10,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.5,
-        "lat": 12.25,
-        "location_name": "Katsina State, Katsina, Nigeria",
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 6,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+        "sources": 6,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 19.0,
+        "lat": 15.0,
+        "location_name": "Chad",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://dailytrust.com/tinubu-condoles-with-chad-over-killing-of-56-soldiers/",
+        "sources": 6,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.53333,
+        "lat": 9.08333,
+        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            255
+        ],
+        "radius": 100000,
+        "url": "https://punchng.com/photos-%E2%82%A668tn-budget-tight-security-as-tinubu-heads-to-national-assembly/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.03041,
+        "lat": 5.48333,
+        "location_name": "Owerri, Imo, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.dailymirror.lk/international/Ukrainian-pilot-among-four-killed-in-plane-crash-near-Nigerian-airport/107-358244",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.63333,
+        "lat": 12.55,
+        "location_name": "Kogi, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://nationalaccordnewspaper.com/army-police-offensive-forces-bandits-to-abandon-abducted-father-daughter-in-kogi/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.63333,
+        "lat": 12.55,
+        "location_name": "Kogi, Nigeria (general), Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -156,15 +426,33 @@
             200
         ],
         "radius": 80000,
-        "url": "https://punchng.com/using-terrorists-for-political-gain-unacceptable/",
-        "sources": 10,
+        "url": "https://nationalaccordnewspaper.com/army-police-offensive-forces-bandits-to-abandon-abducted-father-daughter-in-kogi/",
+        "sources": 1,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 16.4811,
-        "lat": -6.16053,
-        "location_name": "Mariela, U\u00ed, Angola",
+        "lon": 6.63333,
+        "lat": 12.55,
+        "location_name": "Kogi, Nigeria (general), Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://nationalaccordnewspaper.com/army-police-offensive-forces-bandits-to-abandon-abducted-father-daughter-in-kogi/",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 16.7758,
+        "lat": 8.83842,
+        "location_name": "Niassa, Logone Oriental, Chad",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -174,15 +462,339 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.kmbc.com/article/who-runs-cuba-explained/74805720",
+        "url": "https://newstodaynet.com/2026/12/29/attacks-kill-34-christians-in-mozambique-56-chad-troops/",
+        "sources": 3,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.17546,
+        "lat": 13.6741,
+        "location_name": "Bangi, Tahoua, Niger",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.0,
+        "lat": 10.0,
+        "location_name": "Niger State, Niger, Nigeria",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 3,
+        "color": [
+            251,
+            192,
+            45,
+            140
+        ],
+        "radius": 60000,
+        "url": "https://allafrica.com/stories/202612290240.html",
+        "sources": 2,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.17546,
+        "lat": 13.6741,
+        "location_name": "Bangi, Tahoua, Niger",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+        "sources": 3,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.17546,
+        "lat": 13.6741,
+        "location_name": "Bangi, Tahoua, Niger",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 16.7758,
+        "lat": 8.83842,
+        "location_name": "Niassa, Logone Oriental, Chad",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://newstodaynet.com/2026/12/29/attacks-kill-34-christians-in-mozambique-56-chad-troops/",
+        "sources": 3,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://theeagleonline.com.ng/us-adds-15-nigerians-to-deportation-list-total-hits-172/",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5167,
+        "lat": 3.86667,
+        "location_name": "Yaounde, Centre, Cameroon",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 12,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 19.0,
+        "lat": 15.0,
+        "location_name": "Chad",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 20,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5167,
+        "lat": 3.86667,
+        "location_name": "Yaounde, Centre, Cameroon",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 16,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.4,
+        "lat": 7.26667,
+        "location_name": "Anambra, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://thesun.ng/anambra-police-intensify-raids-on-criminal-hideouts-hold-security-meeting-ahead-of-new-year/",
+        "sources": 2,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5167,
+        "lat": 3.86667,
+        "location_name": "Yaounde, Centre, Cameroon",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 16,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.samaa.tv/2087363050-nigeria-truck-crash-kills-41-gunmen-kill-18-in-separate-attack",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.samaa.tv/2087363050-nigeria-truck-crash-kills-41-gunmen-kill-18-in-separate-attack",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.samaa.tv/2087363050-nigeria-truck-crash-kills-41-gunmen-kill-18-in-separate-attack",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.4,
+        "lat": 7.26667,
+        "location_name": "Anambra, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://thesun.ng/anambra-police-intensify-raids-on-criminal-hideouts-hold-security-meeting-ahead-of-new-year/",
         "sources": 6,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 15.0,
-        "lat": -1.0,
-        "location_name": "Congo",
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -192,15 +804,411 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.arabtimesonline.com/news/congo-ebola-outbreak-tops-14000-cases-death-toll-exceeds-7000/",
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 20,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5167,
+        "lat": 3.86667,
+        "location_name": "Yaounde, Centre, Cameroon",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 12,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.samaa.tv/2087363050-nigeria-truck-crash-kills-41-gunmen-kill-18-in-separate-attack",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.samaa.tv/2087363050-nigeria-truck-crash-kills-41-gunmen-kill-18-in-separate-attack",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 22.75,
+        "lat": 10.3333,
+        "location_name": "Vakaga, Vakaga, Central African Republic",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://english.news.cn/africa/20261229/ea69c87975b444d49f7242077b8cf201/c.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.53333,
+        "lat": 9.08333,
+        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 4,
+        "color": [
+            251,
+            192,
+            45,
+            175
+        ],
+        "radius": 80000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 10,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.53333,
+        "lat": 9.08333,
+        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            255
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 10,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.1885,
+        "lat": 13.7109,
+        "location_name": "Goudoumaria, Diffa, Niger",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 8,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.53333,
+        "lat": 9.08333,
+        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            255
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 2,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.1885,
+        "lat": 13.7109,
+        "location_name": "Goudoumaria, Diffa, Niger",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 8,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.53333,
+        "lat": 9.08333,
+        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            255
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 2,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 2.11667,
+        "lat": 13.5167,
+        "location_name": "Niamey, Niamey, Niger",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 3,
+        "color": [
+            251,
+            192,
+            45,
+            140
+        ],
+        "radius": 60000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 3,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.1758,
+        "lat": 13.0683,
+        "location_name": "Yusufari, Yobe, Nigeria",
+        "category": "Faible : Tension Politique",
+        "criticite_score": 3,
+        "color": [
+            251,
+            192,
+            45,
+            140
+        ],
+        "radius": 60000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 7,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.66135,
+        "lat": 12.1628,
+        "location_name": "Gusau, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.premiumtimesng.com/news/top-news/935420-gunmen-kill-21-in-zamfara-a-day-before-apcs-presidential-campaign-there.html",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5,
+        "lat": 12.0,
+        "location_name": "Yobe, Yobe, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 3,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.5,
+        "lat": 12.0,
+        "location_name": "Yobe, Yobe, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+        "sources": 3,
+        "reliability": "\u00c9lev\u00e9e (M\u00e9dia de R\u00e9f\u00e9rence) \ud83d\udfe2",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 13.1603,
+        "lat": 11.8464,
+        "location_name": "Maiduguri, Borno, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.chronicle.lu/category/international-news/65436-gunmen-kill-at-least-18-in-nigeria-village-lawmaker-residents-say",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.chronicle.lu/category/international-news/65436-gunmen-kill-at-least-18-in-nigeria-village-lawmaker-residents-say",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.chronicle.lu/category/international-news/65436-gunmen-kill-at-least-18-in-nigeria-village-lawmaker-residents-say",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://www.chronicle.lu/category/international-news/65436-gunmen-kill-at-least-18-in-nigeria-village-lawmaker-residents-say",
+        "sources": 6,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.66135,
+        "lat": 12.1628,
+        "location_name": "Gusau, Zamfara, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.premiumtimesng.com/news/top-news/935420-gunmen-kill-21-in-zamfara-a-day-before-apcs-presidential-campaign-there.html",
         "sources": 10,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 6.02475,
-        "lat": 10.1337,
-        "location_name": "Mariga, Niger, Nigeria",
+        "lon": 9.16191,
+        "lat": 12.1548,
+        "location_name": "Ringim, Jigawa, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -210,15 +1218,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.premiumtimesng.com/news/top-news/935354-troops-rescue-six-abducted-travellers-in-niger-community.html",
+        "url": "https://dailypost.ng/2026/12/29/2027-ex-nans-presidents-caution-kaduna-against-violence/",
         "sources": 1,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 6.02475,
-        "lat": 10.1337,
-        "location_name": "Mariga, Niger, Nigeria",
+        "lon": 7.75,
+        "lat": 10.3333,
+        "location_name": "Kaduna State, Kaduna, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -228,15 +1236,51 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.premiumtimesng.com/news/top-news/935354-troops-rescue-six-abducted-travellers-in-niger-community.html",
+        "url": "https://dailypost.ng/2026/12/29/2027-ex-nans-presidents-caution-kaduna-against-violence/",
+        "sources": 2,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 7.75,
+        "lat": 10.3333,
+        "location_name": "Kaduna State, Kaduna, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://dailypost.ng/2026/12/29/2027-ex-nans-presidents-caution-kaduna-against-violence/",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 9.16191,
+        "lat": 12.1548,
+        "location_name": "Ringim, Jigawa, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://dailypost.ng/2026/12/29/2027-ex-nans-presidents-caution-kaduna-against-violence/",
         "sources": 1,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 6.02475,
-        "lat": 10.1337,
-        "location_name": "Mariga, Niger, Nigeria",
+        "lon": 7.03041,
+        "lat": 5.48333,
+        "location_name": "Owerri, Imo, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -246,51 +1290,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.premiumtimesng.com/news/top-news/935354-troops-rescue-six-abducted-travellers-in-niger-community.html",
+        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
         "sources": 8,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 8.75,
-        "lat": 7.33333,
-        "location_name": "Benue State, Benue, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://english.news.cn/africa/20261229/49bd4808d790400e98f22bdb76012eee/c.html",
-        "sources": 5,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.75,
-        "lat": 7.33333,
-        "location_name": "Benue State, Benue, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://english.news.cn/africa/20261229/49bd4808d790400e98f22bdb76012eee/c.html",
-        "sources": 5,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "lon": 6.99861,
+        "lat": 4.78917,
+        "location_name": "Port Harcourt, Rivers, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -300,33 +1308,15 @@
             255
         ],
         "radius": 100000,
-        "url": "https://english.news.cn/africa/20261229/49bd4808d790400e98f22bdb76012eee/c.html",
-        "sources": 10,
+        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+        "sources": 2,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            255
-        ],
-        "radius": 100000,
-        "url": "https://english.news.cn/africa/20261229/d5a02c3fc3124e09b8ebfab8a47296dd/c.html",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.75,
-        "lat": 7.33333,
-        "location_name": "Benue State, Benue, Nigeria",
+        "lon": 7.34638,
+        "lat": 11.5161,
+        "location_name": "Makama, Katsina, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -336,15 +1326,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://english.news.cn/africa/20261229/49bd4808d790400e98f22bdb76012eee/c.html",
+        "url": "https://dailypost.ng/2026/12/29/troops-repel-terrorists-in-zamfara-kill-one-attacker/",
         "sources": 10,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 6.25,
-        "lat": 12.1667,
-        "location_name": "Zamfara State, Zamfara, Nigeria",
+        "lon": 7.03041,
+        "lat": 5.48333,
+        "location_name": "Owerri, Imo, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -354,79 +1344,7 @@
             220
         ],
         "radius": 100000,
-        "url": "https://english.news.cn/africa/20261229/d5a02c3fc3124e09b8ebfab8a47296dd/c.html",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 24.8833,
-        "lat": 12.05,
-        "location_name": "Nyala, Janub Darfur, Sudan",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://www.riotimesonline.com/daqriss-prison-deaths-sudan-doctors-network-diarrhoea-2026/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 9.84327,
-        "lat": 10.3134,
-        "location_name": "Bauchi, Bauchi, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://theeagleonline.com.ng/when-hope-becomes-a-trap-surviving-the-desperate-rush-for-survival-by-olusola-fabiyi/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 9.84327,
-        "lat": 10.3134,
-        "location_name": "Bauchi, Bauchi, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://theeagleonline.com.ng/when-hope-becomes-a-trap-surviving-the-desperate-rush-for-survival-by-olusola-fabiyi/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            255
-        ],
-        "radius": 100000,
-        "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
+        "url": "https://www.premiumtimesng.com/business/business-news/935396-owerri-plane-crash-ukrainian-pilot-three-female-crew-members-killed-keyamo.html",
         "sources": 2,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
@@ -444,123 +1362,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://panow.com/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://panow.com/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://panow.com/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://www.bangordailynews.com/2026/12/28/state/state-police-courts/naturalized-citizenship-approvals-fell-by-almost-half-in-maine/",
+        "url": "https://thesun.ng/trump-justifies-attacks-on-cuba-says-it-threatens-vital-us-shipping-routes/",
         "sources": 1,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://www.bangordailynews.com/2026/12/28/state/state-police-courts/naturalized-citizenship-approvals-fell-by-almost-half-in-maine/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 14.1217,
-        "lat": 13.3285,
-        "location_name": "Lake Chad, Nigeria (general), Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/tinubu-breaks-silence-as-boko-haram-massacres-56-chadian-soldiers/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 19.0,
-        "lat": 15.0,
-        "location_name": "Chad",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/tinubu-breaks-silence-as-boko-haram-massacres-56-chadian-soldiers/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 7.03041,
-        "lat": 5.48333,
-        "location_name": "Owerri, Imo, Nigeria",
+        "lon": 6.63333,
+        "lat": 12.55,
+        "location_name": "Kogi, Nigeria (general), Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -570,8 +1380,8 @@
             200
         ],
         "radius": 80000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/soyombo-ojukwu-un-seeks-to-challenge-journalists-prosecution/",
-        "sources": 1,
+        "url": "https://www.premiumtimesng.com/regional/north-central/935413-troops-rescue-father-daughter-abducted-in-kogi.html",
+        "sources": 3,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
@@ -579,42 +1389,60 @@
         "lon": 7.03041,
         "lat": 5.48333,
         "location_name": "Owerri, Imo, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
         "color": [
-            244,
-            67,
-            54,
-            200
+            211,
+            47,
+            47,
+            220
         ],
-        "radius": 80000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/soyombo-ojukwu-un-seeks-to-challenge-journalists-prosecution/",
+        "radius": 100000,
+        "url": "https://www.premiumtimesng.com/business/business-news/935396-owerri-plane-crash-ukrainian-pilot-three-female-crew-members-killed-keyamo.html",
+        "sources": 8,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 6.63333,
+        "lat": 12.55,
+        "location_name": "Kogi, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.premiumtimesng.com/regional/north-central/935413-troops-rescue-father-daughter-abducted-in-kogi.html",
+        "sources": 1,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.2038,
+        "lat": 7.7547,
+        "location_name": "Yagba, Benue, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.premiumtimesng.com/regional/north-central/935413-troops-rescue-father-daughter-abducted-in-kogi.html",
         "sources": 4,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 19.0,
-        "lat": 15.0,
-        "location_name": "Chad",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/tinubu-breaks-silence-as-boko-haram-massacres-56-chadian-soldiers/",
-        "sources": 1,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 19.0,
-        "lat": 15.0,
-        "location_name": "Chad",
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -624,7 +1452,7 @@
             200
         ],
         "radius": 80000,
-        "url": "https://pmnewsnigeria.com/2026/12/28/tinubu-breaks-silence-as-boko-haram-massacres-56-chadian-soldiers/",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/gunmen-kill-at-least-18-in-nigeria-village/",
         "sources": 2,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
@@ -642,15 +1470,15 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.rnz.co.nz/news/world/3378523/gunmen-on-motorcycles-kill-at-least-18-in-nigeria",
-        "sources": 10,
+        "url": "https://www.channelafrica.co.za/channelafrica/news/gunmen-kill-at-least-18-in-nigeria-village/",
+        "sources": 2,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 3.39583,
-        "lat": 6.45306,
-        "location_name": "Lagos, Lagos, Nigeria",
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -660,105 +1488,87 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.winnipegfreepress.com/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
-        "sources": 4,
+        "url": "https://www.channelafrica.co.za/channelafrica/news/gunmen-kill-at-least-18-in-nigeria-village/",
+        "sources": 5,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "lon": 5.46649,
+        "lat": 12.1377,
+        "location_name": "Bukkuyum, Zamfara, Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
             211,
             47,
             47,
-            255
+            220
         ],
         "radius": 100000,
-        "url": "https://www.winnipegfreepress.com/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/gunmen-kill-at-least-18-in-nigeria-village/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.0,
+        "lat": 10.0,
+        "location_name": "Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://www.breakingnews.ie/world/truck-crash-reportedly-kills-at-least-41-people-in-nigeria-1303796044.html",
+        "sources": 5,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.3667,
+        "lat": 8.88333,
+        "location_name": "Jalingo, Taraba, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+        "sources": 4,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.73333,
+        "lat": 9.45,
+        "location_name": "Kurra Falls, Nigeria (general), Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://dailytrust.com/troops-recover-corpse-of-police-inspector-killed-in-plateau/",
         "sources": 6,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            255
-        ],
-        "radius": 100000,
-        "url": "https://www.winnipegfreepress.com/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 7.53333,
-        "lat": 9.08333,
-        "location_name": "Abuja, Abuja Federal Capital Territory, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            255
-        ],
-        "radius": 100000,
-        "url": "https://www.winnipegfreepress.com/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 3.39583,
-        "lat": 6.45306,
-        "location_name": "Lagos, Lagos, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://www.winnipegfreepress.com/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
-        "sources": 3,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
+        "lon": 11.3667,
+        "lat": 8.88333,
+        "location_name": "Jalingo, Taraba, Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -768,87 +1578,33 @@
             200
         ],
         "radius": 80000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
-        "sources": 2,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
-        "sources": 2,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
-        "sources": 3,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
-        "sources": 3,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 5.46649,
-        "lat": 12.1377,
-        "location_name": "Bukkuyum, Zamfara, Nigeria",
-        "category": "Majeur : Affrontement Arm\u00e9",
-        "criticite_score": 5,
-        "color": [
-            211,
-            47,
-            47,
-            220
-        ],
-        "radius": 100000,
-        "url": "https://bdnews24.com/world/5m47bin3yq",
+        "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
         "sources": 10,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 25.0,
-        "lat": 0.0,
-        "location_name": "Democratic Republic Of The Congo",
+        "lon": 11.3667,
+        "lat": 8.88333,
+        "location_name": "Jalingo, Taraba, Nigeria",
+        "category": "Critique : Incident S\u00e9curitaire",
+        "criticite_score": 4,
+        "color": [
+            244,
+            67,
+            54,
+            200
+        ],
+        "radius": 80000,
+        "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 8.73333,
+        "lat": 9.45,
+        "location_name": "Kurra Falls, Nigeria (general), Nigeria",
         "category": "Majeur : Affrontement Arm\u00e9",
         "criticite_score": 5,
         "color": [
@@ -858,69 +1614,33 @@
             220
         ],
         "radius": 100000,
-        "url": "https://www.tmz.com/2026/12/28/dwyane-wade-son-zaire-claims-hes-being-threatened/",
-        "sources": 10,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://www.premiumtimesng.com/opinion/935327-a-christmas-re-awakening-message-for-nigerian-pastors-church-leaders-by-ayo-akerele.html",
-        "sources": 2,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 6.88917,
-        "lat": 4.97396,
-        "location_name": "Isiokpo, Rivers, Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://www.premiumtimesng.com/opinion/columns/935321-rivers-of-blood-beyond-the-probe-by-dakuku-peterside.html",
-        "sources": 2,
-        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
-        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
-    },
-    {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
-        "category": "Critique : Incident S\u00e9curitaire",
-        "criticite_score": 4,
-        "color": [
-            244,
-            67,
-            54,
-            200
-        ],
-        "radius": 80000,
-        "url": "https://www.premiumtimesng.com/opinion/935327-a-christmas-re-awakening-message-for-nigerian-pastors-church-leaders-by-ayo-akerele.html",
+        "url": "https://dailytrust.com/troops-recover-corpse-of-police-inspector-killed-in-plateau/",
         "sources": 1,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     },
     {
-        "lon": 8.0,
-        "lat": 10.0,
-        "location_name": "Nigeria",
+        "lon": 11.3667,
+        "lat": 8.88333,
+        "location_name": "Jalingo, Taraba, Nigeria",
+        "category": "Majeur : Affrontement Arm\u00e9",
+        "criticite_score": 5,
+        "color": [
+            211,
+            47,
+            47,
+            220
+        ],
+        "radius": 100000,
+        "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+        "sources": 10,
+        "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
+        "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
+    },
+    {
+        "lon": 11.3667,
+        "lat": 8.88333,
+        "location_name": "Jalingo, Taraba, Nigeria",
         "category": "Critique : Incident S\u00e9curitaire",
         "criticite_score": 4,
         "color": [
@@ -930,8 +1650,8 @@
             200
         ],
         "radius": 80000,
-        "url": "https://www.premiumtimesng.com/opinion/935327-a-christmas-re-awakening-message-for-nigerian-pastors-church-leaders-by-ayo-akerele.html",
-        "sources": 4,
+        "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+        "sources": 6,
         "reliability": "Standard (\u00c0 corroborer) \ud83d\udfe1",
         "verification_status": "\ud83d\udce1 Signal M\u00e9dia Sp\u00e9culatif"
     }
